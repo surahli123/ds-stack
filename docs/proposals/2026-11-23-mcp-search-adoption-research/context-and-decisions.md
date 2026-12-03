@@ -42,6 +42,7 @@ Each of these has already happened once in this project. If you notice one, stop
 - You are drawing conclusions about which tenants or users to target.
 - You are asking the owner about something under "Settled", or offering the owner a choice between options that "Settled" or "Tried and dropped" already decides.
 - You are investigating a question that your own earlier work has answered.
+- You are reporting call volume as adoption, or holding back an analysis until the need label is validated.
 - You have stopped to discuss when you could have chosen the reading that fits the settled points, noted it in one line, and carried on.
 - Your output is mostly caveats, appendix references and statements that things are proposals, and an engineer could not act on it quickly.
 
@@ -67,7 +68,17 @@ A worked example the owner settled on: for the task "trace how a policy changed 
 
 **What the owner hands over.** Conclusions about types of task, not about tenants or users. A tool description is one fixed text read by every customer's agent, so a finding about which tenants need agentic search cannot be written into it.
 
-**The loop.** The owner analyses the data. The agentic search team changes the description and the service's behaviour. Callers' agents call the tool. New data comes back to the owner.
+**The loop.** The owner analyses the data. The agentic search team changes the description and the service's behaviour. Callers' agents call the tool. New data comes back to the owner. The analysis is run as this loop, once per shipped change; `flywheel-and-analysis.md` describes each turn and is the reference for method.
+
+**The goal is meaningful usage, not call volume.** The main number is meaningful agentic requests per active person per week. It is reported with reach (the share of people with search activity who had at least one) and a guard (the share of agentic requests that were not needed). "Meaningful" has three levels, reported side by side: completed without fallback; not redone by the calling agent; later rounds contributed.
+
+**Proxies first.** The need label has to rank task types by unmet demand; it does not have to judge each request. So the analysis starts with proxies from data that exists now, and the label from the service trace replaces them later. Checking the proxies against known-type tasks is done once the trace exists. It is not a gate before the first turn.
+
+**Redo, not follow-up.** A calling agent normally keeps searching after an agentic result. The sign of a result that was not enough is a redo: the next search returns much the same documents, or follows with no read in between. A read of a cited document is the strongest sign that a result was used. Reads go through a read tool on the MCP server, so the document identifier on read calls is a first-group item on the MCP side (M15).
+
+**Task types without query text.** A task type is a shape (single lookup, retry, multi-source synthesis, broad exploration) plus the source systems its documents came from. Source system is taken to be available; finer document metadata is not.
+
+**What each turn produces.** The three numbers, a list of task types ranked by gap, and which lever holds adoption back: the tool description, the service's reliability and speed, or the person's awareness. Adoption does not compound by itself, because the calling agent does not remember earlier sessions.
 
 **What success looks like.** Two measures, and both are needed.
 
@@ -105,6 +116,10 @@ The first measure alone can be gamed: a very conservative description sends only
 - **Step or round counts, and the number of sources merged, as evidence of need.** See above.
 - **Query complexity alone as evidence of need.** Useful as a prior and for stratifying, not as a judgement.
 - **Targeting by tenant or user through the description.** See "What the owner hands over".
+- **Call volume as the measure of adoption.** A description that says "always use agentic" raises it and helps nobody.
+- **"No search after an agentic call" as a sign of success.** Calling agents normally keep searching.
+- **Latency or response size as a proxy for need.** Same flaw as step counts.
+- **A validated label as a condition for starting.** See "Proxies first".
 - **Reorganising the instrumentation document by measure.** The internal report already follows the template's structure; a second structure would make the two diverge.
 
 ## Still open
@@ -124,6 +139,8 @@ For the owner or other teams. Note what you find that bears on them, and leave t
 - Privacy decisions on derived features and document identifiers.
 - Whether findings about tenants or users have any other use. The owner set this aside without deciding.
 - Whether a shadow light retrieval is worth its cost. Engineering weighs this.
+- Whether the read call records the document identifier today, and whether a document's source system can be had from its identifier. The MCP team answers this.
+- Whether the research should go beyond measuring the third lever, the person's awareness. The owner confirms this with their manager.
 
 ## Working with the owner
 
