@@ -36,12 +36,7 @@ All three are weighted by person. Automation accounts are reported separately.
 
 There are three levels. Each adds a condition and needs more data than the one before.
 
-```mermaid
-flowchart LR
-    A["All agentic requests"] --> B["Level 1: completed, no fallback"]
-    B --> C["Level 2: not redone by the calling agent"]
-    C --> D["Level 3: later rounds contributed"]
-```
+![Three levels of meaningful agentic usage](diagrams/meaningful-levels.png)
 
 | Level | Condition added | Data it needs | Available |
 |---|---|---|---|
