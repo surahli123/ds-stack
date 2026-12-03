@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "mode": "architecture",
+ "style": 4,
+ "text_policy": "strict",
+ "width": 1280,
+ "height": 560,
+ "title": "Three levels of meaningful agentic usage",
+ "subtitle": "each level adds a condition and needs more data; all three are reported side by side",
+ "containers": [
+  {
+   "id": "c-l",
+   "x": 40,
+   "y": 110,
+   "width": 1180,
+   "height": 170,
+   "label": "Requests that count"
+  },
+  {
+   "id": "c-d",
+   "x": 40,
+   "y": 330,
+   "width": 1180,
+   "height": 180,
+   "label": "Data each level needs"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "all",
+   "kind": "rect",
+   "x": 60,
+   "y": 160,
+   "width": 255,
+   "height": 100,
+   "type_label": "START",
+   "label": "All agentic requests",
+   "fill": "#ffffff",
+   "stroke": "#e5e7eb",
+   "flat": true
+  },
+  {
+   "id": "l1",
+   "kind": "rect",
+   "x": 355,
+   "y": 160,
+   "width": 255,
+   "height": 100,
+   "type_label": "LEVEL 1",
+   "label": "Completed",
+   "fill": "#ffffff",
+   "stroke": "#3b82f6",
+   "flat": true,
+   "sublabel": "no fallback to light",
+   "stroke_width": 1.6
+  },
+  {
+   "id": "l2",
+   "kind": "rect",
+   "x": 650,
+   "y": 160,
+   "width": 255,
+   "height": 100,
+   "type_label": "LEVEL 2",
+   "label": "Not redone",
+   "fill": "#ffffff",
+   "stroke": "#3b82f6",
+   "flat": true,
+   "sublabel": "by the calling agent",
+   "stroke_width": 1.6
+  },
+  {
+   "id": "l3",
+   "kind": "rect",
+   "x": 945,
+   "y": 160,
+   "width": 255,
+   "height": 100,
+   "type_label": "LEVEL 3",
+   "label": "Later rounds",
+   "fill": "#ffffff",
+   "stroke": "#3b82f6",
+   "flat": true,
+   "sublabel": "contributed to the answer",
+   "stroke_width": 1.6
+  },
+  {
+   "id": "d1",
+   "kind": "rect",
+   "x": 355,
+   "y": 385,
+   "width": 255,
+   "height": 105,
+   "type_label": "AVAILABLE NOW",
+   "label": "Status and fallback",
+   "fill": "#ffffff",
+   "stroke": "#e5e7eb",
+   "flat": true,
+   "sublabel": "an upper bound"
+  },
+  {
+   "id": "d2",
+   "kind": "rect",
+   "x": 650,
+   "y": 385,
+   "width": 255,
+   "height": 105,
+   "type_label": "WHEN THE TRACE HAS THEM",
+   "label": "Document identifiers",
+   "fill": "#ffffff",
+   "stroke": "#e5e7eb",
+   "flat": true,
+   "sublabel": "on search and read calls"
+  },
+  {
+   "id": "d3",
+   "kind": "rect",
+   "x": 945,
+   "y": 385,
+   "width": 255,
+   "height": 105,
+   "type_label": "AFTER SERVICE LOGGING",
+   "label": "Step trace",
+   "fill": "#ffffff",
+   "stroke": "#e5e7eb",
+   "flat": true,
+   "sublabel": "and shadow light retrieval"
+  }
+ ],
+ "arrows": [
+  {
+   "id": "a1",
+   "source": "all",
+   "target": "l1",
+   "source_port": "right",
+   "target_port": "left",
+   "flow": "control"
+  },
+  {
+   "id": "a2",
+   "source": "l1",
+   "target": "l2",
+   "source_port": "right",
+   "target_port": "left",
+   "flow": "control"
+  },
+  {
+   "id": "a3",
+   "source": "l2",
+   "target": "l3",
+   "source_port": "right",
+   "target_port": "left",
+   "flow": "control"
+  },
+  {
+   "id": "b1",
+   "source": "d1",
+   "target": "l1",
+   "source_port": "top",
+   "target_port": "bottom",
+   "flow": "read"
+  },
+  {
+   "id": "b2",
+   "source": "d2",
+   "target": "l2",
+   "source_port": "top",
+   "target_port": "bottom",
+   "flow": "read"
+  },
+  {
+   "id": "b3",
+   "source": "d3",
+   "target": "l3",
+   "source_port": "top",
+   "target_port": "bottom",
+   "flow": "read"
+  }
+ ]
+}
