@@ -104,6 +104,7 @@ The plan's pre-launch baseline of current search behaviour depends on this table
 | M4 | Caller identity (`client_name`, `client_version`, `user_agent`, `auth_type`, `credential_id`, `grant_type`) | R1, R2 | |
 | M5 | Status with client cancellation and timeout (`status`, `err_code`) | R2, R4 | |
 | M6 | Join ID shared with the service (J1) | R4, R5 | |
+| M15 | Document identifier on calls to the document read tool, tied to the search calls of the same session (added 2026-12-03; see [`flywheel-and-analysis.md`](flywheel-and-analysis.md)) | R2, R3, R5 | |
 | | **Group 2: needed for the finer analysis** | | |
 | M7 | Stream-level query similarity (`emb_cos_prev`, `emb_cos_max5`, `emb_cos_max5_lag`, `emb_ver`; `ctar` if approved) | R2, R3, R5 | |
 | M8 | Query features of current search calls (`q_chars`, `q_toks`, `query_hash`, `intent_*`; as Table 1) | R2, R3, R4 | |
