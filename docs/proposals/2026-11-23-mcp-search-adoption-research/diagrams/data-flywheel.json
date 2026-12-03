@@ -1,0 +1,345 @@
+{
+ "schema_version": 1,
+ "mode": "architecture",
+ "style": 4,
+ "text_policy": "strict",
+ "width": 1280,
+ "height": 930,
+ "title": "Data flywheel for agentic search adoption",
+ "subtitle": "one turn of the loop; the research covers steps 1 to 3, other teams act in step 4",
+ "containers": [
+  {
+   "id": "c-data",
+   "x": 340,
+   "y": 110,
+   "width": 320,
+   "height": 290,
+   "label": "1. Data"
+  },
+  {
+   "id": "c-measure",
+   "x": 720,
+   "y": 110,
+   "width": 520,
+   "height": 330,
+   "label": "2. Measure"
+  },
+  {
+   "id": "c-diagnose",
+   "x": 720,
+   "y": 500,
+   "width": 520,
+   "height": 370,
+   "label": "3. Diagnose"
+  },
+  {
+   "id": "c-act",
+   "x": 40,
+   "y": 500,
+   "width": 620,
+   "height": 370,
+   "label": "4. Act"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "callers",
+   "kind": "rect",
+   "x": 50,
+   "y": 205,
+   "width": 210,
+   "height": 100,
+   "type_label": "EVERY TURN",
+   "label": "Callers' agents",
+   "sublabel": "call the search tool",
+   "fill": "#ffffff",
+   "stroke": "#3b82f6",
+   "stroke_width": 1.6,
+   "flat": true
+  },
+  {
+   "id": "entry",
+   "kind": "rect",
+   "x": 360,
+   "y": 155,
+   "width": 280,
+   "height": 100,
+   "type_label": "ENTRY SIDE",
+   "label": "Search and read calls",
+   "sublabel": "requested effort, documents",
+   "fill": "#ffffff",
+   "stroke": "#e5e7eb",
+   "flat": true
+  },
+  {
+   "id": "service",
+   "kind": "rect",
+   "x": 360,
+   "y": 280,
+   "width": 280,
+   "height": 100,
+   "type_label": "INSIDE THE SERVICE",
+   "label": "Rounds and sub-searches",
+   "sublabel": "cited documents, fallback",
+   "fill": "#ffffff",
+   "stroke": "#e5e7eb",
+   "flat": true
+  },
+  {
+   "id": "label",
+   "kind": "rect",
+   "x": 850,
+   "y": 155,
+   "width": 260,
+   "height": 90,
+   "type_label": "LABEL OR PROXY",
+   "label": "Was agentic needed?",
+   "fill": "#ffffff",
+   "stroke": "#e5e7eb",
+   "flat": true
+  },
+  {
+   "id": "main",
+   "kind": "rect",
+   "x": 740,
+   "y": 310,
+   "width": 235,
+   "height": 110,
+   "type_label": "MAIN NUMBER",
+   "label": "Meaningful requests",
+   "sublabel": "per active person per week",
+   "fill": "#ffffff",
+   "stroke": "#e5e7eb",
+   "flat": true
+  },
+  {
+   "id": "guard",
+   "kind": "rect",
+   "x": 985,
+   "y": 310,
+   "width": 235,
+   "height": 110,
+   "type_label": "GUARD",
+   "label": "Not-needed share",
+   "sublabel": "of agentic requests",
+   "fill": "#ffffff",
+   "stroke": "#e5e7eb",
+   "flat": true
+  },
+  {
+   "id": "opp",
+   "kind": "rect",
+   "x": 740,
+   "y": 540,
+   "width": 480,
+   "height": 80,
+   "type_label": "OPPORTUNITY LIST",
+   "label": "Task types ranked by gap",
+   "fill": "#ffffff",
+   "stroke": "#e5e7eb",
+   "flat": true
+  },
+  {
+   "id": "lever",
+   "kind": "hexagon",
+   "x": 830,
+   "y": 650,
+   "width": 300,
+   "height": 100,
+   "type_label": "DECISION",
+   "label": "Which lever holds",
+   "sublabel": "adoption back?",
+   "fill": "#ffffff",
+   "stroke": "#3b82f6",
+   "stroke_width": 1.6,
+   "flat": true
+  },
+  {
+   "id": "desc",
+   "kind": "rect",
+   "x": 310,
+   "y": 550,
+   "width": 330,
+   "height": 80,
+   "type_label": "AGENTIC SEARCH TEAM",
+   "label": "Tool description",
+   "sublabel": "if needed requests go to light",
+   "fill": "#ffffff",
+   "stroke": "#e5e7eb",
+   "flat": true
+  },
+  {
+   "id": "rel",
+   "kind": "rect",
+   "x": 310,
+   "y": 660,
+   "width": 330,
+   "height": 80,
+   "type_label": "SERVICE ENGINEERS",
+   "label": "Reliability and speed",
+   "sublabel": "if fallback, timeout or redo",
+   "fill": "#ffffff",
+   "stroke": "#e5e7eb",
+   "flat": true
+  },
+  {
+   "id": "aware",
+   "kind": "rect",
+   "x": 310,
+   "y": 770,
+   "width": 330,
+   "height": 80,
+   "type_label": "PRODUCT",
+   "label": "Awareness of the person",
+   "sublabel": "if only a few people use it",
+   "fill": "#ffffff",
+   "stroke": "#e5e7eb",
+   "flat": true
+  },
+  {
+   "id": "ship",
+   "kind": "rect",
+   "x": 70,
+   "y": 550,
+   "width": 170,
+   "height": 300,
+   "type_label": "ONE AT A TIME",
+   "label": "A change ships",
+   "sublabel": "date recorded",
+   "fill": "#ffffff",
+   "stroke": "#e5e7eb",
+   "flat": true
+  }
+ ],
+ "arrows": [
+  {
+   "id": "a1",
+   "source": "callers",
+   "target": "entry",
+   "source_port": "right",
+   "target_port": "left",
+   "flow": "write"
+  },
+  {
+   "id": "a2",
+   "source": "callers",
+   "target": "service",
+   "source_port": "right",
+   "target_port": "left",
+   "flow": "write"
+  },
+  {
+   "id": "a3",
+   "source": "entry",
+   "target": "label",
+   "source_port": "right",
+   "target_port": "left",
+   "flow": "read"
+  },
+  {
+   "id": "a4",
+   "source": "service",
+   "target": "label",
+   "source_port": "right",
+   "target_port": "left",
+   "flow": "read"
+  },
+  {
+   "id": "a5",
+   "source": "label",
+   "target": "main",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "control"
+  },
+  {
+   "id": "a6",
+   "source": "label",
+   "target": "guard",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "control"
+  },
+  {
+   "id": "a7",
+   "source": "main",
+   "target": "opp",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "control"
+  },
+  {
+   "id": "a8",
+   "source": "guard",
+   "target": "opp",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "control"
+  },
+  {
+   "id": "a9",
+   "source": "opp",
+   "target": "lever",
+   "source_port": "bottom",
+   "target_port": "top",
+   "flow": "control"
+  },
+  {
+   "id": "a10",
+   "source": "lever",
+   "target": "desc",
+   "source_port": "left",
+   "target_port": "right",
+   "flow": "control"
+  },
+  {
+   "id": "a11",
+   "source": "lever",
+   "target": "rel",
+   "source_port": "left",
+   "target_port": "right",
+   "flow": "control"
+  },
+  {
+   "id": "a12",
+   "source": "lever",
+   "target": "aware",
+   "source_port": "left",
+   "target_port": "right",
+   "flow": "control"
+  },
+  {
+   "id": "b0",
+   "source": "desc",
+   "target": "ship",
+   "source_port": "left",
+   "target_port": "right",
+   "flow": "control"
+  },
+  {
+   "id": "b1",
+   "source": "rel",
+   "target": "ship",
+   "source_port": "left",
+   "target_port": "right",
+   "flow": "control"
+  },
+  {
+   "id": "b2",
+   "source": "aware",
+   "target": "ship",
+   "source_port": "left",
+   "target_port": "right",
+   "flow": "control"
+  },
+  {
+   "id": "b9",
+   "source": "ship",
+   "target": "callers",
+   "source_port": "top",
+   "target_port": "bottom",
+   "flow": "control",
+   "label": "next turn"
+  }
+ ]
+}
