@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 930" width="1280" height="930" data-generator="fireworks-tech-graph" data-schema-version="1" data-text-metrics="heuristic-v1" data-style-id="4" data-visual-theme="Notion Clean" data-diagram-type="architecture" data-motion-scene="" data-semantic-profile="generic" data-semantic-valid="true" data-quality-profile="standard" data-max-bends-per-edge="12" data-max-total-bends="100" data-max-route-stretch="5.0" data-max-bridged-crossings="8" data-min-node-gap="0.0" data-min-container-gutter="0.0" data-min-label-clearance="2.0" data-min-segment-length="0.0">
+  <defs>
+    <marker id="arrowA" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowB" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowC" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowE" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowF" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9ca3af"/>
+    </marker>
+    <marker id="arrowG" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9ca3af"/>
+    </marker>
+    <marker id="arrowH" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#d1d5db"/>
+    </marker>
+    <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Microsoft JhengHei', 'SimHei', sans-serif; }
+    .title { font-size: 18px; font-weight: 700; fill: #111827; }
+    .subtitle { font-size: 13px; font-weight: 500; fill: #9ca3af; }
+    .section { font-size: 13px; font-weight: 700; fill: #6b7280; letter-spacing: 1.4px; }
+    .section-sub { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .node-title { font-weight: 700; fill: #111827; }
+    .node-sub { font-weight: 500; fill: #374151; }
+    .node-type { font-size: 11px; font-weight: 700; fill: #6b7280; letter-spacing: 0.08em; }
+    .arrow-label { font-size: 12px; font-weight: 600; fill: #6b7280; }
+    .legend { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .footnote { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .metric-label { font-size: 8.5px; font-weight: 700; fill: #6b7280; text-transform: uppercase; }
+    .metric-value { font-size: 9.5px; font-weight: 700; fill: #111827; }
+    </style>
+  </defs>
+  <rect data-graph-role="background" width="1280.0" height="930.0" fill="#ffffff"/>
+  <text x="48.0" y="48" text-anchor="start" class="title">Data flywheel for agentic search adoption</text>
+  <text x="48.0" y="72" text-anchor="start" class="subtitle">one turn of the loop; the research covers steps 1 to 3, other teams act in step 4</text>
+  <line x1="48" y1="100" x2="1232.0" y2="100" stroke="#e5e7eb" stroke-width="1"/>
+  <g id="c-data" data-graph-role="container" data-container-id="c-data" data-semantic-role="boundary" data-graph-bounds="340,110,660,400">
+  <rect data-graph-role="container" x="340.0" y="110.0" width="320.0" height="290.0" rx="4.0" fill="none" stroke="#e5e7eb" stroke-width="1.4"/>
+  <text x="358.0" y="134.0" class="section">1. DATA</text>
+    <rect id="c-data-header" data-graph-role="reserved" data-reserved-kind="container-header" x="348" y="116" width="76.54" height="30" fill="none" stroke="none"/>
+  </g>
+  <g id="c-measure" data-graph-role="container" data-container-id="c-measure" data-semantic-role="boundary" data-graph-bounds="720,110,1240,440">
+  <rect data-graph-role="container" x="720.0" y="110.0" width="520.0" height="330.0" rx="4.0" fill="none" stroke="#e5e7eb" stroke-width="1.4"/>
+  <text x="738.0" y="134.0" class="section">2. MEASURE</text>
+    <rect id="c-measure-header" data-graph-role="reserved" data-reserved-kind="container-header" x="728" y="116" width="102.28" height="30" fill="none" stroke="none"/>
+  </g>
+  <g id="c-diagnose" data-graph-role="container" data-container-id="c-diagnose" data-semantic-role="boundary" data-graph-bounds="720,500,1240,870">
+  <rect data-graph-role="container" x="720.0" y="500.0" width="520.0" height="370.0" rx="4.0" fill="none" stroke="#e5e7eb" stroke-width="1.4"/>
+  <text x="738.0" y="524.0" class="section">3. DIAGNOSE</text>
+    <rect id="c-diagnose-header" data-graph-role="reserved" data-reserved-kind="container-header" x="728" y="506" width="103.32" height="30" fill="none" stroke="none"/>
+  </g>
+  <g id="c-act" data-graph-role="container" data-container-id="c-act" data-semantic-role="boundary" data-graph-bounds="40,500,660,870">
+  <rect data-graph-role="container" x="40.0" y="500.0" width="620.0" height="370.0" rx="4.0" fill="none" stroke="#e5e7eb" stroke-width="1.4"/>
+  <text x="58.0" y="524.0" class="section">4. ACT</text>
+    <rect id="c-act-header" data-graph-role="reserved" data-reserved-kind="container-header" x="48" y="506" width="69" height="30" fill="none" stroke="none"/>
+  </g>
+  <path id="a1" data-graph-role="edge" data-edge-id="a1" data-source="callers" data-target="entry" data-edge-kind="flow" data-topic-id="" data-flow="write" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="2" data-route-stretch="1.0" data-bridges="" d="M 260,246 L 264,246 L 264,205 L 360,205" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a2" data-graph-role="edge" data-edge-id="a2" data-source="callers" data-target="service" data-edge-kind="flow" data-topic-id="" data-flow="write" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="2" data-route-stretch="1.0" data-bridges="" d="M 260,264 L 264,264 L 264,330 L 360,330" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a3" data-graph-role="edge" data-edge-id="a3" data-source="entry" data-target="label" data-edge-kind="flow" data-topic-id="" data-flow="read" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="2" data-route-stretch="1.0" data-bridges="" d="M 640,205 L 660.4,205 L 660.4,191 L 850,191" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a4" data-graph-role="edge" data-edge-id="a4" data-source="service" data-target="label" data-edge-kind="flow" data-topic-id="" data-flow="read" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="2" data-route-stretch="1.0" data-bridges="" d="M 640,330 L 664,330 L 664,209 L 850,209" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a5" data-graph-role="edge" data-edge-id="a5" data-source="label" data-target="main" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="2" data-route-stretch="1.0" data-bridges="" d="M 971,245 L 971,256 L 857.5,256 L 857.5,310" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a6" data-graph-role="edge" data-edge-id="a6" data-source="label" data-target="guard" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="2" data-route-stretch="1.0" data-bridges="" d="M 989,245 L 989,256 L 1102.5,256 L 1102.5,310" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a7" data-graph-role="edge" data-edge-id="a7" data-source="main" data-target="opp" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="2" data-route-stretch="1.0" data-bridges="" d="M 857.5,420 L 857.5,444 L 971,444 L 971,540" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a8" data-graph-role="edge" data-edge-id="a8" data-source="guard" data-target="opp" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="2" data-route-stretch="1.0" data-bridges="" d="M 1102.5,420 L 1102.5,444 L 989,444 L 989,540" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a9" data-graph-role="edge" data-edge-id="a9" data-source="opp" data-target="lever" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 980,620 L 980,650" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a10" data-graph-role="edge" data-edge-id="a10" data-source="lever" data-target="desc" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="2" data-route-stretch="1.0" data-bridges="" d="M 830,682 L 664,682 L 664,590 L 640,590" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a11" data-graph-role="edge" data-edge-id="a11" data-source="lever" data-target="rel" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 830,700 L 640,700" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a12" data-graph-role="edge" data-edge-id="a12" data-source="lever" data-target="aware" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="2" data-route-stretch="1.0" data-bridges="" d="M 830,718 L 664,718 L 664,810 L 640,810" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="b0" data-graph-role="edge" data-edge-id="b0" data-source="desc" data-target="ship" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="1" data-route-stretch="1.0" data-bridges="" d="M 310,590 L 240,590 L 240,682 L 240,682" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="b1" data-graph-role="edge" data-edge-id="b1" data-source="rel" data-target="ship" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 310,700 L 240,700" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="b2" data-graph-role="edge" data-edge-id="b2" data-source="aware" data-target="ship" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="1" data-route-stretch="1.0" data-bridges="" d="M 310,810 L 240,810 L 240,718 L 240,718" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="b9" data-graph-role="edge" data-edge-id="b9" data-source="ship" data-target="callers" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 155,550 L 155,305" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <g id="node-callers" data-graph-role="node" data-node-id="callers" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="50,205,260,305">
+  <rect x="50.0" y="205.0" width="210.0" height="100.0" rx="4.0" fill="#ffffff" stroke="#3b82f6" stroke-width="1.6"/>
+  <text x="155.0" y="223.0" text-anchor="middle" class="node-type">EVERY TURN</text>
+  <text data-text-role="title" data-full-text="Callers' agents" data-text-max-width="186.0" x="155.0" y="261.0" text-anchor="middle" class="node-title" font-size="18">Callers' agents</text>
+  <text data-text-role="subtitle" data-full-text="call the search tool" data-text-max-width="186.0" x="155.0" y="283.0" text-anchor="middle" class="node-sub" font-size="12">call the search tool</text>
+  </g>
+  <g id="node-entry" data-graph-role="node" data-node-id="entry" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="360,155,640,255">
+  <rect x="360.0" y="155.0" width="280.0" height="100.0" rx="4.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="500.0" y="173.0" text-anchor="middle" class="node-type">ENTRY SIDE</text>
+  <text data-text-role="title" data-full-text="Search and read calls" data-text-max-width="256.0" x="500.0" y="211.0" text-anchor="middle" class="node-title" font-size="18">Search and read calls</text>
+  <text data-text-role="subtitle" data-full-text="requested effort, documents" data-text-max-width="256.0" x="500.0" y="233.0" text-anchor="middle" class="node-sub" font-size="12">requested effort, documents</text>
+  </g>
+  <g id="node-service" data-graph-role="node" data-node-id="service" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="360,280,640,380">
+  <rect x="360.0" y="280.0" width="280.0" height="100.0" rx="4.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="500.0" y="298.0" text-anchor="middle" class="node-type">INSIDE THE SERVICE</text>
+  <text data-text-role="title" data-full-text="Rounds and sub-searches" data-text-max-width="256.0" x="500.0" y="336.0" text-anchor="middle" class="node-title" font-size="18">Rounds and sub-searches</text>
+  <text data-text-role="subtitle" data-full-text="cited documents, fallback" data-text-max-width="256.0" x="500.0" y="358.0" text-anchor="middle" class="node-sub" font-size="12">cited documents, fallback</text>
+  </g>
+  <g id="node-label" data-graph-role="node" data-node-id="label" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="850,155,1110,245">
+  <rect x="850.0" y="155.0" width="260.0" height="90.0" rx="4.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="980.0" y="173.0" text-anchor="middle" class="node-type">LABEL OR PROXY</text>
+  <text data-text-role="title" data-full-text="Was agentic needed?" data-text-max-width="236.0" x="980.0" y="206.0" text-anchor="middle" class="node-title" font-size="18">Was agentic needed?</text>
+  </g>
+  <g id="node-main" data-graph-role="node" data-node-id="main" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="740,310,975,420">
+  <rect x="740.0" y="310.0" width="235.0" height="110.0" rx="4.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="857.5" y="328.0" text-anchor="middle" class="node-type">MAIN NUMBER</text>
+  <text data-text-role="title" data-full-text="Meaningful requests" data-text-max-width="211.0" x="857.5" y="371.0" text-anchor="middle" class="node-title" font-size="18">Meaningful requests</text>
+  <text data-text-role="subtitle" data-full-text="per active person per week" data-text-max-width="211.0" x="857.5" y="393.0" text-anchor="middle" class="node-sub" font-size="12">per active person per week</text>
+  </g>
+  <g id="node-guard" data-graph-role="node" data-node-id="guard" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="985,310,1220,420">
+  <rect x="985.0" y="310.0" width="235.0" height="110.0" rx="4.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="1102.5" y="328.0" text-anchor="middle" class="node-type">GUARD</text>
+  <text data-text-role="title" data-full-text="Not-needed share" data-text-max-width="211.0" x="1102.5" y="371.0" text-anchor="middle" class="node-title" font-size="18">Not-needed share</text>
+  <text data-text-role="subtitle" data-full-text="of agentic requests" data-text-max-width="211.0" x="1102.5" y="393.0" text-anchor="middle" class="node-sub" font-size="12">of agentic requests</text>
+  </g>
+  <g id="node-opp" data-graph-role="node" data-node-id="opp" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="740,540,1220,620">
+  <rect x="740.0" y="540.0" width="480.0" height="80.0" rx="4.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="980.0" y="558.0" text-anchor="middle" class="node-type">OPPORTUNITY LIST</text>
+  <text data-text-role="title" data-full-text="Task types ranked by gap" data-text-max-width="456.0" x="980.0" y="586.0" text-anchor="middle" class="node-title" font-size="18">Task types ranked by gap</text>
+  </g>
+  <g id="node-lever" data-graph-role="node" data-node-id="lever" data-semantic-role="hexagon" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="830,650,1130,750">
+  <path d="M 852.0 650.0 L 1108.0 650.0 L 1130.0 700.0 L 1108.0 750.0 L 852.0 750.0 L 830.0 700.0 Z" fill="#ffffff" stroke="#3b82f6" stroke-width="1.6"/>
+  <text x="980.0" y="668.0" text-anchor="middle" class="node-type">DECISION</text>
+  <text data-text-role="title" data-full-text="Which lever holds" data-text-max-width="248.0" x="980.0" y="706.0" text-anchor="middle" class="node-title" font-size="18">Which lever holds</text>
+  <text data-text-role="subtitle" data-full-text="adoption back?" data-text-max-width="248.0" x="980.0" y="728.0" text-anchor="middle" class="node-sub" font-size="12">adoption back?</text>
+  </g>
+  <g id="node-desc" data-graph-role="node" data-node-id="desc" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="310,550,640,630">
+  <rect x="310.0" y="550.0" width="330.0" height="80.0" rx="4.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="475.0" y="568.0" text-anchor="middle" class="node-type">AGENTIC SEARCH TEAM</text>
+  <text data-text-role="title" data-full-text="Tool description" data-text-max-width="306.0" x="475.0" y="596.0" text-anchor="middle" class="node-title" font-size="18">Tool description</text>
+  <text data-text-role="subtitle" data-full-text="if needed requests go to light" data-text-max-width="306.0" x="475.0" y="618.0" text-anchor="middle" class="node-sub" font-size="12">if needed requests go to light</text>
+  </g>
+  <g id="node-rel" data-graph-role="node" data-node-id="rel" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="310,660,640,740">
+  <rect x="310.0" y="660.0" width="330.0" height="80.0" rx="4.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="475.0" y="678.0" text-anchor="middle" class="node-type">SERVICE ENGINEERS</text>
+  <text data-text-role="title" data-full-text="Reliability and speed" data-text-max-width="306.0" x="475.0" y="706.0" text-anchor="middle" class="node-title" font-size="18">Reliability and speed</text>
+  <text data-text-role="subtitle" data-full-text="if fallback, timeout or redo" data-text-max-width="306.0" x="475.0" y="728.0" text-anchor="middle" class="node-sub" font-size="12">if fallback, timeout or redo</text>
+  </g>
+  <g id="node-aware" data-graph-role="node" data-node-id="aware" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="310,770,640,850">
+  <rect x="310.0" y="770.0" width="330.0" height="80.0" rx="4.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="475.0" y="788.0" text-anchor="middle" class="node-type">PRODUCT</text>
+  <text data-text-role="title" data-full-text="Awareness of the person" data-text-max-width="306.0" x="475.0" y="816.0" text-anchor="middle" class="node-title" font-size="18">Awareness of the person</text>
+  <text data-text-role="subtitle" data-full-text="if only a few people use it" data-text-max-width="306.0" x="475.0" y="838.0" text-anchor="middle" class="node-sub" font-size="12">if only a few people use it</text>
+  </g>
+  <g id="node-ship" data-graph-role="node" data-node-id="ship" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="70,550,240,850">
+  <rect x="70.0" y="550.0" width="170.0" height="300.0" rx="4.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="155.0" y="568.0" text-anchor="middle" class="node-type">ONE AT A TIME</text>
+  <text data-text-role="title" data-full-text="A change ships" data-text-max-width="146.0" x="155.0" y="706.0" text-anchor="middle" class="node-title" font-size="18">A change ships</text>
+  <text data-text-role="subtitle" data-full-text="date recorded" data-text-max-width="146.0" x="155.0" y="728.0" text-anchor="middle" class="node-sub" font-size="12">date recorded</text>
+  </g>
+  <g id="b9-label" data-graph-role="label" data-owner="b9" data-graph-bounds="78,413.5,152,433.5">
+  <rect x="78.0" y="413.5" width="74.0" height="20" rx="6" fill="#ffffff" opacity="0.96"/>
+  <text x="115.0" y="427.5" text-anchor="middle" class="arrow-label">next turn</text>
+  </g>
+</svg>
