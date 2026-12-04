@@ -72,7 +72,13 @@ For each agentic request that completed, compute three values:
 |---|---|
 | Not needed | S is high: one light retrieval found almost all the cited documents |
 | Needed | S is low and L is high: the missing documents came from later rounds |
-| Unclear | Everything else, including requests with no cited documents or no shadow retrieval |
+| Not recoverable | Neither path found documents that support an answer: no cited documents, or an answer the caller redid, with a shadow retrieval that also found nothing useful |
+| Agentic did worse | The shadow light retrieval found documents that the agentic run did not cite and the caller then went back for |
+| Unclear | Everything else, including requests with no shadow retrieval |
+
+The last two verdicts before "unclear" come from published comparisons of single-step and multi-step retrieval (section "What recent work says"). In those studies a sizeable share of questions is answered by neither path, and a small share is answered correctly by the simple path and wrongly by the agentic one. Neither group is evidence of need, and counting them as "needed" or "not needed" would bias both rates. Their definitions here are a first draft, to be tightened when the data is seen.
+
+Expect the "needed" group to be small. In the published comparisons the agentic path changes the outcome for well under a tenth of questions. With early-access traffic, a task type may hold only a handful of needed requests, so task types are kept coarse and every rate is reported with its count.
 
 D does not decide the verdict. It splits the needed requests into two kinds: low overlap means the question was decomposed, and high overlap means it was reworded and searched again. Thresholds are set after we see the distributions. The size of the "unclear" group is reported every turn.
 
@@ -88,6 +94,8 @@ When only light search exists, a task that needs several steps shows up as a cha
 | Documents read from more than one search in the chain | The agent combined sources, which is what agentic search does internally | Document identifier on read calls |
 | Zero or few results before the next search | Marks retry chains so that they can be removed | Result count |
 | Chain length against the same caller's own baseline | Removes the calling agent's habit | User and client, which exist |
+
+A chain is a run of search and read calls from the same user and client with no long gap between them. It is not defined by a session identifier. The current MCP specification no longer has protocol-level sessions, so a session identifier is at best a hint, and the analysis must work without one.
 
 From the agentic tool's early access we also use: the redo rate described above; for people who have both tools, whether their low-overlap chains are replaced by single agentic calls; and requested effort, which is weak because it follows the wording of the description. We do not use latency or response size, which have the same flaw as step counts.
 
@@ -125,9 +133,11 @@ Shape is the calling agent's behaviour, not the task itself, and two agents can 
 
 **3. The constraining lever.**
 
+The first lever is the whole tool definition, not only the description text. Here the caller picks an effort level, which is a parameter value, and recent controlled tests found that the parameter schema moved tool choice more than the description did. So the name, the allowed values and the default of the effort parameter belong to this lever. The version of the tool definition that each call saw is recorded with the call, so that a turn can be compared with the one before it.
+
 | Lever | Sign that it is the constraint | Who acts |
 |---|---|---|
-| Tool description | Needed requests go to light | Agentic search team |
+| Tool definition: the description and the parameter schema | Needed requests go to light | Agentic search team |
 | Reliability and speed | Requests reach agentic, then fall back, time out or are redone | Service engineers |
 | The person's awareness | Usage sits with a few people; most people's agents never try agentic | Product |
 
@@ -154,6 +164,35 @@ Under-routing needs the MCP data scientist's entry-side data, because a request 
 | Shadow light retrieval on a sample | S, the cleanest evidence of need | Service engineers weigh the cost |
 | Source system of a document | The source dimension of task types | To be confirmed |
 
+## Two flywheels, and which one this is
+
+The same traces and labels can drive two loops.
+
+| Loop | What it changes | Cost of a turn | Status here |
+|---|---|---|---|
+| Harness | The tool definition, prompts, retrieval steps and stop rules | Low; no training run | This document |
+| Weights | A model: a fine-tuned router, a distilled search step, or a search agent trained by reinforcement learning | A training run and a release gate | Not planned; kept possible |
+
+This document describes the harness loop. It turns first for most teams, and its owners here are the agentic search team and the service engineers.
+
+The fields this research asks the service to record are also what a weights loop needs: the round of each step, the documents each step found, the cited documents, the stop reason, and whether a cap was hit. Published reward designs for search agents use exactly these, for example a penalty for ending at the round cap, and a penalty for finding evidence and not using it. So the need label can later serve as training data for a router that picks the effort, without new instrumentation.
+
+One constraint decides how far that can go. Training on requests needs their text, and this research neither stores nor reads query text. A weights loop would have to either train a router on features that hold no text, or run inside the service under its own privacy rules. That is a decision for engineering and privacy review, and it is not assumed here.
+
+## What recent work says
+
+A search of work published from October to early December 2026, read from abstracts and summaries and not checked line by line. It supports the method and changes four details, all taken up above.
+
+| Finding | Source type | Effect on this document |
+|---|---|---|
+| Running both a single-step and a multi-step path on the same question, then comparing, is the standard way to decide whether more retrieval was needed. Most questions come out the same either way; a minority gain; some are answered by neither path, and a few get worse | Two papers | Confirms the shadow light retrieval. Adds the verdicts "not recoverable" and "agentic did worse". Sets the expectation that "needed" is a small share |
+| In controlled tests, changes to the parameter schema moved tool choice more than changes to the description. Descriptions that say when to use a tool help. Rewrites by a model make things worse about one time in six unless retested | One paper, two practitioner studies | The first lever becomes the tool definition. Each call records the definition version it saw |
+| The current MCP specification has no protocol-level session. The next release, planned for the end of March 2027, is expected to change how clients discover tools | The specification's roadmap, one practitioner post | Chains are defined without a session identifier. The definition version matters more after launch |
+| Server-side signs of a dissatisfied agent: the same call repeated, the same call with one argument changed, a switch to an overlapping tool, and a session that stops early. Reports should state the share of cases whose outcome could be assessed | Several practitioner posts | Matches the redo signal. The "unclear" share is reported every turn |
+| A loop that changes prompts and tool definitions and a loop that trains weights share the same traces and labels | One guide, one industry paper, two training write-ups | The section above |
+
+Sources: [RASER](https://aclanthology.org/2026.findings-aacl.219.pdf) and [RouteDRAG](https://doi.org/10.48550/arxiv.2610.36444) on when more retrieval is needed; [Which Metadata Matters for LLM Tool Selection in MCP?](https://arxiv.org/abs/2610.14334), [a scoring of 1,274 tool descriptions](https://dev.to/nomunomu0504/we-scored-1274-mcp-tool-descriptions-then-checked-whether-the-scores-predict-what-models-do-27bk) and [a tool confusion study](https://msc35.github.io/cv/blog/mcp-tool-confusion.html) on tool choice; the [MCP roadmap](https://modelcontextprotocol.io/development/roadmap) and [a post on the 2026-07-28 specification](https://dev.to/heinrichneb/everyone-calls-it-mcp-20-the-spec-never-does-and-the-real-change-is-bigger-1383) on the protocol; [MCP observability](https://tryabracadabra.com/blog/mcp-observability/) and [a monitoring guide](https://flowlines.ai/blog/mcp-observability-guide) on server-side signals; [a guide to the two loops](https://productionlearningreview.com/guides/data-flywheel), [an industry paper on a production flywheel](https://aclanthology.org/2026.eacl-industry.33/), [a multi-turn RL write-up](https://aws.amazon.com/blogs/machine-learning/fine-tune-a-search-agent-with-multi-turn-rl-on-amazon-sagemaker-ai/) and [Harness-1](https://arxiv.org/html/2606.02373) on training.
+
 ## Limits
 
 - **Proxies estimate a population.** They do not label single requests reliably.
@@ -164,6 +203,6 @@ Under-routing needs the MCP data scientist's entry-side data, because a request 
 ## Open questions
 
 1. Will engineering run a shadow light retrieval, and on what sample?
-2. Does the read call record the document identifier today, and can it be tied to the search calls in the same session?
+2. Does the read call record the document identifier today, and can it be tied to the search calls of the same user and client?
 3. Is the source system of a document available from its identifier without reading its content?
 4. Which known-type tasks can early-access users run to check the shape types and, later, the label?

@@ -78,7 +78,13 @@ A worked example the owner settled on: for the task "trace how a policy changed 
 
 **Task types without query text.** A task type is a shape (single lookup, retry, multi-source synthesis, broad exploration) plus the source systems its documents came from. Source system is taken to be available; finer document metadata is not.
 
-**What each turn produces.** The three numbers, a list of task types ranked by gap, and which lever holds adoption back: the tool description, the service's reliability and speed, or the person's awareness. Adoption does not compound by itself, because the calling agent does not remember earlier sessions.
+**Five verdicts, not three.** A completed agentic request is judged needed, not needed, not recoverable (neither path found support for an answer), agentic did worse, or unclear. The needed group is expected to be small, so task types stay coarse and every rate is reported with its count.
+
+**No reliance on a session identifier.** A chain is a run of search and read calls from the same user and client with no long gap. The current MCP specification has no protocol-level session.
+
+**This is the harness loop.** The loop changes the tool definition and the service's behaviour. It does not train a model. The same traces could later feed training, which is listed under "Still open".
+
+**What each turn produces.** The three numbers, a list of task types ranked by gap, and which lever holds adoption back: the tool definition (the description and the parameter schema, including the effort parameter), the service's reliability and speed, or the person's awareness. Adoption does not compound by itself, because the calling agent does not remember earlier sessions.
 
 **What success looks like.** Two measures, and both are needed.
 
@@ -141,6 +147,7 @@ For the owner or other teams. Note what you find that bears on them, and leave t
 - Whether a shadow light retrieval is worth its cost. Engineering weighs this.
 - Whether the read call records the document identifier today, and whether a document's source system can be had from its identifier. The MCP team answers this.
 - Whether the research should go beyond measuring the third lever, the person's awareness. The owner confirms this with their manager.
+- Whether the need label is later used to train a model, such as a router that picks the effort. Training needs text that this research does not store, so engineering and privacy review decide.
 
 ## Working with the owner
 
