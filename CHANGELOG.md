@@ -9,6 +9,7 @@ Each version is the one in the plugin manifests (`.claude-plugin/`, `.codex-plug
 - `doc_lint.py` counts Chinese text toward length and flags a number restated across paragraphs, field names in prose and a stale "not checked" line. ds-doc and cold-read cover the reader's vocabulary, the misread and Chinese.
 - Removed `docs/how-it-works.html`. It described the four skills of 0.3, and nothing linked to it; the README covers the same ground.
 - Removed a `.gitignore` rule for transcripts that matched no file. Transcripts are committed on purpose, as the README says.
+- The Makefile gains `ds-verify`, `interrogate`, `ready` and `retro` targets, and the README says a fresh clone has no denylist hook until `make hooks` runs.
 - `tests/test_packaging.py` now fails when a skill has no row in the README's skills table or no mention here, or when the README doesn't name the manifest version.
 
 ## 0.8.0 (2026-11-02)

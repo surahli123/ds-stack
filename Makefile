@@ -1,4 +1,4 @@
-.PHONY: test fixtures hooks selftest verify eval grade lint-doc writing-eval writing-grade plan-eval plan-grade dialogue-eval
+.PHONY: test fixtures hooks selftest verify ds-verify interrogate ready retro eval grade lint-doc writing-eval writing-grade plan-eval plan-grade dialogue-eval
 
 test:            ## unit tests (checks, parser, grader, guard, hook)
 	python3 -m pytest -q
@@ -14,6 +14,18 @@ selftest:        ## safety-envelope self-test for the reference runner
 
 verify:          ## make verify READOUT=readout.md: every number traces to a logged query or check
 	python3 skills/ds-mode/tools/verify_readout.py $(READOUT)
+
+ds-verify:       ## make ds-verify READOUT=readout.md ARGS="--db warehouse.db --request request.md": replay and check a finished readout
+	python3 skills/ds-verify/tools/ds_verify.py $(READOUT) $(ARGS)
+
+interrogate:     ## make interrogate READOUT=readout.md REQUEST=request.md FAMILY=claude: a reviewer of another model family (uses model credits)
+	python3 skills/ds-interrogate/tools/interrogate.py $(READOUT) --request $(REQUEST) --analyst-family $(FAMILY) $(ARGS)
+
+ready:           ## make ready ARGS="--project DIR --db FILE": audit a work project for what ds-mode needs
+	python3 skills/ds-ready/tools/audit.py $(ARGS)
+
+retro:           ## make retro ARGS="--analyses DIR ..." or ARGS="--results eval/results/<dir>": mistakes that repeat
+	python3 skills/ds-retro/tools/retro.py $(ARGS)
 
 eval:            ## three arms x all fixtures x 3 runs (costs model usage)
 	python3 eval/run_arms.py --runs 3 --model sonnet --parallel 6

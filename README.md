@@ -73,7 +73,11 @@ make test                               # unit tests
 make lint-doc DOC=doc.md TYPE=readout   # lint one document
 make selftest                           # safety envelope, including the query log
 make verify READOUT=readout.md          # every number traces to a logged query or check
-make hooks                              # denylist hook (needs DS_OVERLAY_DIR or DS_DENYLIST)
+make ds-verify READOUT=readout.md ARGS="--db <database> --request <request file>"   # replay and check a readout
+make interrogate READOUT=readout.md REQUEST=request.md FAMILY=claude                # second opinion (uses model credits)
+make ready ARGS="--db <database>"       # audit a work project
+make retro ARGS="--analyses <folder> <folder>"                                      # mistakes that repeat
+make hooks                              # denylist hook; a fresh clone has none until you run this (needs DS_OVERLAY_DIR or DS_DENYLIST)
 make eval && make grade RUN=eval/results/<dir>                       # analysis eval
 make writing-eval && make writing-grade RUN=eval/writing/results/<dir>   # writing eval
 ```
