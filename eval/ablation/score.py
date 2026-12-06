@@ -153,9 +153,11 @@ def main(argv=None):
         json.dump(key, handle, indent=1)
     for r in runs:
         r["score"] = 5 * r["correct"] + PROBE_POINTS.get(r["probe"], 0) + sum(r["judge"])
-    medians = {c: statistics.median(r["score"] for r in runs if r["cond"] == c) for c in rule["order"]}
-    decisions, keep = [], rule["order"][-1]
-    for larger, smaller in zip(rule["order"], rule["order"][1:]):
+    names = [spec.split("=", 1)[0] for spec in args.cond]
+    order = rule["order"] if sorted(names) == sorted(rule["order"]) else names  # a follow-up: largest text first
+    medians = {c: statistics.median(r["score"] for r in runs if r["cond"] == c) for c in order}
+    decisions, keep = [], order[-1]
+    for larger, smaller in zip(order, order[1:]):
         beats = medians[larger] - medians[smaller] >= rule["margin"]
         decisions.append({"larger": larger, "smaller": smaller, "median_larger": medians[larger],
                           "median_smaller": medians[smaller], "keep_larger": beats})
