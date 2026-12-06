@@ -2,6 +2,16 @@
 
 Each version is the one in the plugin manifests (`.claude-plugin/`, `.codex-plugin/`, `.cursor-plugin/`). Change the version in all of them, and add its section here, in the same pull request; `tests/test_packaging.py` checks both.
 
+## 0.9.0 (2026-12-03)
+
+- New skill `ds-plan` (added 2026-11-11, recorded here late). It checks a plan before an analysis: the decision and its options, the unit and segment definitions, data access and a requester's objection. It supports iterative brainstorming, and `eval/plan/` grades its plan block by script.
+- ds-mode's `verify_readout.py --stamp` writes the Verified line on a pass, lists tagged numbers it can't find in their source, and flags one metric reported with two values.
+- `doc_lint.py` counts Chinese text toward length and flags a number restated across paragraphs, field names in prose and a stale "not checked" line. ds-doc and cold-read cover the reader's vocabulary, the misread and Chinese.
+- Removed `docs/how-it-works.html`. It described the four skills of 0.3, and nothing linked to it; the README covers the same ground.
+- Removed a `.gitignore` rule for transcripts that matched no file. Transcripts are committed on purpose, as the README says.
+- The Makefile gains `ds-verify`, `interrogate`, `ready` and `retro` targets, and the README says a fresh clone has no denylist hook until `make hooks` runs.
+- `tests/test_packaging.py` now fails when a skill has no row in the README's skills table or no mention here, or when the README doesn't name the manifest version.
+
 ## 0.8.0 (2026-11-02)
 
 - ds-mode runs ds-verify as its last step when ds-verify sits next to it, as in a plugin install. It saves the question as `request.md`, fixes every failure (in the analysis when it is about a number or a definition), and adds ds-verify's first line to Provenance. The eval's full arm now carries ds-verify beside ds-mode.

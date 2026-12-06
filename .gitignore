@@ -2,4 +2,3 @@ __pycache__/
 .pytest_cache/
 .ds-checks.log
 .ds-queries.log
-eval/results/*/transcript.jsonl

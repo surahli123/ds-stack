@@ -6,7 +6,7 @@ A pstack-style plugin for data-science work. It makes an agent's number trustwor
 
 This repo holds only the generic core. Company facts live in a private overlay outside any repo (see [`overlay.example/`](overlay.example/README.md)).
 
-**This is the prototype seed (`v0.3-seed`).** The work side imports it and builds on its internal metric layer; [`docs/porting.md`](docs/porting.md) is the checklist. Changes flow one way, from here to work, so fixes made at work do not come back to this repo. Treat it as a snapshot.
+**This is the prototype seed, at version `0.9.0`.** The work side imports it and builds on its internal metric layer; [`docs/porting.md`](docs/porting.md) is the checklist. Changes flow one way, from here to work, so fixes made at work do not come back to this repo. Treat it as a snapshot.
 
 [`docs/acceptance.md`](docs/acceptance.md) fixes when ds-mode counts as working, per harness and language. The trust bar is review, not autonomy: a data scientist who didn't run the analysis can check a readout in under 10 minutes. Every number in a readout carries a tag (`[q3]`, `[check:mix_shift#1]`, `[given]`) that `verify_readout.py` resolves against the query and check logs.
 
@@ -60,7 +60,7 @@ codex plugin marketplace add surahli123/ds-stack && codex plugin add ds-stack
 
 For Cursor, the `.cursor-plugin/plugin.json` manifest points at `skills/`. To install a single skill instead, copy its folder from `skills/` into your tool's skills directory. The skills are plain SKILL.md files with standard-library Python tools.
 
-Status by tool: in Claude Code the plugin validates, installs, and exposes all four skills (`ds-stack:ds-mode`, `ds-doc`, `doc-tighten`, `cold-read`), and both evals ran there. `ds-plan` was added on 2026-11-11; the plugin still validates, but it hasn't been installed and run yet. In Codex, the acceptance matrix ran on 2026-11-02: Plumbing passes, Correctness and Value fail ([`docs/results.md`](docs/results.md)). Cursor has not been tested yet. The eval runner and `cold_read.py` take any agent CLI through `--agent-cmd` or `DS_AGENT_CMD`; runs without a transcript are graded with `grade.py --allow-no-transcript` and reported as unverified isolation. In the eval's full arm, the skill is pointed to from a `CLAUDE.md` note, which another agent may not read; check that first when porting.
+Status by tool: in Claude Code the plugin validates and installs. At 0.3 it exposed the four skills it then held (`ds-stack:ds-mode`, `ds-doc`, `doc-tighten`, `cold-read`), and the analysis and writing evals ran there. `ds-plan` was added on 2026-11-11; the plugin still validates, but it hasn't been installed and run yet. In Codex, the acceptance matrix ran on 2026-11-02: Plumbing passes, Correctness and Value fail ([`docs/results.md`](docs/results.md)). Cursor has not been tested yet. The eval runner and `cold_read.py` take any agent CLI through `--agent-cmd` or `DS_AGENT_CMD`; runs without a transcript are graded with `grade.py --allow-no-transcript` and reported as unverified isolation. In the eval's full arm, the skill is pointed to from a `CLAUDE.md` note, which another agent may not read; check that first when porting.
 
 ## Results so far
 
@@ -73,7 +73,11 @@ make test                               # unit tests
 make lint-doc DOC=doc.md TYPE=readout   # lint one document
 make selftest                           # safety envelope, including the query log
 make verify READOUT=readout.md          # every number traces to a logged query or check
-make hooks                              # denylist hook (needs DS_OVERLAY_DIR or DS_DENYLIST)
+make ds-verify READOUT=readout.md ARGS="--db <database> --request <request file>"   # replay and check a readout
+make interrogate READOUT=readout.md REQUEST=request.md FAMILY=claude                # second opinion (uses model credits)
+make ready ARGS="--db <database>"       # audit a work project
+make retro ARGS="--analyses <folder> <folder>"                                      # mistakes that repeat
+make hooks                              # denylist hook; a fresh clone has none until you run this (needs DS_OVERLAY_DIR or DS_DENYLIST)
 make eval && make grade RUN=eval/results/<dir>                       # analysis eval
 make writing-eval && make writing-grade RUN=eval/writing/results/<dir>   # writing eval
 ```
