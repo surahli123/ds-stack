@@ -1,6 +1,6 @@
 # Doc types
 
-Four types cover almost every doc in the source corpus. Each one has a job, a reader, a skeleton and a word budget. The budget counts the body only; an appendix is outside it. `doc-tighten` enforces the budget.
+Four types cover almost every doc in the source corpus. Each one has a job, a reader, a skeleton and a word budget. The budget counts the body, and an appendix at half weight. `doc-tighten` enforces the budget.
 
 ## Readout (analysis or experiment result)
 

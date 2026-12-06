@@ -60,3 +60,10 @@ def test_every_skill_is_named_in_the_plugin_description():
     for skill in os.listdir(SKILLS):
         if os.path.isdir(os.path.join(SKILLS, skill)):
             assert skill in description, f"{skill} is missing from the plugin description"
+
+
+def test_the_readme_skills_table_has_a_row_for_every_skill():
+    with open(os.path.join(ROOT, "README.md"), encoding="utf-8") as handle:
+        rows = re.findall(r"^\| `([a-z-]+)` \|", handle.read(), re.M)
+    folders = sorted(d for d in os.listdir(SKILLS) if os.path.isdir(os.path.join(SKILLS, d)))
+    assert sorted(rows) == folders
