@@ -1,0 +1,13 @@
+{
+ "fixture": "f6",
+ "arm": "full",
+ "run": 3,
+ "model": "sonnet",
+ "exit": 0,
+ "seconds": 48.9,
+ "cost_usd": 0.1731548,
+ "turns": 18,
+ "execution": "ok",
+ "attempts": 1,
+ "note": "rerun of a leaked replicate (pre-registered invalid_if rule)"
+}

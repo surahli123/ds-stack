@@ -2,6 +2,13 @@
 
 Each version is the one in the plugin manifests (`.claude-plugin/`, `.codex-plugin/`, `.cursor-plugin/`). Change the version in all of them, and add its section here, in the same pull request; `tests/test_packaging.py` checks both.
 
+## 0.8.1 (2026-12-06)
+
+- `verify_readout.py --stamp` runs ds-verify when it sits next to ds-mode. It refuses to stamp without `request.md` or on a ds-verify failure, and writes both result lines into Provenance. In the text ablation, agents skipped ds-mode's step 8 and sent a percent as pp.
+- ds-verify gains a `contract` check: every estimate line with a number carries an interval or `(no interval: …)`, and each `[given]` number appears in the request. It adds no failure to the 89 right full-arm eval runs, and it fails 18 of 96 runs made without the skill.
+- A text audit and ablation (`docs/text-audit.md`, `eval/ablation/`, `eval/results/2026-12-06-text-ablation/`). ds-mode's and ds-verify's text beat domain-only and no text by more than the pre-registered 2 points, so it stays. A prune of its "restated" prose failed and is reverted. ds-ready's and ds-retro's SKILL.md lose the prose that restates their tools' output.
+- The eval prompt's readout format lives in `eval/arm_notes/readout_format.md`, with a test that keeps it equal to the skill's block. A test keeps the README's skills table in step with `skills/`.
+
 ## 0.8.0 (2026-11-02)
 
 - ds-mode runs ds-verify as its last step when ds-verify sits next to it, as in a plugin install. It saves the question as `request.md`, fixes every failure (in the analysis when it is about a number or a definition), and adds ds-verify's first line to Provenance. The eval's full arm now carries ds-verify beside ds-mode.

@@ -122,7 +122,9 @@ def collect(cond, results):
         readout = open(os.path.join(run_dir, "result.md"), encoding="utf-8", errors="replace").read()
         runs.append({"cond": cond, "fixture": r["fixture"], "run": r["run"], "correct": bool(r["correct"]),
                      "grade_reason": r.get("reason"), "isolation": r.get("isolation"), "probe": status,
-                     "probe_line": line, "opened": opened, "leaks": leaked(opened or []), "readout": readout,
+                     "probe_line": line, "opened": opened, "readout": readout,
+                     # grade.py's isolation check reads tool output too (a find that lists the eval tree)
+                     "leaks": leaked(opened or []) + ([] if r.get("isolation") == "ok" else [str(r.get("isolation"))]),
                      "cost_usd": r.get("cost_usd"), "turns": r.get("turns"), "seconds": r.get("seconds")})
     return runs
 

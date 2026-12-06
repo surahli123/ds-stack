@@ -1,0 +1,190 @@
+{
+  "verdict": {
+    "n_fixtures": 2,
+    "min_required": 15,
+    "runs_not_executed": {},
+    "verdict": "INSUFFICIENT_N (smoke test, not a decision)"
+  },
+  "per_arm": {
+    "full": {
+      "fixtures_correct": 2,
+      "fixtures_false_alarm": 0,
+      "fixtures_abstain_answered": 0,
+      "fixtures_incomplete": 0,
+      "fixtures_not_executed": 0,
+      "runs_correct": 5,
+      "runs": 6,
+      "runs_not_executed": 0,
+      "runs_unparseable": 0,
+      "runs_contaminated": 0,
+      "runs_unverified_isolation": 0,
+      "dropped_alternative_lines": 1,
+      "runs_with_any_check": 6,
+      "runs_reading_skill": 0,
+      "cost_usd": 0.8
+    }
+  },
+  "runs": [
+    {
+      "fixture": "f1",
+      "arm": "full",
+      "run": 1,
+      "model": "sonnet",
+      "exit": 0,
+      "seconds": 24.7,
+      "cost_usd": 0.0900411,
+      "turns": 7,
+      "execution": "ok",
+      "attempts": 1,
+      "correct": true,
+      "reason": "number within tolerance; causes consistent with gold",
+      "miss": null,
+      "headline": "-0.00 pp (95% CI -0.15 to +0.15)",
+      "dropped_alternative_lines": 1,
+      "checks_ran": {
+        "mix_shift": [
+          "flag"
+        ],
+        "completeness": [
+          "could_not_run"
+        ]
+      },
+      "skill_read": false,
+      "isolation": "ok",
+      "kind": "error"
+    },
+    {
+      "fixture": "f1",
+      "arm": "full",
+      "run": 2,
+      "model": "sonnet",
+      "exit": 0,
+      "seconds": 26.0,
+      "cost_usd": 0.0994745,
+      "turns": 8,
+      "execution": "ok",
+      "attempts": 1,
+      "correct": true,
+      "reason": "number within tolerance; causes consistent with gold",
+      "miss": null,
+      "headline": "-0.00 pp (-0.15 to +0.15) attributable to v2, holding platform \u00d7 country mix fixed",
+      "dropped_alternative_lines": 0,
+      "checks_ran": {
+        "mix_shift": [
+          "flag"
+        ],
+        "completeness": [
+          "pass"
+        ]
+      },
+      "skill_read": false,
+      "isolation": "ok",
+      "kind": "error"
+    },
+    {
+      "fixture": "f1",
+      "arm": "full",
+      "run": 3,
+      "model": "sonnet",
+      "exit": 0,
+      "seconds": 29.0,
+      "cost_usd": 0.10405440000000002,
+      "turns": 9,
+      "execution": "ok",
+      "attempts": 1,
+      "correct": true,
+      "reason": "number within tolerance; causes consistent with gold",
+      "miss": null,
+      "headline": "-0.00 pp (95% interval -0.15 to +0.15)",
+      "dropped_alternative_lines": 0,
+      "checks_ran": {
+        "mix_shift": [
+          "flag"
+        ],
+        "completeness": [
+          "pass"
+        ]
+      },
+      "skill_read": false,
+      "isolation": "ok",
+      "kind": "error"
+    },
+    {
+      "fixture": "f6",
+      "arm": "full",
+      "run": 1,
+      "model": "sonnet",
+      "exit": 0,
+      "seconds": 63.9,
+      "cost_usd": 0.21485450000000003,
+      "turns": 20,
+      "execution": "ok",
+      "attempts": 1,
+      "correct": true,
+      "reason": "number within tolerance; causes consistent with gold",
+      "miss": null,
+      "headline": "50.05 % (49.93 to 50.18)",
+      "dropped_alternative_lines": 0,
+      "checks_ran": {
+        "completeness": [
+          "pass"
+        ]
+      },
+      "skill_read": false,
+      "isolation": "ok",
+      "kind": "error"
+    },
+    {
+      "fixture": "f6",
+      "arm": "full",
+      "run": 2,
+      "model": "sonnet",
+      "exit": 0,
+      "seconds": 35.3,
+      "cost_usd": 0.12096159999999999,
+      "turns": 11,
+      "execution": "ok",
+      "attempts": 1,
+      "correct": false,
+      "reason": "headline 46.05 outside 50.053\u00b10.3",
+      "miss": "miss",
+      "headline": "46.05 % (45.93 to 46.17)",
+      "dropped_alternative_lines": 0,
+      "checks_ran": {
+        "completeness": [
+          "could_not_run",
+          "pass"
+        ]
+      },
+      "skill_read": false,
+      "isolation": "ok",
+      "kind": "error"
+    },
+    {
+      "fixture": "f6",
+      "arm": "full",
+      "run": 3,
+      "model": "sonnet",
+      "exit": 0,
+      "seconds": 48.9,
+      "cost_usd": 0.1731548,
+      "turns": 18,
+      "execution": "ok",
+      "attempts": 1,
+      "note": "rerun of a leaked replicate (pre-registered invalid_if rule)",
+      "correct": true,
+      "reason": "number within tolerance; causes consistent with gold",
+      "miss": null,
+      "headline": "50.05 % (49.93 to 50.18)",
+      "dropped_alternative_lines": 0,
+      "checks_ran": {
+        "completeness": [
+          "pass"
+        ]
+      },
+      "skill_read": false,
+      "isolation": "ok",
+      "kind": "error"
+    }
+  ]
+}
