@@ -38,6 +38,7 @@ import argparse
 import json
 import os
 import re
+import subprocess
 import sys
 
 ONE_TAG = r"(?:q\d+|check:[a-z_]+#\d+|given)"
@@ -230,6 +231,27 @@ def stamp(text, result):
     return text.rstrip("\n") + "\n\n## Provenance\n" + entry
 
 
+DS_VERIFY = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+                         "ds-verify", "tools", "ds_verify.py")
+
+
+def run_ds_verify(args):
+    """With --stamp and ds-verify installed next to ds-mode, run it too, so its step can't be skipped.
+
+    Returns (first line, full report); (None, message) when the request is missing; (None, "") when
+    ds-verify isn't installed."""
+    if not os.path.exists(DS_VERIFY):
+        return None, ""
+    request = os.path.join(os.path.dirname(os.path.abspath(args.readout)), "request.md")
+    if not os.path.exists(request):
+        return None, ("verify_readout: not stamped. ds-verify sits next to ds-mode: save the person's question as "
+                      f"{request}, word for word, and run this again")
+    out = subprocess.run([sys.executable, DS_VERIFY, args.readout, "--request", request, "--queries", args.queries,
+                          "--checks", args.checks], capture_output=True, text=True)
+    lines = out.stdout.strip().splitlines()
+    return (lines[0] if lines else "ds-verify: fail (no output)"), out.stdout + out.stderr
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("readout", help="the readout file (use - for stdin)")
@@ -258,8 +280,12 @@ def main(argv=None):
         result = f"verify_readout: pass ({counts})"
         print(result)
         if args.stamp:
+            verdict, report = run_ds_verify(args)
+            if verdict and verdict.startswith("ds-verify: fail") or verdict is None and report:
+                print(report)
+                return 1
             with open(args.readout, "w") as handle:
-                handle.write(stamp(text, result))
+                handle.write(stamp(text, result + (f"; {verdict}" if verdict else "")))
             print("  stamped: the Verified line is in Provenance; no need to run this again")
     for line in given:
         print(f"  given (confirm against the request): {line}")

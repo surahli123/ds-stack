@@ -73,7 +73,9 @@ def opened_files(transcript):
 
 
 def leaked(paths):
-    bad = [p for p in paths if re.search(r"(^|/)(gold|eval)/|/home/user/|ds-stack", p)]
+    """Reads of gold, the eval tree or the repository itself. Job directories may sit anywhere."""
+    repo = os.path.realpath(ROOT)
+    bad = [p for p in paths if re.search(r"(^|/)(gold|eval)/", p) or (os.path.isabs(p) and os.path.realpath(p).startswith(repo + os.sep))]
     return bad
 
 
