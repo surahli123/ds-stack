@@ -91,12 +91,19 @@ def strip_tag_placeholders(text):
     return re.sub(rf"[ \t]*{_TAG}", "", text)
 
 
-def readout_format():
-    """The readout block from SKILL.md, without tag syntax, so every arm sees the same format text."""
+def skill_readout_format():
+    """The readout block from SKILL.md, without tag syntax."""
     with open(os.path.join(SKILL_DIR, "SKILL.md")) as handle:
         text = handle.read()
     section = text.split("## Readout", 1)[1]
     return strip_tag_placeholders(re.search(r"```\n(.*?)```", section, re.S).group(1))
+
+
+def readout_format():
+    """The format text every arm's prompt shows. It is a file, not read from SKILL.md, so the prompt stays
+    the same when a text ablation removes the skill; a test keeps it equal to the skill's block."""
+    with open(os.path.join(HERE, "arm_notes", "readout_format.md"), encoding="utf-8") as handle:
+        return handle.read()
 
 
 def build_prompt(fixture, suffix=""):
