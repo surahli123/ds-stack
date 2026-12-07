@@ -4,15 +4,16 @@ This is a summary of the discussion between the project owner (the search data s
 
 It sits in a public repository, so it uses the same placeholders as the other files and gives no internal names or observed numbers. Resolve the placeholders by following `meta-prompt.md`.
 
-## The anchor, in five lines
+## The anchor, in six lines
 
 If you read nothing else, hold on to these.
 
 1. The subject is the inside of the agentic search service: its sub-searches and the logic that connects them. The MCP entry side belongs to the MCP team.
 2. The question is which types of task truly need agentic search. Findings are about task types, not tenants or users.
-3. The owner does research. The owner does not build the service, write the tool description or evaluate description changes.
+3. The owner does research. The owner does not build the service, write the tool definition or evaluate changes to it.
 4. Need is judged by what later rounds contributed, never by how many steps were run.
-5. Do the work and report. Do not reopen what is settled below, and do not redo what has already been answered.
+5. The goal is meaningful usage, not call volume.
+6. Do the work and report. Do not reopen what is settled below, and do not redo what has already been answered.
 
 ## How to use this file
 
