@@ -13,12 +13,15 @@ Read these two, in this order. Together they are the current state of the work.
 
 Where another file in this folder disagrees with these two, these two are right.
 
+A person who wants the proposal on one page should read [`flywheel-summary.md`](flywheel-summary.md). An agent doing the work should read the full method.
+
 ## Every file and its status
 
 | File | What it is | Status |
 |---|---|---|
 | [`context-and-decisions.md`](context-and-decisions.md) | The record of decisions and the guard against drift | Current |
 | [`flywheel-and-analysis.md`](flywheel-and-analysis.md) | The analysis method | Current |
+| [`flywheel-summary.md`](flywheel-summary.md) | One-page summary of the method, for engineers and managers | Current |
 | [`instrumentation-requirements.md`](instrumentation-requirements.md) | What the service should record, what is assumed on the MCP side, and the join between them | Current as a template. The internal instrumentation document, adapted from it, is the working copy |
 | [`mcp-data-checklist.md`](mcp-data-checklist.md) | One-page confirmation request for the MCP team | Current |
 | [`research-plan.md`](research-plan.md) | The original plan: research questions, hypotheses, workstreams, timeline | Reference. Sections 4.3 to 4.5 (latent demand, adoption funnel, value) are superseded by `flywheel-and-analysis.md` |
