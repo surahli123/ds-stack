@@ -8,7 +8,7 @@ This folder is public, so it is anonymised: internal names are placeholders and 
 
 Read these two, in this order. Together they are the current state of the work.
 
-1. [`context-and-decisions.md`](context-and-decisions.md): what is decided, what was tried and dropped, and what is still open. Its first section is a five-line anchor.
+1. [`context-and-decisions.md`](context-and-decisions.md): what is decided, what was tried and dropped, and what is still open. Its first section is a six-line anchor.
 2. [`flywheel-and-analysis.md`](flywheel-and-analysis.md): the method. The loop, the numbers, the need label and its proxies, task types, and what each turn produces.
 
 Where another file in this folder disagrees with these two, these two are right.
