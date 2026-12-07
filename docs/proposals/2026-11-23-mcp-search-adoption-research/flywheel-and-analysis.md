@@ -1,5 +1,7 @@
 # Data flywheel and analysis method (2026-12-03)
 
+This is the full method. A one-page version for readers who need the proposal and not the detail is in [`flywheel-summary.md`](flywheel-summary.md).
+
 ## Summary
 
 The goal is meaningful usage of agentic search, not call volume. We run the analysis as a loop that repeats with every change to the tool or the service. Each turn produces the same three things: one main number, a list of task types ranked by unmet demand, and a statement of which lever is holding adoption back.
