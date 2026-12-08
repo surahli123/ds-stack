@@ -38,7 +38,7 @@ done
 python3 ~/ds-stack/safety/selftest.py
 ```
 
-Every line of the self-test must start with `ok`. An existing skill folder is moved aside, never deleted. The skills must sit side by side: ds-mode's last step runs ds-verify from `../ds-verify`, and ds-verify, ds-interrogate and ds-ready use ds-mode's tools.
+Every line of the self-test must start with `ok`. An existing skill folder is moved aside, never deleted. The skills must sit side by side: ds-mode's last step runs ds-verify from `../ds-verify`, and ds-verify and ds-interrogate use ds-mode's tools.
 
 ### 4. Run f1 in a fresh Codex run
 

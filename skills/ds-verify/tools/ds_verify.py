@@ -388,6 +388,35 @@ def check_estimand(text, request=None, checks=None):
     return results
 
 
+# --- contract ----------------------------------------------------------------------------------------------
+
+INTERVAL = re.compile(r"\((?:[^)]*?(?:\bCI\b|interval|区间|±|\+/-|\bto\b|至|到|~|\d\s*[–—,，]\s*[-+−]?\d)[^)]*|no interval:[^)]*)\)", re.I)
+
+
+def check_contract(text, request, given):
+    """The readout's fixed rules a script can read: an interval on every estimate, [given] numbers from the request."""
+    results = []
+    lines = estimate_lines(text)
+    for name, line in lines.items():
+        body = vr.TAGS.sub(" ", body_of(line))
+        if first_number(body) is None or re.search(r"not (?:identified|computed)|can'?t tell", body, re.I):
+            continue
+        if not INTERVAL.search(body):
+            results.append(finding("contract", "fail", f"the {name} line has a number but no interval; add the 95% "
+                                                       f"interval or '(no interval: <reason>)': {line}"))
+    if request is not None:
+        asked = values_in(request, [])
+        for line in given:
+            tags = set(re.findall(r"q\d+|check:[a-z_]+#\d+|given", line))
+            if tags != {"given"}:
+                continue
+            missing = [n for n in vr.numbers_in(vr.TAGS.sub(" ", line)) if not any(close(n, v) for v in asked)]
+            if missing:
+                results.append(finding("contract", "fail", f"[given] marks {', '.join(missing)}, which the request "
+                                                           f"doesn't state; cite the query or check instead: {line.strip()}"))
+    return results or [finding("contract", "pass", "every estimate has an interval and every [given] number is in the request")]
+
+
 # --- alternatives --------------------------------------------------------------------------------------------
 
 def alternative_lines(text):
@@ -773,7 +802,8 @@ def run_all(text, queries, checks, db=None, overlay=None, request=None):
                 + guarded("estimand", check_estimand, text, request, checks)
                 + guarded("alternatives", check_alternatives, text, checks)
                 + guarded("flags", check_flags, text, checks)
-                + guarded("overlay", check_overlay, text, overlay, request, queries, checks, db))
+                + guarded("overlay", check_overlay, text, overlay, request, queries, checks, db)
+                + guarded("contract", check_contract, text, request, given))
     counts = {status: sum(f["status"] == status for f in findings) for status in STATUSES}
     verdict = "fail" if counts["fail"] else "unverified" if counts["could_not_verify"] else "pass"
     return {"verdict": verdict, "counts": counts, "findings": findings, "given": given,

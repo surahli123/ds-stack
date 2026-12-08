@@ -1,0 +1,2022 @@
+{
+ "files": [
+  {
+   "path": "skills/ds-mode/SKILL.md",
+   "bytes": 13060,
+   "claims": [
+    {
+     "line": 4,
+     "excerpt": "Use for analysis producing a number someone acts on",
+     "class": "judgment",
+     "evidence": "frontmatter trigger description",
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 14,
+     "excerpt": "You own the number and the inference",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 16,
+     "excerpt": "every number you report carries a tag a script resolves",
+     "class": "enforced",
+     "evidence": "skills/ds-mode/tools/verify_readout.py:178-204 verify() fails untagged numbers / unresolved tags",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 16,
+     "excerpt": "reviewer should check it in under 10 minutes",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 20,
+     "excerpt": "This is a draft, to be replaced with analyst's moves",
+     "class": "judgment",
+     "evidence": "placeholder; consider deleting from agent-facing text",
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 22,
+     "excerpt": "Restate question in one sentence; requester's guess is one alternative",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": false,
+     "rewrite": "Restate the question in one sentence and name the decision; treat the requester's cause as one alternative."
+    },
+    {
+     "line": 22,
+     "excerpt": "use ds-plan first if question/population/comparison unsettled",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": false,
+     "rewrite": "If question, population or comparison is unsettled, run ds-plan first; otherwise resolve meaning-changing choices before computing."
+    },
+    {
+     "line": 23,
+     "excerpt": "Take metric from metrics.json in overlay when it is there",
+     "class": "enforced",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:688-730 check_overlay fails when Metric line/SQL lacks overlay numerator, denominator, filters",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 23,
+     "excerpt": "never search the filesystem for metrics.json",
+     "class": "enforceable",
+     "evidence": "PreToolUse hook denying Glob/find/grep for metrics.json outside $DS_OVERLAY_DIR",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 23,
+     "excerpt": "Otherwise write definition into readout labeled [guess]",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py check_overlay: when no overlay metric matches (currently 'skipped', :731), fail unless Metric line contains '[guess]' or 'metrics.json'",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 25,
+     "excerpt": "Two readings, materially different numbers: ask before computing",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 26,
+     "excerpt": "If data can't answer it, say so up front",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 27,
+     "excerpt": "every period complete (completeness)",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: new 'coverage' check: for each distinct as_of among cited queries require a completeness entry in the check log",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 27,
+     "excerpt": "After any join, compare row counts (fanout)",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: if any cited/reached query SQL contains JOIN, require a fanout check whose 'from' names it",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 27,
+     "excerpt": "count dropped rows with other key: dropped_with_other_key",
+     "class": "enforced",
+     "evidence": "skills/ds-mode/checks/fanout.py:338-341 flags inner-join drops until dropped_with_other_key passed; skills/ds-verify/tools/ds_verify.py:462-487 check_flags fails unreported flags",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 27,
+     "excerpt": "reconcile one number against dashboard, record in Provenance",
+     "class": "judgment",
+     "evidence": "presence of Reconciled line enforced at skills/ds-mode/tools/verify_readout.py:174-175; substance is judgment",
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 29,
+     "excerpt": "finest grain keeping ~100 units per cell",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py/mix_shift.py: warn when details.smallest_segment_n < 100 (already computed at mix_shift.py:86,121)",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 29,
+     "excerpt": "rerun at one coarser grain; if disagree report both",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: when a mix_shift is cited, require >=2 mix_shift log entries with different segment counts and from same queries",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 30,
+     "excerpt": "For an experiment, run srm before reading any lift",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: if readout says randomized/experiment/A-B or Causal effect names such design, require an srm entry in check log with ts before the lift query",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 31,
+     "excerpt": "Always consider mix-shift, seasonality, DOW, completeness, logging, requester's cause",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py check_alternatives: keyword-match each standing alternative among alternative_lines; warn/fail per missing one",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 31,
+     "excerpt": "The evidence names a check or a query result",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:453-454 only warns for untagged 'ruled in'; make every ruled in/out line require a [q]/[check] tag (fail)",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 31,
+     "excerpt": "Not applicable for seasonality: cite per-period count, name outliers",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": false,
+     "rewrite": "To rule out seasonality, cite a logged per-period count and name any period several times its neighbours."
+    },
+    {
+     "line": 31,
+     "excerpt": "Label each conclusion measured, inferred or guess",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py check_alternatives: fail an alternative line lacking [measured|inferred|guess] (LABELS regex exists at skills/ds-mode/tools/verify_readout.py:45)",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 32,
+     "excerpt": "run verify_readout.py --stamp; pass writes Verified line",
+     "class": "restates",
+     "evidence": "skills/ds-mode/tools/verify_readout.py:220-230,258-263 stamp()",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 33,
+     "excerpt": "run ds_verify.py readout.md --request request.md [--db]",
+     "class": "restates",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:797-818 main()",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 33,
+     "excerpt": "save request word for word, without these instructions",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 34,
+     "excerpt": "FAIL about number/definition fixed by rerunning queries",
+     "class": "judgment",
+     "evidence": "partly backed by replay skills/ds-verify/tools/ds_verify.py:204-232",
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 35,
+     "excerpt": "Never clear a FAIL by pasting a result or editing a query log",
+     "class": "enforced",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:218-229 check_replay: pasted -> could_not_verify, edited rows -> fail; :255-266 sources",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 35,
+     "excerpt": "Never edit a check's output",
+     "class": "enforceable",
+     "evidence": "skills/ds-mode/checks/run.py/_common.emit: also log the input spec; skills/ds-verify/tools/ds_verify.py: rerun each logged check on its spec and compare status/details",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 35,
+     "excerpt": "[given] for a number stated in the request",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: for each [given] line, every number on it must occur in request.md (request already loaded); fail otherwise",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 35,
+     "excerpt": "The Headline cites the query or check that produced it",
+     "class": "enforced",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:237-266 check_sources -> could_not_verify for Headline not in cited output",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 36,
+     "excerpt": "Same FAIL after two honest reruns: keep, quote under Caveats",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 38,
+     "excerpt": "unverified fine when cause outside your control",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 42,
+     "excerpt": "query.py enforces envelope, prints id, logs to .ds-queries.log",
+     "class": "restates",
+     "evidence": "skills/ds-mode/tools/guarded_query.py:92-163 classify/_check_size/_execute; :213-229 run_logged",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 42,
+     "excerpt": "Don't query the data any other way",
+     "class": "enforceable",
+     "evidence": "PreToolUse hook blocking sqlite3/DB clients outside query.py; untagged numbers already fail (skills/ds-mode/tools/verify_readout.py:183-184)",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 42,
+     "excerpt": "--as-of <last complete period> on every query",
+     "class": "enforceable",
+     "evidence": "skills/ds-mode/tools/query.py:65 make --as-of required (exit 3 without it) or verify_readout fail when cited query has as_of null",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 42,
+     "excerpt": "log outside results with --pasted --sql --columns --rows",
+     "class": "restates",
+     "evidence": "skills/ds-mode/tools/query.py:80-86, skills/ds-mode/tools/guarded_query.py:232-245",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 42,
+     "excerpt": "numbers you work out yourself: log them all in one --pasted call",
+     "class": "enforceable",
+     "evidence": "skills/ds-mode/tools/verify_readout.py:266-267 only lists unsourced numbers; make unsourced numbers on estimate lines a fail (or ds_verify sources warn->fail)",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 42,
+     "excerpt": "When a query computes a metric, add --metric",
+     "class": "enforceable",
+     "evidence": "skills/ds-mode/tools/verify_readout.py: fail when a query cited on Headline/Observed has no 'metric' field",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 46,
+     "excerpt": "checks/run.py <check> --json; --list shows usage",
+     "class": "restates",
+     "evidence": "skills/ds-mode/checks/run.py:32-59",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 46,
+     "excerpt": "Add from: q<n> to the spec",
+     "class": "enforced",
+     "evidence": "skills/ds-mode/tools/verify_readout.py:199-204 fails a cited check with no 'from' or with unran sources; skills/ds-mode/checks/run.py:75-79 validates format",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 46,
+     "excerpt": "Each check prints JSON line with id, logs to .ds-checks.log",
+     "class": "restates",
+     "evidence": "skills/ds-mode/checks/_common.py:153-160 emit()",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 48,
+     "excerpt": "Check table: completeness/fanout/mix_shift/srm run-when",
+     "class": "restates",
+     "evidence": "skills/ds-mode/checks/run.py:32-43 USAGE",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 57,
+     "excerpt": "pass: nothing found",
+     "class": "restates",
+     "evidence": "skills/ds-mode/checks/run.py:12-13 docstring",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 58,
+     "excerpt": "mix_shift flag: Answer must say how much is mix vs within",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: if a logged mix_shift is flag, Answer section must contain 'mix' and 'within' with two numbers tagged to that check",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 59,
+     "excerpt": "fail must change answer or readout shows why not; else can't tell",
+     "class": "judgment",
+     "evidence": "reporting is enforced at skills/ds-verify/tools/ds_verify.py:462-487; consequence is judgment",
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 60,
+     "excerpt": "could not run from your call: fix the call and rerun",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 61,
+     "excerpt": "could not run because data can't support it: answer anyway, caveat",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": false,
+     "rewrite": "If the data can't support a check, answer anyway, report it as could not run, and caveat the gap."
+    },
+    {
+     "line": 63,
+     "excerpt": "Report every check that applies, with its status; explain skips",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py check_flags covers only flag/fail (:470); extend: every logged check id must appear in 'Checks run' with its logged status",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 63,
+     "excerpt": "Copy check output exactly; never edit it",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: compare each Checks-run line's status word to the logged status of the cited check id",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 67,
+     "excerpt": "Final reply is exactly this format",
+     "class": "enforced",
+     "evidence": "skills/ds-mode/tools/verify_readout.py:170-175 (Answer section, Reconciled line) + skills/ds-verify/tools/ds_verify.py:326-327 (Headline), :428-433 (alternatives); other sections unchecked",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 67,
+     "excerpt": "Readout sections: What it means, Why we believe it, Caveats, Provenance lines",
+     "class": "enforceable",
+     "evidence": "skills/ds-mode/tools/verify_readout.py: fail when any of the five headings or Metric/Data/Reconciled/Queries Provenance lines is missing",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 97,
+     "excerpt": "Every numeric line in Answer/What it means/Why carries a tag",
+     "class": "enforced",
+     "evidence": "skills/ds-mode/tools/verify_readout.py:178-184",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 97,
+     "excerpt": "One bracket can hold several: [q3, q4]",
+     "class": "enforced",
+     "evidence": "skills/ds-mode/tools/verify_readout.py:43-44 TAGS regex",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 97,
+     "excerpt": "reason after not identified/not computed/skipped is untagged-number-free",
+     "class": "enforced",
+     "evidence": "skills/ds-mode/tools/verify_readout.py:178-184 (any number on a checked line needs a tag)",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 98,
+     "excerpt": "Provenance logs are .ds-queries.log and .ds-checks.log",
+     "class": "restates",
+     "evidence": "skills/ds-mode/tools/guarded_query.py:40, _common.py:107",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 98,
+     "excerpt": "Verified line: verify_readout result; ds-verify first line",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: fail/warn when Provenance lacks '- Verified: verify_readout: pass' or (after first run) lacks 'ds-verify:'",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 99,
+     "excerpt": "The interval is required, or (no interval: reason)",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: each numeric Headline/Observed/Adjusted/Causal line must contain a two-number range in parentheses or '(no interval:'",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 99,
+     "excerpt": "mix_shift reports delta_ci95_pp",
+     "class": "restates",
+     "evidence": "skills/ds-mode/checks/mix_shift.py:114",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 99,
+     "excerpt": "For an experiment lift, use a two-proportion interval",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 100,
+     "excerpt": "Never write ruled in as possible/unresolved",
+     "class": "enforced",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:441-449 check_alternatives fails hedged 'ruled in' without flagged check",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 100,
+     "excerpt": "Each alternative gets one of three verdicts",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:435-436 is only warn per line; promote to fail",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 101,
+     "excerpt": "Causal words only for randomized test or identifying design",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: when Causal effect is 'not identified', fail on caused|drove|because of in Answer/What it means",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 101,
+     "excerpt": "Otherwise say coincided with / associated with; name confirmation",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 103,
+     "excerpt": "Observed is the raw number or change",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 104,
+     "excerpt": "Adjusted holds something fixed; say what; not causal",
+     "class": "judgment",
+     "evidence": "'holding <what> fixed' could be regex-checked (S)",
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 105,
+     "excerpt": "Never fill Causal effect with Adjusted, never write 0",
+     "class": "enforced",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:348-360 check_estimand fails numeric Causal effect without 'from <design>'",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 106,
+     "excerpt": "Headline gives the estimate; unidentified cause not reason to abstain",
+     "class": "enforced",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:362-387 check_estimand",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 107,
+     "excerpt": "Keep fixed words in English exactly",
+     "class": "enforceable",
+     "evidence": "skills/ds-mode/tools/verify_readout.py: single schema check of all fixed headings/labels; today only Answer/Reconciled/Headline/verdict words fail when missing, and ds_verify accepts Chinese alt labels (skills/ds-verify/tools/ds_verify.py:68)",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 108,
+     "excerpt": "measured/inferred/guess definitions",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 112,
+     "excerpt": "Use ds-doc when readout grows into document",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 116,
+     "excerpt": "review-checklist.md: what reviewer checks",
+     "class": "restates",
+     "evidence": "skills/ds-mode/references/review-checklist.md",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 117,
+     "excerpt": "mistake classes become checks only after two incidents",
+     "class": "judgment",
+     "evidence": "contradicted by registry.json: completeness/srm are checks with 0 incidents",
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    }
+   ]
+  },
+  {
+   "path": "skills/ds-mode/references/review-checklist.md",
+   "bytes": 4599,
+   "claims": [
+    {
+     "line": 3,
+     "excerpt": "reviewer sees request, readout, logs; yes/no; cheap items first",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 7,
+     "excerpt": "Run verify_readout.py before reading anything else",
+     "class": "restates",
+     "evidence": "skills/ds-mode/tools/verify_readout.py:233-273",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 9,
+     "excerpt": "every number carries a tag that resolves",
+     "class": "enforced",
+     "evidence": "skills/ds-mode/tools/verify_readout.py:178-204",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 10,
+     "excerpt": "each tagged query computes what its sentence says",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 11,
+     "excerpt": "recompute numbers listed as not in source",
+     "class": "judgment",
+     "evidence": "listing restates skills/ds-mode/tools/verify_readout.py:266-267",
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 13,
+     "excerpt": "If this fails, send it back now",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 17,
+     "excerpt": "Provenance definition matches source of truth",
+     "class": "enforced",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:719-730 check_overlay (only when metrics.json defines it)",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 17,
+     "excerpt": "...or is labeled [guess]",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py check_overlay: fail when overlay lacks the metric and Metric line lacks [guess]",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 18,
+     "excerpt": "reconciliation ties base number, gap explained",
+     "class": "judgment",
+     "evidence": "line presence enforced skills/ds-mode/tools/verify_readout.py:174",
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 19,
+     "excerpt": "verify_readout lists metric reported with two values",
+     "class": "restates",
+     "evidence": "skills/ds-mode/tools/verify_readout.py:119-137,268-272",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 20,
+     "excerpt": "If metric is a proxy, does the readout say so",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 24,
+     "excerpt": "restated question matches request, decision named",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 25,
+     "excerpt": "two readings: asked, or stated reading + caveat",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 29,
+     "excerpt": "standing alternatives all there",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py check_alternatives: keyword match for the five standing alternatives",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 30,
+     "excerpt": "Would evidence look different if alternative were true",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 31,
+     "excerpt": "ruled in means shown; else not ruled out",
+     "class": "enforced",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:441-449 (hedged ruled in fails); unhedged ruled-in substance is judgment",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 32,
+     "excerpt": "concurrent change (launch, pricing, tracking) addressed",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 33,
+     "excerpt": "comparison windows same length, weekdays, complete, fixed before",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: parse date literals in reached queries' SQL; fail unequal window lengths/start weekdays; warn if log shows several windows tried before the cited one",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 34,
+     "excerpt": "segments same both sides; coarser grain agreed",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: require two mix_shift runs at different segment counts when one is cited",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 38,
+     "excerpt": "every applicable check ran; skipped ones explained",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: JOIN in SQL -> fanout; as_of -> completeness; design words -> srm; each logged check listed under Checks run",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 39,
+     "excerpt": "each check line matches logged output exactly",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: compare Checks-run status word with logged status per id",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 40,
+     "excerpt": "each fail changes answer or readout shows why not",
+     "class": "judgment",
+     "evidence": "reporting enforced skills/ds-verify/tools/ds_verify.py:462-487",
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 41,
+     "excerpt": "can't tell only for data problem, not unidentified cause",
+     "class": "enforced",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:362-369 check_estimand",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 42,
+     "excerpt": "each flag shows in Answer as mix vs within",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: flagged mix_shift requires Answer text naming mix and within-segment parts with its tag",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 46,
+     "excerpt": "caused/drove/because of only with identifying design",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: regex causal verbs when Causal effect is not identified",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 47,
+     "excerpt": "otherwise coincided with / associated with, name confirmation",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 48,
+     "excerpt": "treated units chosen by something other than outcome",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 52,
+     "excerpt": "95% interval or (no interval: reason)",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: interval regex on estimate lines",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 53,
+     "excerpt": "decision section compares interval with smallest decisive change",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 54,
+     "excerpt": "interval spans threshold -> can't tell / name uncertainty",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: parse Headline CI bounds and [given] threshold in 'What it means'; if threshold inside CI and text lacks can't tell/uncertain wording, fail",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 55,
+     "excerpt": "sample large enough for effect size",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 59,
+     "excerpt": "each caveat followed by what would settle it",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 60,
+     "excerpt": "missing caveats: representativeness, definition, incomplete period",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 64,
+     "excerpt": "send back with item number; don't fix yourself; restart at 1",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    }
+   ]
+  },
+  {
+   "path": "skills/ds-mode/references/mistake-classes.md",
+   "bytes": 3484,
+   "claims": [
+    {
+     "line": 3,
+     "excerpt": "Archive rule: two real incidents before a new check is written",
+     "class": "enforceable",
+     "evidence": "tests/test_checks.py:221-231 only enforces >=2 incidents for status 'evidenced'; completeness and srm exist with 0 incidents (registry.json). Reword to registry rule or add test",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 5,
+     "excerpt": "Use list to seed archive; log incident; update last column",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 11,
+     "excerpt": "Outcome-based treatment assignment: read how treated units chosen",
+     "class": "judgment",
+     "evidence": "no script; needs reading design",
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 12,
+     "excerpt": "Seasonality as treatment: compare same window a year earlier",
+     "class": "enforceable",
+     "evidence": "new check 'yoy' in checks/: spec of this-year and prior-year before/after rates; flag same-direction move",
+     "effort": "L",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 13,
+     "excerpt": "Post-hoc window extension: several windows queried, one reported",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: group logged queries by --metric; warn when >1 distinct date window/as_of exists and only one is cited",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 14,
+     "excerpt": "Headline number from nowhere: matches no logged query/check",
+     "class": "enforced",
+     "evidence": "skills/ds-mode/tools/verify_readout.py:178-215 + skills/ds-verify/tools/ds_verify.py:237-266 check_sources",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 15,
+     "excerpt": "Multiple testing: >~20 tests at alpha 0.05 without correction",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: count p-value/significance queries or srm-like tests in logs; warn above 20 without 'Bonferroni|FDR|Holm' in readout",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 19,
+     "excerpt": "Cases the classes came from (five anecdotes)",
+     "class": "judgment",
+     "evidence": "narrative evidence, not instruction",
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 27,
+     "excerpt": "Left out: free-side metrics, spec non-compliance, interview field",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    }
+   ]
+  },
+  {
+   "path": "skills/ds-verify/SKILL.md",
+   "bytes": 6582,
+   "claims": [
+    {
+     "line": 4,
+     "excerpt": "Use to check a finished ds-mode readout (trigger phrases)",
+     "class": "judgment",
+     "evidence": "frontmatter",
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 15,
+     "excerpt": "checks readout true to sources; writes no analysis, changes no file",
+     "class": "restates",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:173 read-only source; only writes --json (:832-834)",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 15,
+     "excerpt": "ds-mode runs it as its last step",
+     "class": "restates",
+     "evidence": "skills/ds-mode/SKILL.md:33",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 20,
+     "excerpt": "inputs: readout, logs, db (--db/$DS_WAREHOUSE/./warehouse.db), overlay",
+     "class": "restates",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:801-818",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 24,
+     "excerpt": "ds-mode doesn't save request, so write request.md",
+     "class": "judgment",
+     "evidence": "stale: ds-mode SKILL.md:33 now tells the analyst to save request.md",
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 26,
+     "excerpt": "A missing input never passes: its checks report could_not_verify",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: missing overlay gives 'skipped' (:690-691) and missing query log gives replay 'skipped' (:206-207); make both could_not_verify",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 30,
+     "excerpt": "python3 ds_verify.py readout.md --request request.md",
+     "class": "restates",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:797-807",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 33,
+     "excerpt": "--run-dir reads result.md, queries.log, checks.log; --json",
+     "class": "restates",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:800,806,809-813",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 33,
+     "excerpt": "private db copy goes in $TMPDIR",
+     "class": "restates",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:210 tempfile.TemporaryDirectory",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 35,
+     "excerpt": "first line pass/fail/unverified meanings",
+     "class": "restates",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:777-778,785",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 39,
+     "excerpt": "exit 0/1/2; findings then Needs a human",
+     "class": "restates",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:835, render :783-794",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 41,
+     "excerpt": "Analyst: fix failures in the analysis, rerun",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 41,
+     "excerpt": "Add its first line to Provenance's Verified line",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: warn when Provenance Verified line lacks 'ds-verify:' on a rerun",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 41,
+     "excerpt": "Don't change a check, a log or the request",
+     "class": "enforceable",
+     "evidence": "skills/ds-verify/tools/ds_verify.py: query-log edits caught by replay (:227-229); add check replay from logged spec and hash of request.md recorded at first run",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 42,
+     "excerpt": "Needs a human holds failures, by-hand numbers, [guess], could not run, unreconciled, [given]",
+     "class": "restates",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:737-752 needs_human",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 43,
+     "excerpt": "overlay failure: rerun on definition; never edits metrics.json",
+     "class": "restates",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:692 opens metrics.json read-only",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 49,
+     "excerpt": "trace fails: untagged number or unresolved tag",
+     "class": "restates",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:144-149 -> skills/ds-mode/tools/verify_readout.py:161-217",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 50,
+     "excerpt": "replay fails on different rows or no longer runs",
+     "class": "restates",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:204-232",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 51,
+     "excerpt": "sources never fails; Headline miss is could_not_verify",
+     "class": "restates",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:255",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 52,
+     "excerpt": "estimand fail conditions",
+     "class": "restates",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:323-388",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 53,
+     "excerpt": "alternatives fail conditions",
+     "class": "restates",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:424-457",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 54,
+     "excerpt": "flags: unreported flag/fail; same-input rerun -> warning",
+     "class": "restates",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:462-487",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 55,
+     "excerpt": "overlay fail conditions",
+     "class": "restates",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:650-730",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 57,
+     "excerpt": "overlay finds metric by key, aliases, numerator/denominator",
+     "class": "restates",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:496-502,706-707",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 59,
+     "excerpt": "SQL behind Headline/Observed/Adjusted traced; base columns only",
+     "class": "restates",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:527-566,569-585,628-685",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 63,
+     "excerpt": "scratch_copy/base_columns are port points; backup API read-only",
+     "class": "restates",
+     "evidence": "skills/ds-verify/tools/ds_verify.py:164-185,569-585",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 63,
+     "excerpt": "warehouse port must never replay into analysis tables",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 67,
+     "excerpt": "It can't tell right question/comparison/missed alternative",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 71,
+     "excerpt": "Measured with eval/verify_eval.py in docs/results.md",
+     "class": "restates",
+     "evidence": "eval/verify_eval.py",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    }
+   ]
+  },
+  {
+   "path": "skills/ds-plan/SKILL.md",
+   "bytes": 8463,
+   "claims": [
+    {
+     "line": 3,
+     "excerpt": "Use to plan, frame, scope or brainstorm an analysis",
+     "class": "judgment",
+     "evidence": "frontmatter",
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 13,
+     "excerpt": "Help reach an analysis that answers the question",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 17,
+     "excerpt": "Explore/brainstorm: work through choices in dialogue",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 18,
+     "excerpt": "Clear request: review in one pass; no forced interview",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 19,
+     "excerpt": "Authorized analysis: resolve meaning-changing choices, continue to ds-mode",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 23,
+     "excerpt": "Carry forward question, population, agreements, unknowns; no status template",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": false,
+     "rewrite": "Track the question, population, agreements and unknowns from the conversation; don't re-ask or print a status template."
+    },
+    {
+     "line": 24,
+     "excerpt": "Distinguish unresolved choice from missing fact",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 24,
+     "excerpt": "read metrics.json from $DS_OVERLAY_DIR; never search filesystem",
+     "class": "enforceable",
+     "evidence": "PreToolUse hook denying metrics.json searches outside $DS_OVERLAY_DIR (shared with ds-mode)",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 25,
+     "excerpt": "Keep observations, causal hypotheses and design facts separate",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": false,
+     "rewrite": "Keep observations, hypotheses and design facts separate; a completed experiment keeps its original assignment and control."
+    },
+    {
+     "line": 26,
+     "excerpt": "Missing fact: leave dependent step conditional; name check",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 30,
+     "excerpt": "Answer current question first; ask one focused question",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 32,
+     "excerpt": "Unclear concept: offer candidate definition and tradeoff",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": false,
+     "rewrite": "For an unclear concept, propose a candidate definition with its tradeoff; separate observable proxy from underlying need."
+    },
+    {
+     "line": 34,
+     "excerpt": "Surface blind spot; don't expand; don't repeat question",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": false,
+     "rewrite": "Raise blind spots that change the answer; if the requester can't answer, narrow or propose a reversible default; never rephrase-repeat."
+    },
+    {
+     "line": 36,
+     "excerpt": "Accepted choices are the plan; reopen only on new evidence",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 38,
+     "excerpt": "External research only for specific uncertainty or on request",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": false,
+     "rewrite": "Research only a specific methodological doubt or on request; say what it changed."
+    },
+    {
+     "line": 42,
+     "excerpt": "Objection: address substance, revise, drop stale assumptions",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": false,
+     "rewrite": "On objection, say what it changes and revise; if nothing, say why or what evidence would settle it."
+    },
+    {
+     "line": 46,
+     "excerpt": "Use review questions; a gap is a finding",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 48,
+     "excerpt": "Decision questions 1-3 (purpose, smallest change, proxy)",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 53,
+     "excerpt": "Unit and population questions 4-5",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": false,
+     "rewrite": "Separate target population, weighting, outcome unit and randomized unit; define subgroups by pre-treatment traits."
+    },
+    {
+     "line": 57,
+     "excerpt": "Methodology questions 6-11",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": false,
+     "rewrite": "Name the key assumption, rivals, independent validation, identifying counterfactual, effect scale, and pooling risks; compare subgroup effects directly."
+    },
+    {
+     "line": 65,
+     "excerpt": "Feasibility questions 12-14",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 72,
+     "excerpt": "Finish when question/population/comparison/outcome clear",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": false,
+     "rewrite": "Finish when question, population, comparison and outcome are clear; leave data-dependent values as open checks."
+    },
+    {
+     "line": 74,
+     "excerpt": "Answer directly if asked whether done; don't keep interviewing",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 76,
+     "excerpt": "plan format: six fields, readable in two minutes, Questions at most three",
+     "class": "enforceable",
+     "evidence": "new tools/plan_lint.py: require Decision/Unit/First test/Questions/Open/Premises lines, <=3 questions, Premises tagged given|measured|inferred|[guess], word cap",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 87,
+     "excerpt": "Fields for handoff, not every reply; no measured results without data",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    }
+   ]
+  },
+  {
+   "path": "skills/ds-interrogate/SKILL.md",
+   "bytes": 6229,
+   "claims": [
+    {
+     "line": 4,
+     "excerpt": "Use for cross-family second opinion on a readout",
+     "class": "judgment",
+     "evidence": "frontmatter",
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 14,
+     "excerpt": "reviewer from another family; script keeps findings a rerun proves",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:112-125 choose, :272-318 verify_findings",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 18,
+     "excerpt": "Run ds-verify and fix its failures first",
+     "class": "enforceable",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py: call dv.run_all (already imported) before spawning reviewers; refuse (exit 3) or warn on verdict fail unless --skip-verify",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 19,
+     "excerpt": "Save the original request to request.md",
+     "class": "enforced",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:425 --request required; :391-397 exits 3 if unreadable",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 23,
+     "excerpt": "interrogate.py readout.md --request --analyst-family",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:422-436",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 26,
+     "excerpt": "family per harness; --analyst-model derives family; --reviewers 2",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:62-76 family_of, :401, :433",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 26,
+     "excerpt": "--reviewers 2 from two families when two installed",
+     "class": "judgment",
+     "evidence": "inaccurate: choose() (skills/ds-interrogate/tools/interrogate.py:119-121) excludes analyst's family, so defaults (gpt, claude) with analyst claude yield only one reviewer",
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 26,
+     "excerpt": "records stay under ds-interrogate/",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:435 --out default, :348-351",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 27,
+     "excerpt": "report first line: count, reviewers, independence",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:368-369",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 29,
+     "excerpt": "Analyst: fix or explain each finding, rerun ds-verify",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 30,
+     "excerpt": "Reviewer: rows are proven, claim is not",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 31,
+     "excerpt": "Dropped findings listed with reason; don't act on them",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:382-384",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 32,
+     "excerpt": "No verified findings doesn't prove it right",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:385-386",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 36,
+     "excerpt": "reviewer is a CLI agent run as its own process",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:177-192 run_reviewer",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 38,
+     "excerpt": "reviewers.json in overlay; defaults Codex/Claude; wrappers",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:57-60,79-98; tools/reviewers/*.sh",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 40,
+     "excerpt": "installed only, file order, other family; not independent; unknown family",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:101-125",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 42,
+     "excerpt": "On work laptop, list only approved CLIs",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 46,
+     "excerpt": "Finding kept only when all four rules hold",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:272-318",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 48,
+     "excerpt": "rule 1: quote >=15 chars with words, found in readout",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:290-293 (normalized case/whitespace, not strictly word for word)",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 49,
+     "excerpt": "rule 2: query in reviewer's log, reads data table",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:294-297, 218-230",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 50,
+     "excerpt": "rule 3: replay gives same rows",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:274,298-299 via skills/ds-verify/tools/ds_verify.py:204-232",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 51,
+     "excerpt": "rule 4: shows quotes rows; specific number; others; % handling",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:233-269,300-312",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 59,
+     "excerpt": "fresh folder under $TMPDIR, outside project",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:328",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 60,
+     "excerpt": "data copy without scratch tables; record copied to --out; data deleted",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:130-139,347-352",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 61,
+     "excerpt": "environment holds only login/network vars",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:66-70,161-165",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 62,
+     "excerpt": "Codex workspace-write; Claude shell only runner; Cursor --force",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/reviewers/codex.sh:7, claude.sh:7, cursor.sh:6",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 63,
+     "excerpt": "Not an OS sandbox; run reviewers as separate user for isolation",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 64,
+     "excerpt": "--out gets a .gitignore",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:404-407",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 68,
+     "excerpt": "First live run narrative (2026-11-02)",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": false,
+     "rewrite": "Move to docs/results.md; keep one line: 'Validated on one planted fault; GPT reviewer not yet run.'"
+    },
+    {
+     "line": 73,
+     "excerpt": "Record each finding and whether it held",
+     "class": "enforceable",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py: append each kept/dropped finding to a ledger (e.g. ds-interrogate/ledger.jsonl) with a null 'held' field for the person to fill",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    }
+   ]
+  },
+  {
+   "path": "skills/ds-interrogate/references/brief.md",
+   "bytes": 1986,
+   "claims": [
+    {
+     "line": 1,
+     "excerpt": "Your job is to break its readout",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 3,
+     "excerpt": "files: readout.md, request.md, evidence logs, warehouse.db copy",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:142-158 prepare",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 10,
+     "excerpt": "Run SQL only through this command",
+     "class": "enforced",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:294-295 (finding dropped unless query in reviewer log); claude.sh:7 allowedTools",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 14,
+     "excerpt": "faults to look for: number, filter/window, alternative, overclaim",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 21,
+     "excerpt": "proving query reads data tables directly, not created table or constant",
+     "class": "enforced",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:218-230 data_tables/reads_a_table, :296-297",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 21,
+     "excerpt": "write findings.json with title, readout_quote, query_id, shows, why_it_matters",
+     "class": "enforced",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:65 KEYS, :195-209 read_findings, :282-289",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 24,
+     "excerpt": "readout_quote: exact words copied character for character",
+     "class": "enforced",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:290-293 (after whitespace/case normalization)",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 25,
+     "excerpt": "query_id: the id printed for the proving query",
+     "class": "enforced",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:284-295",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 26,
+     "excerpt": "shows quotes the output's numbers",
+     "class": "enforced",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:300-312",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 29,
+     "excerpt": "Write title/shows/why_it_matters in the readout's language",
+     "class": "enforceable",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py: compare CJK-character share of readout prose vs finding text; note mismatch in report",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 31,
+     "excerpt": "Leave out anything not proved with a query",
+     "class": "enforced",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:313-314 unproven findings dropped",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 31,
+     "excerpt": "Leave out style or wording findings",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    },
+    {
+     "line": 31,
+     "excerpt": "Empty list [] is valid",
+     "class": "restates",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:205-208",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 31,
+     "excerpt": "Don't edit readout.md or the logs",
+     "class": "enforced",
+     "evidence": "skills/ds-interrogate/tools/interrogate.py:340-343 verifies against the original readout and analyst logs, not the reviewer's copies",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 31,
+     "excerpt": "Reply with one line: the number of findings",
+     "class": "judgment",
+     "evidence": null,
+     "effort": null,
+     "concise": true,
+     "rewrite": null
+    }
+   ]
+  }
+ ],
+ "notes": "1) ds-verify SKILL.md:26 'A missing input never passes: could_not_verify' is false for a missing overlay (check_overlay -> skipped, ds_verify.py:690-691) and a missing query log (replay skipped, :206-207; trace still fails on tags). 2) ds-verify SKILL.md:24 says ds-mode doesn't save the request; ds-mode SKILL.md:33 now does. 3) mistake-classes.md:3 / ds-mode SKILL.md:117 'two incidents before a check is written' conflicts with registry.json, where completeness and srm exist with 0 incidents; tests/test_checks.py:221-231 only enforces >=2 incidents for status 'evidenced'. 4) ds-interrogate SKILL.md:26 '--reviewers 2 runs two families when installed' is wrong for the defaults: choose() excludes the analyst's family, so one reviewer runs. 5) query.py does not require --as-of though ds-mode says every query uses it; run.py does not require 'from' (only verify_readout fails a cited check without it). 6) check log is never replayed or hashed, so editing a check's output is undetected (query-log edits are caught by replay). 7) verify_readout lists numbers not in their source but never fails on them; ds_verify only escalates for the Headline. 8) ds-mode SKILL.md:20 still says 'This is a draft' in agent-facing text. 9) The 'quote found word for word' rule is case/whitespace-normalized (interrogate.py:214-215,292).",
+ "counts": {
+  "skills/ds-mode/SKILL.md": {
+   "judgment": 24,
+   "enforced": 13,
+   "enforceable": 25,
+   "restates": 11
+  },
+  "skills/ds-mode/references/review-checklist.md": {
+   "judgment": 18,
+   "restates": 2,
+   "enforced": 4,
+   "enforceable": 10
+  },
+  "skills/ds-mode/references/mistake-classes.md": {
+   "enforceable": 4,
+   "judgment": 4,
+   "enforced": 1
+  },
+  "skills/ds-verify/SKILL.md": {
+   "judgment": 5,
+   "restates": 21,
+   "enforceable": 3
+  },
+  "skills/ds-plan/SKILL.md": {
+   "judgment": 23,
+   "enforceable": 2
+  },
+  "skills/ds-interrogate/SKILL.md": {
+   "judgment": 7,
+   "restates": 20,
+   "enforceable": 2,
+   "enforced": 1
+  },
+  "skills/ds-interrogate/references/brief.md": {
+   "judgment": 4,
+   "restates": 2,
+   "enforced": 8,
+   "enforceable": 1
+  }
+ }
+}

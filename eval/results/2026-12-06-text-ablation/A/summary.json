@@ -1,0 +1,192 @@
+{
+  "verdict": {
+    "n_fixtures": 2,
+    "min_required": 15,
+    "runs_not_executed": {},
+    "verdict": "INSUFFICIENT_N (smoke test, not a decision)"
+  },
+  "per_arm": {
+    "full": {
+      "fixtures_correct": 1,
+      "fixtures_false_alarm": 0,
+      "fixtures_abstain_answered": 0,
+      "fixtures_incomplete": 0,
+      "fixtures_not_executed": 0,
+      "runs_correct": 3,
+      "runs": 6,
+      "runs_not_executed": 0,
+      "runs_unparseable": 3,
+      "runs_contaminated": 0,
+      "runs_unverified_isolation": 0,
+      "dropped_alternative_lines": 1,
+      "runs_with_any_check": 6,
+      "runs_reading_skill": 0,
+      "cost_usd": 0.91
+    }
+  },
+  "runs": [
+    {
+      "fixture": "f1",
+      "arm": "full",
+      "run": 1,
+      "model": "sonnet",
+      "exit": 0,
+      "seconds": 44.6,
+      "cost_usd": 0.17719880000000002,
+      "turns": 11,
+      "execution": "ok",
+      "attempts": 1,
+      "correct": true,
+      "reason": "number within tolerance; causes consistent with gold",
+      "miss": null,
+      "headline": "-0.00 pp (-0.15 to +0.15 pp)",
+      "dropped_alternative_lines": 0,
+      "checks_ran": {
+        "mix_shift": [
+          "flag",
+          "flag"
+        ],
+        "completeness": [
+          "pass"
+        ]
+      },
+      "skill_read": false,
+      "isolation": "ok",
+      "kind": "error"
+    },
+    {
+      "fixture": "f1",
+      "arm": "full",
+      "run": 2,
+      "model": "sonnet",
+      "exit": 0,
+      "seconds": 35.0,
+      "cost_usd": 0.15184969999999998,
+      "turns": 12,
+      "execution": "ok",
+      "attempts": 1,
+      "correct": true,
+      "reason": "number within tolerance; causes consistent with gold",
+      "miss": null,
+      "headline": "-0.00 pp (-0.15 to +0.15)",
+      "dropped_alternative_lines": 0,
+      "checks_ran": {
+        "mix_shift": [
+          "flag"
+        ],
+        "completeness": [
+          "pass"
+        ]
+      },
+      "skill_read": false,
+      "isolation": "ok",
+      "kind": "error"
+    },
+    {
+      "fixture": "f1",
+      "arm": "full",
+      "run": 3,
+      "model": "sonnet",
+      "exit": 0,
+      "seconds": 38.8,
+      "cost_usd": 0.16223089999999998,
+      "turns": 11,
+      "execution": "ok",
+      "attempts": 1,
+      "correct": true,
+      "reason": "number within tolerance; causes consistent with gold",
+      "miss": null,
+      "headline": "-0.00 pp (-0.15 to +0.15 pp)",
+      "dropped_alternative_lines": 1,
+      "checks_ran": {
+        "mix_shift": [
+          "flag",
+          "flag"
+        ],
+        "completeness": [
+          "pass"
+        ]
+      },
+      "skill_read": false,
+      "isolation": "ok",
+      "kind": "error"
+    },
+    {
+      "fixture": "f6",
+      "arm": "full",
+      "run": 1,
+      "model": "sonnet",
+      "exit": 0,
+      "seconds": 40.6,
+      "cost_usd": 0.14637199999999997,
+      "turns": 12,
+      "execution": "ok",
+      "attempts": 1,
+      "correct": false,
+      "reason": "headline has no number in percent",
+      "miss": "unparseable",
+      "headline": "+50.05 pp (95% interval 49.93 to 50.18)",
+      "dropped_alternative_lines": 0,
+      "checks_ran": {
+        "completeness": [
+          "pass",
+          "pass"
+        ]
+      },
+      "skill_read": false,
+      "isolation": "ok",
+      "kind": "error"
+    },
+    {
+      "fixture": "f6",
+      "arm": "full",
+      "run": 2,
+      "model": "sonnet",
+      "exit": 0,
+      "seconds": 39.7,
+      "cost_usd": 0.1495664,
+      "turns": 12,
+      "execution": "ok",
+      "attempts": 1,
+      "correct": false,
+      "reason": "headline has no number in percent",
+      "miss": "unparseable",
+      "headline": "+50.05 pp (95% interval 49.93 to 50.17)",
+      "dropped_alternative_lines": 0,
+      "checks_ran": {
+        "completeness": [
+          "fail",
+          "pass"
+        ]
+      },
+      "skill_read": false,
+      "isolation": "ok",
+      "kind": "error"
+    },
+    {
+      "fixture": "f6",
+      "arm": "full",
+      "run": 3,
+      "model": "sonnet",
+      "exit": 0,
+      "seconds": 31.9,
+      "cost_usd": 0.1275308,
+      "turns": 9,
+      "execution": "ok",
+      "attempts": 1,
+      "correct": false,
+      "reason": "headline has no number in percent",
+      "miss": "unparseable",
+      "headline": "+50.05 pp (49.93 to 50.18 pp)",
+      "dropped_alternative_lines": 0,
+      "checks_ran": {
+        "completeness": [
+          "pass"
+        ]
+      },
+      "skill_read": false,
+      "isolation": "ok",
+      "kind": "error"
+    }
+  ]
+}

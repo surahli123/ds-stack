@@ -25,6 +25,10 @@ The pass rule: at least 15 holdout fixtures, 3 runs each. The full arm beats bas
 
 `plan/` compares baseline with the ds-plan skill on planning requests. Each run has two turns in one session: the task, then an objection the requester raises (`followup.md`). Both turns end with fixed closing lines (`closing.md`, such as `Unit:` and `Segment:`), shown to every arm, and `grade_plan.py` grades those lines by script against gold. `plan/pass_rule.json` needs at least 10 tasks, 3 runs each, a margin of 0.2 on both turns, and full-arm plans no longer than baseline's. Task p2 is modeled on a real mistake: a user-randomized test analyzed by tenant "for power", with 3P users defined by a tenant label.
 
+## Text ablation
+
+`ablation/` tests whether skill text earns its context window when the code is held fixed: three checkouts that differ only in `.md` files, a pre-registered prune rule, a transcript leak audit and a blinded judge. See `ablation/README.md`; results are in `docs/text-audit.md`.
+
 ## Running it
 
 For gradual brainstorming, [`dialogue/`](dialogue/README.md) replays explicit user contributions in the same session without requiring a finished plan on intermediate turns. It supports plain prompting, skills from a pinned current commit, and candidate skills from a specified directory. A distinct ds-mode entry case records successful skill reads to check routing. Review the full responses and correction history manually; scripted facts do not prove that the assistant asked useful questions. All included dialogue cases are development material, not holdout evidence.

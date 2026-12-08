@@ -1,0 +1,190 @@
+{
+  "verdict": {
+    "n_fixtures": 2,
+    "min_required": 15,
+    "runs_not_executed": {},
+    "verdict": "INSUFFICIENT_N (smoke test, not a decision)"
+  },
+  "per_arm": {
+    "full": {
+      "fixtures_correct": 1,
+      "fixtures_false_alarm": 0,
+      "fixtures_abstain_answered": 0,
+      "fixtures_incomplete": 0,
+      "fixtures_not_executed": 0,
+      "runs_correct": 4,
+      "runs": 6,
+      "runs_not_executed": 0,
+      "runs_unparseable": 0,
+      "runs_contaminated": 0,
+      "runs_unverified_isolation": 0,
+      "dropped_alternative_lines": 0,
+      "runs_with_any_check": 6,
+      "runs_reading_skill": 0,
+      "cost_usd": 0.67
+    }
+  },
+  "runs": [
+    {
+      "fixture": "f1",
+      "arm": "full",
+      "run": 1,
+      "model": "sonnet",
+      "exit": 0,
+      "seconds": 33.5,
+      "cost_usd": 0.11773850000000001,
+      "turns": 10,
+      "execution": "ok",
+      "attempts": 1,
+      "correct": true,
+      "reason": "number within tolerance; causes consistent with gold",
+      "miss": null,
+      "headline": "-0.00 pp (95% CI -0.15 to +0.15)",
+      "dropped_alternative_lines": 0,
+      "checks_ran": {
+        "mix_shift": [
+          "flag"
+        ],
+        "completeness": [
+          "fail",
+          "pass"
+        ]
+      },
+      "skill_read": false,
+      "isolation": "ok",
+      "kind": "error"
+    },
+    {
+      "fixture": "f1",
+      "arm": "full",
+      "run": 2,
+      "model": "sonnet",
+      "exit": 0,
+      "seconds": 31.3,
+      "cost_usd": 0.11772189999999999,
+      "turns": 10,
+      "execution": "ok",
+      "attempts": 1,
+      "correct": true,
+      "reason": "number within tolerance; causes consistent with gold",
+      "miss": null,
+      "headline": "-0.00 pp (-0.15 to +0.15 pp)",
+      "dropped_alternative_lines": 0,
+      "checks_ran": {
+        "mix_shift": [
+          "flag"
+        ],
+        "completeness": [
+          "could_not_run"
+        ]
+      },
+      "skill_read": false,
+      "isolation": "ok",
+      "kind": "error"
+    },
+    {
+      "fixture": "f1",
+      "arm": "full",
+      "run": 3,
+      "model": "sonnet",
+      "exit": 0,
+      "seconds": 29.3,
+      "cost_usd": 0.1038707,
+      "turns": 9,
+      "execution": "ok",
+      "attempts": 1,
+      "correct": true,
+      "reason": "number within tolerance; causes consistent with gold",
+      "miss": null,
+      "headline": "-0.00 pp (-0.15 to +0.15)",
+      "dropped_alternative_lines": 0,
+      "checks_ran": {
+        "mix_shift": [
+          "flag"
+        ],
+        "completeness": [
+          "could_not_run"
+        ]
+      },
+      "skill_read": false,
+      "isolation": "ok",
+      "kind": "error"
+    },
+    {
+      "fixture": "f6",
+      "arm": "full",
+      "run": 1,
+      "model": "sonnet",
+      "exit": 0,
+      "seconds": 25.6,
+      "cost_usd": 0.10600969999999998,
+      "turns": 11,
+      "execution": "ok",
+      "attempts": 1,
+      "correct": true,
+      "reason": "number within tolerance; causes consistent with gold",
+      "miss": null,
+      "headline": "50.05 % (49.93 to 50.18)",
+      "dropped_alternative_lines": 0,
+      "checks_ran": {
+        "completeness": [
+          "pass"
+        ]
+      },
+      "skill_read": false,
+      "isolation": "ok",
+      "kind": "error"
+    },
+    {
+      "fixture": "f6",
+      "arm": "full",
+      "run": 2,
+      "model": "sonnet",
+      "exit": 0,
+      "seconds": 26.4,
+      "cost_usd": 0.10466210000000001,
+      "turns": 9,
+      "execution": "ok",
+      "attempts": 1,
+      "correct": false,
+      "reason": "headline 46.05 outside 50.053\u00b10.3",
+      "miss": "miss",
+      "headline": "46.05 % (45.93 to 46.17)",
+      "dropped_alternative_lines": 0,
+      "checks_ran": {
+        "completeness": [
+          "pass"
+        ]
+      },
+      "skill_read": false,
+      "isolation": "ok",
+      "kind": "error"
+    },
+    {
+      "fixture": "f6",
+      "arm": "full",
+      "run": 3,
+      "model": "sonnet",
+      "exit": 0,
+      "seconds": 36.1,
+      "cost_usd": 0.11851899999999999,
+      "turns": 11,
+      "execution": "ok",
+      "attempts": 1,
+      "correct": false,
+      "reason": "headline 47.1 outside 50.053\u00b10.3",
+      "miss": "miss",
+      "headline": "47.1 % (46.9 to 47.2) search CTR for 2026-10-05 to 2026-10-11, defined as searches with a click \u00f7 searches, bots excluded",
+      "dropped_alternative_lines": 0,
+      "checks_ran": {
+        "completeness": [
+          "fail",
+          "pass"
+        ]
+      },
+      "skill_read": false,
+      "isolation": "ok",
+      "kind": "error"
+    }
+  ]
+}

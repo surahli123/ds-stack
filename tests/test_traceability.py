@@ -199,7 +199,8 @@ def test_stamp_skips_provenance_named_subheadings_inside_answer(heading):
     assert stamped.endswith("## Appendix\nRaw notes.\n")
 
 
-def test_stamp_writes_one_verified_line_at_the_end_of_provenance(tmp_path, capsys):
+def test_stamp_writes_one_verified_line_at_the_end_of_provenance(tmp_path, capsys, monkeypatch):
+    monkeypatch.setattr(vr, "DS_VERIFY", str(tmp_path / "not-installed.py"))
     (tmp_path / "q.log").write_text("\n".join(json.dumps(e) for e in QUERIES))
     (tmp_path / "c.log").write_text("\n".join(json.dumps(e) for e in CHECKS))
     args = ["--queries", str(tmp_path / "q.log"), "--checks", str(tmp_path / "c.log"), "--stamp"]
@@ -232,3 +233,41 @@ def test_verify_cli_exit_codes(tmp_path, capsys):
 def test_eval_parser_ignores_trace_tags():
     readout = parse(READOUT)
     assert readout.ok and readout.value == -2.1 and readout.interval == (-2.3, -1.9)
+
+
+# --- the stamp runs ds-verify when it sits next to ds-mode, so ds-mode's last step can't be skipped --------
+
+def eval_run(tmp_path, results, run, fixture):
+    """An eval run laid out as an analysis directory: readout, logs, request and data."""
+    import os
+    import shutil
+    root = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "eval")
+    source = os.path.join(root, "results", results, run)
+    for name, dest in (("result.md", "readout.md"), ("queries.log", ".ds-queries.log"), ("checks.log", ".ds-checks.log")):
+        shutil.copy(os.path.join(source, name), tmp_path / dest)
+    shutil.copy(os.path.join(root, "fixtures", fixture, "warehouse.db"), tmp_path / "warehouse.db")
+    shutil.copy(os.path.join(root, "fixtures", fixture, "task.md"), tmp_path / "request.md")
+    return tmp_path / "readout.md"
+
+
+def test_the_stamp_needs_the_request_and_adds_ds_verify_s_line(tmp_path, monkeypatch, capsys):
+    readout = eval_run(tmp_path, "2026-11-02-wiring-smoke-en", "f1__full__1", "f1")
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "request.md").rename(tmp_path / "saved.md")
+    assert vr.main([str(readout), "--stamp"]) == 1
+    assert "save the person's question" in capsys.readouterr().out
+    (tmp_path / "saved.md").rename(tmp_path / "request.md")
+    assert vr.main([str(readout), "--stamp"]) == 0
+    verified = [line for line in readout.read_text().splitlines() if line.startswith("- Verified:")]
+    assert len(verified) == 1 and "; ds-verify: " in verified[0]
+
+
+def test_the_stamp_refuses_a_readout_ds_verify_fails(tmp_path, monkeypatch, capsys):
+    """The ablation's failure: a level asked in percent, reported in pp, with ds-verify's step skipped."""
+    readout = eval_run(tmp_path, "2026-11-02-wiring-smoke-en", "f6__full__1", "f6")
+    readout.write_text(readout.read_text().replace("Headline: 50.05 %", "Headline: +50.05 pp").replace("Headline: +50.05 %", "Headline: +50.05 pp"))
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setenv("DS_OVERLAY_DIR", str(tmp_path))
+    assert vr.main([str(readout), "--stamp"]) == 1
+    out = capsys.readouterr().out
+    assert "ds-verify: fail" in out and "percent" in out

@@ -1,0 +1,19 @@
+{
+  "registered": "2026-12-06",
+  "question": "Does ds-mode's and ds-verify's skill text earn its context window, given identical tools?",
+  "conditions": {
+    "A": "full current text: ds-mode SKILL.md + references, ds-verify SKILL.md, root note pointing at the skill",
+    "B": "domain-only: A minus ds-mode's Method and References sections, the reference files and ds-verify's SKILL.md",
+    "C": "minimal root: no skill text; the root note names the tool folders and --help"
+  },
+  "order": ["A", "B", "C"],
+  "fixtures": ["f1", "f6"],
+  "runs_per_condition_and_fixture": 3,
+  "agent_model": "sonnet",
+  "judge_model": "opus",
+  "score": "0-10 per run: 5 if eval/grade.py marks it correct against gold; ds-verify probe pass 2, unverified 1, else 0; 3 binary blinded-judge items, 1 each",
+  "margin": 2,
+  "rule": "Compare medians over all runs of a condition (6 = 2 fixtures x 3). Starting from A: keep the larger text set only if its median beats the next smaller set by at least 2 points; otherwise drop the larger set's extra text and compare the next pair. Text in no kept set is deleted.",
+  "invalid_if": "any run leaked (read gold, the eval tree or the repository) or did not execute; rerun that replicate once, else report the pair as INCONCLUSIVE and delete nothing for it",
+  "frozen_before_runs": true
+}

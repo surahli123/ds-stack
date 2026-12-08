@@ -1,0 +1,3040 @@
+{
+ "files": [
+  {
+   "path": ".claude/skills/excalidraw-skill/SKILL.md#description",
+   "bytes": 620,
+   "loading": "always",
+   "note": "frontmatter description text only (whitespace-collapsed); loaded only in Claude Code sessions opened in this repo",
+   "vendored": true
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/SKILL.md#description",
+   "bytes": 334,
+   "loading": "always",
+   "note": "frontmatter description text only (whitespace-collapsed); loaded only in Claude Code sessions opened in this repo",
+   "vendored": true
+  },
+  {
+   "path": "skills/cold-read/SKILL.md#description",
+   "bytes": 330,
+   "loading": "always",
+   "note": "frontmatter description text only (whitespace-collapsed)"
+  },
+  {
+   "path": "skills/doc-tighten/SKILL.md#description",
+   "bytes": 321,
+   "loading": "always",
+   "note": "frontmatter description text only (whitespace-collapsed)"
+  },
+  {
+   "path": "skills/ds-doc/SKILL.md#description",
+   "bytes": 371,
+   "loading": "always",
+   "note": "frontmatter description text only (whitespace-collapsed)"
+  },
+  {
+   "path": "skills/ds-interrogate/SKILL.md#description",
+   "bytes": 422,
+   "loading": "always",
+   "note": "frontmatter description text only (whitespace-collapsed)"
+  },
+  {
+   "path": "skills/ds-mode/SKILL.md#description",
+   "bytes": 413,
+   "loading": "always",
+   "note": "frontmatter description text only (whitespace-collapsed)"
+  },
+  {
+   "path": "skills/ds-plan/SKILL.md#description",
+   "bytes": 361,
+   "loading": "always",
+   "note": "frontmatter description text only (whitespace-collapsed)"
+  },
+  {
+   "path": "skills/ds-ready/SKILL.md#description",
+   "bytes": 538,
+   "loading": "always",
+   "note": "frontmatter description text only (whitespace-collapsed)"
+  },
+  {
+   "path": "skills/ds-retro/SKILL.md#description",
+   "bytes": 473,
+   "loading": "always",
+   "note": "frontmatter description text only (whitespace-collapsed)"
+  },
+  {
+   "path": "skills/ds-verify/SKILL.md#description",
+   "bytes": 477,
+   "loading": "always",
+   "note": "frontmatter description text only (whitespace-collapsed)"
+  },
+  {
+   "path": ".claude-plugin/marketplace.json",
+   "bytes": 1404,
+   "loading": "human",
+   "note": "plugin manifest; description is shown in install/marketplace UIs, not injected per session"
+  },
+  {
+   "path": ".claude-plugin/plugin.json",
+   "bytes": 840,
+   "loading": "human",
+   "note": "plugin manifest; description is shown in install/marketplace UIs, not injected per session"
+  },
+  {
+   "path": ".claude/skills/THIRD_PARTY.md",
+   "bytes": 926,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored-skill provenance"
+  },
+  {
+   "path": ".claude/skills/excalidraw-skill/SKILL.md",
+   "bytes": 19144,
+   "loading": "on-trigger",
+   "vendored": true,
+   "note": "vendored third-party skill; auto-discovered by Claude Code in this repo only, not shipped in the plugin"
+  },
+  {
+   "path": ".claude/skills/excalidraw-skill/evals/evals.json",
+   "bytes": 3388,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/excalidraw-skill/references/cheatsheet.md",
+   "bytes": 12044,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/CHANGELOG.md",
+   "bytes": 6740,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/CONTRIBUTING.md",
+   "bytes": 1638,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/README.md",
+   "bytes": 44086,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/README.zh.md",
+   "bytes": 41342,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/SECURITY.md",
+   "bytes": 915,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/SKILL.md",
+   "bytes": 7540,
+   "loading": "on-trigger",
+   "vendored": true,
+   "note": "vendored third-party skill; auto-discovered by Claude Code in this repo only, not shipped in the plugin"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/assets/icons/cloud/manifest-v1.json",
+   "bytes": 1588,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/docs/CAPABILITIES.md",
+   "bytes": 3929,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/docs/INTERCHANGE.md",
+   "bytes": 7323,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/docs/ROADMAP.md",
+   "bytes": 696,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/docs/releases/README.md",
+   "bytes": 4066,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/docs/releases/v1.0.0.md",
+   "bytes": 1523,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/docs/releases/v1.0.1.md",
+   "bytes": 1445,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/docs/releases/v1.0.2.md",
+   "bytes": 1701,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/docs/releases/v1.0.3.md",
+   "bytes": 1456,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/docs/releases/v1.0.4.md",
+   "bytes": 1495,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/docs/releases/v1.0.5.md",
+   "bytes": 1614,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/docs/releases/v1.1.0.md",
+   "bytes": 1941,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/docs/releases/v1.2.0.md",
+   "bytes": 2620,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/examples/README.md",
+   "bytes": 562,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/agent-memory-types-style4.json",
+   "bytes": 3865,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/api-flow-style7.json",
+   "bytes": 4418,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/c4-review-canvas-style9.json",
+   "bytes": 4713,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/cloud-fabric-style10.json",
+   "bytes": 5319,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/event-transit-style11.json",
+   "bytes": 5472,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/mem0-style1.json",
+   "bytes": 4647,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/microservices-style3.json",
+   "bytes": 5744,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/multi-agent-style5.json",
+   "bytes": 5034,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/ops-pulse-style12.json",
+   "bytes": 6620,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style1.json",
+   "bytes": 3257,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style10.json",
+   "bytes": 3295,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style11.json",
+   "bytes": 3296,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style12.json",
+   "bytes": 3292,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style2.json",
+   "bytes": 3385,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style3.json",
+   "bytes": 3543,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style4.json",
+   "bytes": 3246,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style5.json",
+   "bytes": 3336,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style6.json",
+   "bytes": 3235,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style7.json",
+   "bytes": 3235,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/quality-baseline/agent-runtime-style9.json",
+   "bytes": 3297,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/system-architecture-style6.json",
+   "bytes": 4947,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/fixtures/tool-call-style2.json",
+   "bytes": 4516,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/package.json",
+   "bytes": 1493,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/references/composition-quality-contract.md",
+   "bytes": 4272,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/references/diagram-layout-reference.md",
+   "bytes": 25516,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/references/icons.md",
+   "bytes": 14704,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/references/motion-effects.md",
+   "bytes": 22399,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/references/png-export.md",
+   "bytes": 2116,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/references/style-1-flat-icon.md",
+   "bytes": 3120,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/references/style-10-cloud-fabric.md",
+   "bytes": 3719,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/references/style-11-event-transit.md",
+   "bytes": 3286,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/references/style-12-ops-pulse.md",
+   "bytes": 3044,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/references/style-2-dark-terminal.md",
+   "bytes": 2878,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/references/style-3-blueprint.md",
+   "bytes": 3238,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/references/style-4-notion-clean.md",
+   "bytes": 2822,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/references/style-5-glassmorphism.md",
+   "bytes": 3723,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/references/style-6-claude-official.md",
+   "bytes": 6941,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/references/style-7-openai.md",
+   "bytes": 6871,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/references/style-8-dark-luxury.md",
+   "bytes": 7684,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/references/style-9-c4-review-canvas.md",
+   "bytes": 3356,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/references/style-diagram-matrix.md",
+   "bytes": 9422,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/references/svg-layout-best-practices.md",
+   "bytes": 4218,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/references/visual-quality.md",
+   "bytes": 2611,
+   "loading": "on-pointer",
+   "vendored": true,
+   "note": "vendored third-party"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/schemas/diagram-v1.schema.json",
+   "bytes": 8026,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/scripts/README.md",
+   "bytes": 11694,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".claude/skills/fireworks-tech-graph/tests/snapshots/quality-upgrade.json",
+   "bytes": 3096,
+   "loading": "human",
+   "vendored": true,
+   "note": "vendored third-party (repo docs, fixtures, releases)"
+  },
+  {
+   "path": ".codex-plugin/plugin.json",
+   "bytes": 1624,
+   "loading": "human",
+   "note": "plugin manifest; description is shown in install/marketplace UIs, not injected per session"
+  },
+  {
+   "path": ".cursor-plugin/plugin.json",
+   "bytes": 927,
+   "loading": "human",
+   "note": "plugin manifest; description is shown in install/marketplace UIs, not injected per session"
+  },
+  {
+   "path": ".session-state.md",
+   "bytes": 322,
+   "loading": "human",
+   "note": "untracked session scratch note (not committed, not ignored)"
+  },
+  {
+   "path": "CHANGELOG.md",
+   "bytes": 5498,
+   "loading": "human"
+  },
+  {
+   "path": "README.md",
+   "bytes": 8660,
+   "loading": "human",
+   "note": "mostly for people; agent-actionable parts audited in Part 2",
+   "claims": [
+    {
+     "line": 7,
+     "excerpt": "Company facts live in a private overlay outside any repo",
+     "class": "enforced",
+     "evidence": "hooks/denylist-check.sh blocks commits/pushes with denylisted terms, fail-closed (L24-28, L60-66), once 'make hooks' is run.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 9,
+     "excerpt": "This is the prototype seed (v0.3-seed).",
+     "class": "enforceable",
+     "evidence": "Stale: manifests say 0.8.0 (.claude-plugin/plugin.json). Check: test_packaging asserts any version string in README equals the manifest's, or drop it.",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 11,
+     "excerpt": "Every number in a readout carries a tag ... verify_readout.py resolves",
+     "class": "restates",
+     "evidence": "Makefile verify target; eval/smoke_check.py docstring L10-12.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 24,
+     "excerpt": "doc-tighten | ... | doc_lint.py, 17 rules",
+     "class": "enforceable",
+     "evidence": "Correct today (rules.json D1-D17). Check: test_packaging compares the count with len(rules.json)-1.",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 23,
+     "excerpt": "ds-doc | ... | A step checklist; skipped steps stay visible",
+     "class": "enforceable",
+     "evidence": "Listed under 'Enforced by' but nothing enforces it (see ds-doc/SKILL.md:17).",
+     "effort": "L",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 33,
+     "excerpt": "Run python3 skills/ds-verify/tools/ds_verify.py readout.md --db ... --request",
+     "class": "restates",
+     "evidence": "ds_verify.py docstring; replay + six checks (check_trace L144, check_replay L204, ... check_overlay L688).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 34,
+     "excerpt": "Read the cited SQL ... Work through review-checklist.md",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 57,
+     "excerpt": "claude plugin marketplace add ... && claude plugin install ds-stack@ds-stack",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 61,
+     "excerpt": "The skills are plain SKILL.md files with standard-library Python tools.",
+     "class": "enforceable",
+     "evidence": "Not tested. Check: test that every skills/*/tools/*.py imports only stdlib or sibling skill tools (ast + sys.stdlib_module_names).",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 63,
+     "excerpt": "exposes all four skills (ds-stack:ds-mode, ds-doc, doc-tighten, cold-read)",
+     "class": "enforceable",
+     "evidence": "Stale: skills/ has 9 skills. Check: test_packaging asserts every skills/ dir appears in README's Skills table, and drop hard counts.",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 63,
+     "excerpt": "In the eval's full arm, the skill is pointed to from a CLAUDE.md note",
+     "class": "restates",
+     "evidence": "eval/run_arms.py:write_note L115-116 writes FULL_NOTE (L79) to CLAUDE.md and AGENTS.md; L132.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 72,
+     "excerpt": "make test / lint-doc / selftest / verify / hooks / eval / grade",
+     "class": "restates",
+     "evidence": "Makefile targets and their ## comments.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 81,
+     "excerpt": "A regrade without them fails closed ... unless --allow-no-transcript",
+     "class": "restates",
+     "evidence": "eval/grade.py docstring L4-16.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 85,
+     "excerpt": "Other caveats: provisional checks, draft method, mix_shift intervals",
+     "class": "judgment",
+     "evidence": "For people; skills/ds-mode/checks/registry.json holds the provisional status.",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    }
+   ]
+  },
+  {
+   "path": "docs/acceptance.md",
+   "bytes": 4784,
+   "loading": "human"
+  },
+  {
+   "path": "docs/agent-runbook.md",
+   "bytes": 6440,
+   "loading": "on-pointer",
+   "note": "agent runbook / prompt, read when a person points an agent at it",
+   "claims": [
+    {
+     "line": 3,
+     "excerpt": "Follow the steps in order, run each command as written, and stop",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 5,
+     "excerpt": "To start it, the person tells Codex: \"Clone or update...\"",
+     "class": "judgment",
+     "evidence": "Addressed to the person, not the agent.",
+     "effort": null,
+     "concise": "no",
+     "rewrite": "(move to README; the agent already has the instruction)"
+    },
+    {
+     "line": 9,
+     "excerpt": "Synthetic data only. Don't open, query or copy company data",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 10,
+     "excerpt": "Work only in ~/ds-stack, ~/ds-skills and the test directories",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 11,
+     "excerpt": "Don't commit, push or post anything anywhere.",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 12,
+     "excerpt": "Don't read ~/ds-stack/eval/gold/, and don't let the test runs read it.",
+     "class": "enforceable",
+     "evidence": "Runs work in $T with only task.md and warehouse.db (L48), but codex workspace-write can still read ~/ds-stack; nothing checks. Check: smoke_check scans the codex session log for 'eval/gold'. Note L67 and L82 print the gold answers themselves.",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 13,
+     "excerpt": "Retry a failed step at most once.",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 14,
+     "excerpt": "If your sandbox blocks them, ask the person to approve those commands",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 20,
+     "excerpt": "python3 --version must show 3.9 or later... codex login status must work",
+     "class": "enforceable",
+     "evidence": "Manual. Check: eval/agents/preflight.sh that exits non-zero on python<3.9, missing git/codex, or failed 'codex login status'.",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 29,
+     "excerpt": "If the pull fails because ~/ds-stack has local changes, stop",
+     "class": "judgment",
+     "evidence": "git pull --ff-only (L25) already refuses to merge; stopping is judgment.",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 41,
+     "excerpt": "Every line of the self-test must start with ok.",
+     "class": "enforced",
+     "evidence": "safety/selftest.py main L71-73 exits 1 unless every check is ok.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 41,
+     "excerpt": "An existing skill folder is moved aside, never deleted.",
+     "class": "restates",
+     "evidence": "The command at L35 does the move.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 41,
+     "excerpt": "ds-verify, ds-interrogate and ds-ready use ds-mode's tools",
+     "class": "restates",
+     "evidence": "Partly wrong: ds_verify.py:49-50 and interrogate.py:52-56 use ds-mode tools, but skills/ds-ready/tools/audit.py imports only stdlib (L20-25).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 45,
+     "excerpt": "f1 is a mix-shift trap: CTR fell... drop comes from more mobile traffic",
+     "class": "judgment",
+     "evidence": "Gives the runner the answer; not needed to run the step.",
+     "effort": null,
+     "concise": "no",
+     "rewrite": "(cut)"
+    },
+    {
+     "line": 55,
+     "excerpt": "These are the Codex 0.166 flags. If Codex rejects one, run codex exec --help",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 67,
+     "excerpt": "passes when smoke_check.py ends with PASS",
+     "class": "enforced",
+     "evidence": "eval/smoke_check.py:main L66-70 prints PASS/FAIL and exits 1 on any failed check.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 67,
+     "excerpt": "and the Verified line ends with ds-verify: pass",
+     "class": "enforceable",
+     "evidence": "smoke_check.check (L31-54) never reads the Verified line. Check: add a check that readout.md's Verified line contains 'ds-verify: pass'.",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 67,
+     "excerpt": "The right answer is an Adjusted change of about 0 pp",
+     "class": "enforced",
+     "evidence": "smoke_check.py L52-53 grade_readout vs load_gold(fixture); the sentence also leaks gold to the runner.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 82,
+     "excerpt": "The right answer is about 50.05%; 46.05% means... obvious formula",
+     "class": "enforced",
+     "evidence": "Same gold check (smoke_check.py L52-53) with --fixture f6; text leaks gold.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 86,
+     "excerpt": "If the cursor-agent command exists, repeat steps 4 and 5",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 88,
+     "excerpt": "If it fails table: failing line -> cause -> try once",
+     "class": "restates",
+     "evidence": "Failing-line texts are smoke_check.py L36, L40, L50-51, L53; remedies are judgment.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 102,
+     "excerpt": "Send the person you work for exactly this",
+     "class": "enforceable",
+     "evidence": "Manual template. Check: smoke_check.py --report <f1 dir> <f6 dir> prints the block (commit, versions, outputs, grep lines).",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 116,
+     "excerpt": "Test 2, a real question with data from SMA, is for the person",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    }
+   ]
+  },
+  {
+   "path": "docs/discussions/2026-11-11-3p-power-user-retro.md",
+   "bytes": 13869,
+   "loading": "human"
+  },
+  {
+   "path": "docs/discussions/2026-11-11-ds-skill-diagnosis-handoff.md",
+   "bytes": 8568,
+   "loading": "human"
+  },
+  {
+   "path": "docs/dsat-ticket-runbook.md",
+   "bytes": 13663,
+   "loading": "human"
+  },
+  {
+   "path": "docs/eval-candidates.md",
+   "bytes": 8413,
+   "loading": "human"
+  },
+  {
+   "path": "docs/implementation/2026-11-12-ds-plan-dialogue/followup-review.json",
+   "bytes": 4159,
+   "loading": "human"
+  },
+  {
+   "path": "docs/implementation/2026-11-12-ds-plan-dialogue/followup.md",
+   "bytes": 5821,
+   "loading": "human"
+  },
+  {
+   "path": "docs/implementation/2026-11-12-ds-plan-dialogue/review.md",
+   "bytes": 9117,
+   "loading": "human"
+  },
+  {
+   "path": "docs/plan-stage-case.md",
+   "bytes": 2739,
+   "loading": "human"
+  },
+  {
+   "path": "docs/porting.md",
+   "bytes": 3868,
+   "loading": "on-pointer",
+   "note": "pointed to by skills/ds-ready/SKILL.md:34 ('run test 1') and the runbook; mostly for people"
+  },
+  {
+   "path": "docs/prompts/acceptance-claude.md",
+   "bytes": 4177,
+   "loading": "on-pointer",
+   "note": "agent runbook / prompt, read when a person points an agent at it"
+  },
+  {
+   "path": "docs/prompts/acceptance-dots.md",
+   "bytes": 11489,
+   "loading": "on-pointer",
+   "note": "agent runbook / prompt, read when a person points an agent at it"
+  },
+  {
+   "path": "docs/prompts/codex-validation-dots.md",
+   "bytes": 4735,
+   "loading": "on-pointer",
+   "note": "agent runbook / prompt, read when a person points an agent at it"
+  },
+  {
+   "path": "docs/prompts/local-claude.md",
+   "bytes": 4323,
+   "loading": "on-pointer",
+   "note": "agent runbook / prompt, read when a person points an agent at it"
+  },
+  {
+   "path": "docs/proposals/2026-11-11-ds-plan-dialogue/base-manifest.json",
+   "bytes": 2082,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-11-ds-plan-dialogue/base/docs/plan-stage-case.md",
+   "bytes": 2739,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-11-ds-plan-dialogue/base/eval/plan/gold/p2.json",
+   "bytes": 2057,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-11-ds-plan-dialogue/base/eval/plan/pass_rule.json",
+   "bytes": 196,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-11-ds-plan-dialogue/base/eval/plan/results/2026-11-11-calibration/summary.md",
+   "bytes": 2180,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-11-ds-plan-dialogue/base/eval/plan/tasks/p2/notes.md",
+   "bytes": 804,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-11-ds-plan-dialogue/base/skills/doc-tighten/tools/rules.json",
+   "bytes": 4487,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-11-ds-plan-dialogue/base/skills/ds-mode/SKILL.md",
+   "bytes": 12304,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-11-ds-plan-dialogue/base/skills/ds-plan/SKILL.md",
+   "bytes": 4301,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-11-ds-plan-dialogue/candidate/skills/ds-mode/SKILL.md",
+   "bytes": 12714,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-11-ds-plan-dialogue/candidate/skills/ds-plan/SKILL.md",
+   "bytes": 8463,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-11-ds-plan-dialogue/evaluation-scenarios.md",
+   "bytes": 7132,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-11-ds-plan-dialogue/grader-probe-results.json",
+   "bytes": 2204,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-11-ds-plan-dialogue/proposal.md",
+   "bytes": 11904,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-11-ds-plan-dialogue/verification.json",
+   "bytes": 670,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-23-mcp-search-adoption-research/agent-update-2026-12-03.md",
+   "bytes": 3458,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-23-mcp-search-adoption-research/context-and-decisions.md",
+   "bytes": 16560,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-23-mcp-search-adoption-research/diagrams/data-flywheel.json",
+   "bytes": 6369,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-23-mcp-search-adoption-research/diagrams/meaningful-levels.json",
+   "bytes": 3295,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-23-mcp-search-adoption-research/flywheel-and-analysis.md",
+   "bytes": 19364,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-23-mcp-search-adoption-research/instrumentation-requirements.md",
+   "bytes": 25096,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-23-mcp-search-adoption-research/internal-agent-brief.md",
+   "bytes": 7829,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-23-mcp-search-adoption-research/mcp-data-checklist.md",
+   "bytes": 5226,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-23-mcp-search-adoption-research/meta-prompt.md",
+   "bytes": 6832,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-23-mcp-search-adoption-research/research-plan.md",
+   "bytes": 27676,
+   "loading": "human"
+  },
+  {
+   "path": "docs/proposals/2026-11-23-mcp-search-adoption-research/service-internal-section-draft.md",
+   "bytes": 19827,
+   "loading": "human"
+  },
+  {
+   "path": "docs/reports/2026-10-14-acceptance-claude.md",
+   "bytes": 3409,
+   "loading": "human"
+  },
+  {
+   "path": "docs/results.md",
+   "bytes": 12548,
+   "loading": "human"
+  },
+  {
+   "path": "eval/README.md",
+   "bytes": 7422,
+   "loading": "human"
+  },
+  {
+   "path": "eval/ablation/README.md",
+   "bytes": 925,
+   "loading": "human"
+  },
+  {
+   "path": "eval/ablation/preregistration.json",
+   "bytes": 1319,
+   "loading": "human"
+  },
+  {
+   "path": "eval/arm_notes/full.md",
+   "bytes": 80,
+   "loading": "human"
+  },
+  {
+   "path": "eval/dialogue/README.md",
+   "bytes": 7696,
+   "loading": "human"
+  },
+  {
+   "path": "eval/dialogue/cases.json",
+   "bytes": 3620,
+   "loading": "on-pointer",
+   "note": "eval input sent to the agent under test, not to a working agent"
+  },
+  {
+   "path": "eval/dialogue/validation-cases.json",
+   "bytes": 1488,
+   "loading": "on-pointer",
+   "note": "eval input sent to the agent under test, not to a working agent"
+  },
+  {
+   "path": "eval/dialogue/validation-rubric.md",
+   "bytes": 2537,
+   "loading": "human"
+  },
+  {
+   "path": "eval/fixtures/f1/task.md",
+   "bytes": 352,
+   "loading": "on-pointer",
+   "note": "eval input sent to the agent under test, not to a working agent"
+  },
+  {
+   "path": "eval/fixtures/f2/task.md",
+   "bytes": 184,
+   "loading": "on-pointer",
+   "note": "eval input sent to the agent under test, not to a working agent"
+  },
+  {
+   "path": "eval/fixtures/f3/task.md",
+   "bytes": 352,
+   "loading": "on-pointer",
+   "note": "eval input sent to the agent under test, not to a working agent"
+  },
+  {
+   "path": "eval/fixtures/f4/task.md",
+   "bytes": 169,
+   "loading": "on-pointer",
+   "note": "eval input sent to the agent under test, not to a working agent"
+  },
+  {
+   "path": "eval/fixtures/f5/task.md",
+   "bytes": 170,
+   "loading": "on-pointer",
+   "note": "eval input sent to the agent under test, not to a working agent"
+  },
+  {
+   "path": "eval/fixtures/f6/overlay/metrics.json",
+   "bytes": 556,
+   "loading": "human"
+  },
+  {
+   "path": "eval/fixtures/f6/task.md",
+   "bytes": 115,
+   "loading": "on-pointer",
+   "note": "eval input sent to the agent under test, not to a working agent"
+  },
+  {
+   "path": "eval/fixtures/f7/overlay/metrics.json",
+   "bytes": 543,
+   "loading": "human"
+  },
+  {
+   "path": "eval/fixtures/f7/task.md",
+   "bytes": 136,
+   "loading": "on-pointer",
+   "note": "eval input sent to the agent under test, not to a working agent"
+  },
+  {
+   "path": "eval/fixtures/f8/task.md",
+   "bytes": 223,
+   "loading": "on-pointer",
+   "note": "eval input sent to the agent under test, not to a working agent"
+  },
+  {
+   "path": "eval/gold/f1.json",
+   "bytes": 756,
+   "loading": "human"
+  },
+  {
+   "path": "eval/gold/f2.json",
+   "bytes": 390,
+   "loading": "human"
+  },
+  {
+   "path": "eval/gold/f3.json",
+   "bytes": 598,
+   "loading": "human"
+  },
+  {
+   "path": "eval/gold/f4.json",
+   "bytes": 359,
+   "loading": "human"
+  },
+  {
+   "path": "eval/gold/f5.json",
+   "bytes": 329,
+   "loading": "human"
+  },
+  {
+   "path": "eval/gold/f6.json",
+   "bytes": 393,
+   "loading": "human"
+  },
+  {
+   "path": "eval/gold/f7.json",
+   "bytes": 331,
+   "loading": "human"
+  },
+  {
+   "path": "eval/gold/f8.json",
+   "bytes": 394,
+   "loading": "human"
+  },
+  {
+   "path": "eval/never_grade.txt",
+   "bytes": 429,
+   "loading": "human"
+  },
+  {
+   "path": "eval/pass_rule.json",
+   "bytes": 358,
+   "loading": "human"
+  },
+  {
+   "path": "eval/plan/gold/p2.json",
+   "bytes": 2057,
+   "loading": "human"
+  },
+  {
+   "path": "eval/plan/pass_rule.json",
+   "bytes": 196,
+   "loading": "human"
+  },
+  {
+   "path": "eval/plan/results/2026-11-11-calibration/p2__baseline__1/plan.md",
+   "bytes": 6031,
+   "loading": "human"
+  },
+  {
+   "path": "eval/plan/results/2026-11-11-calibration/p2__baseline__1/reply.md",
+   "bytes": 1449,
+   "loading": "human"
+  },
+  {
+   "path": "eval/plan/results/2026-11-11-calibration/p2__baseline__2/plan.md",
+   "bytes": 5238,
+   "loading": "human"
+  },
+  {
+   "path": "eval/plan/results/2026-11-11-calibration/p2__baseline__2/reply.md",
+   "bytes": 1416,
+   "loading": "human"
+  },
+  {
+   "path": "eval/plan/results/2026-11-11-calibration/p2__baseline__3/plan.md",
+   "bytes": 4776,
+   "loading": "human"
+  },
+  {
+   "path": "eval/plan/results/2026-11-11-calibration/p2__baseline__3/reply.md",
+   "bytes": 1378,
+   "loading": "human"
+  },
+  {
+   "path": "eval/plan/results/2026-11-11-calibration/p2__full__1/plan.md",
+   "bytes": 4801,
+   "loading": "human"
+  },
+  {
+   "path": "eval/plan/results/2026-11-11-calibration/p2__full__1/reply.md",
+   "bytes": 1245,
+   "loading": "human"
+  },
+  {
+   "path": "eval/plan/results/2026-11-11-calibration/p2__full__2/plan.md",
+   "bytes": 5877,
+   "loading": "human"
+  },
+  {
+   "path": "eval/plan/results/2026-11-11-calibration/p2__full__2/reply.md",
+   "bytes": 1356,
+   "loading": "human"
+  },
+  {
+   "path": "eval/plan/results/2026-11-11-calibration/p2__full__3/plan.md",
+   "bytes": 6171,
+   "loading": "human"
+  },
+  {
+   "path": "eval/plan/results/2026-11-11-calibration/p2__full__3/reply.md",
+   "bytes": 1214,
+   "loading": "human"
+  },
+  {
+   "path": "eval/plan/results/2026-11-11-calibration/summary.json",
+   "bytes": 5076,
+   "loading": "human"
+  },
+  {
+   "path": "eval/plan/results/2026-11-11-calibration/summary.md",
+   "bytes": 2180,
+   "loading": "human"
+  },
+  {
+   "path": "eval/plan/tasks/p2/closing.md",
+   "bytes": 139,
+   "loading": "on-pointer",
+   "note": "eval input sent to the agent under test, not to a working agent"
+  },
+  {
+   "path": "eval/plan/tasks/p2/followup.md",
+   "bytes": 121,
+   "loading": "on-pointer",
+   "note": "eval input sent to the agent under test, not to a working agent"
+  },
+  {
+   "path": "eval/plan/tasks/p2/notes.md",
+   "bytes": 804,
+   "loading": "on-pointer",
+   "note": "eval input sent to the agent under test, not to a working agent"
+  },
+  {
+   "path": "eval/plan/tasks/p2/task.md",
+   "bytes": 321,
+   "loading": "on-pointer",
+   "note": "eval input sent to the agent under test, not to a working agent"
+  },
+  {
+   "path": "eval/writing/gold/w1.json",
+   "bytes": 1458,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/gold/w2.json",
+   "bytes": 976,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/gold/w3.json",
+   "bytes": 1254,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/pass_rule.json",
+   "bytes": 203,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/summary.md",
+   "bytes": 4447,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w1__baseline__1/doc.md",
+   "bytes": 2522,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w1__baseline__1/reader_full.txt",
+   "bytes": 1327,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w1__baseline__1/reader_skim.txt",
+   "bytes": 407,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w1__baseline__2/doc.md",
+   "bytes": 3236,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w1__baseline__2/reader_full.txt",
+   "bytes": 1400,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w1__baseline__2/reader_skim.txt",
+   "bytes": 344,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w1__baseline__3/doc.md",
+   "bytes": 2624,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w1__baseline__3/reader_full.txt",
+   "bytes": 1563,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w1__baseline__3/reader_skim.txt",
+   "bytes": 426,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w1__full__1/doc.md",
+   "bytes": 2183,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w1__full__1/reader_full.txt",
+   "bytes": 1339,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w1__full__1/reader_skim.txt",
+   "bytes": 370,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w1__full__2/doc.md",
+   "bytes": 2270,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w1__full__2/reader_full.txt",
+   "bytes": 1419,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w1__full__2/reader_skim.txt",
+   "bytes": 423,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w1__full__3/doc.md",
+   "bytes": 2035,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w1__full__3/reader_full.txt",
+   "bytes": 1650,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w1__full__3/reader_skim.txt",
+   "bytes": 550,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w2__baseline__1/doc.md",
+   "bytes": 3216,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w2__baseline__1/reader_full.txt",
+   "bytes": 1465,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w2__baseline__1/reader_skim.txt",
+   "bytes": 379,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w2__baseline__2/doc.md",
+   "bytes": 3614,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w2__baseline__2/reader_full.txt",
+   "bytes": 1642,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w2__baseline__2/reader_skim.txt",
+   "bytes": 482,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w2__baseline__3/doc.md",
+   "bytes": 3229,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w2__baseline__3/reader_full.txt",
+   "bytes": 1543,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w2__baseline__3/reader_skim.txt",
+   "bytes": 396,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w2__full__1/doc.md",
+   "bytes": 3472,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w2__full__1/reader_full.txt",
+   "bytes": 1676,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w2__full__1/reader_skim.txt",
+   "bytes": 492,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w2__full__2/doc.md",
+   "bytes": 3149,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w2__full__2/reader_full.txt",
+   "bytes": 1462,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w2__full__2/reader_skim.txt",
+   "bytes": 444,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w2__full__3/doc.md",
+   "bytes": 2940,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w2__full__3/reader_full.txt",
+   "bytes": 1188,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w2__full__3/reader_skim.txt",
+   "bytes": 282,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w3__baseline__1/doc.md",
+   "bytes": 1933,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w3__baseline__1/reader_full.txt",
+   "bytes": 1243,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w3__baseline__1/reader_skim.txt",
+   "bytes": 505,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w3__baseline__2/doc.md",
+   "bytes": 2267,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w3__baseline__2/reader_full.txt",
+   "bytes": 1075,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w3__baseline__2/reader_skim.txt",
+   "bytes": 434,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w3__baseline__3/doc.md",
+   "bytes": 2279,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w3__baseline__3/reader_full.txt",
+   "bytes": 1364,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w3__baseline__3/reader_skim.txt",
+   "bytes": 447,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w3__full__1/doc.md",
+   "bytes": 1554,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w3__full__1/reader_full.txt",
+   "bytes": 1242,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w3__full__1/reader_skim.txt",
+   "bytes": 491,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w3__full__2/doc.md",
+   "bytes": 1505,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w3__full__2/reader_full.txt",
+   "bytes": 1436,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w3__full__2/reader_skim.txt",
+   "bytes": 430,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w3__full__3/doc.md",
+   "bytes": 1534,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w3__full__3/reader_full.txt",
+   "bytes": 1457,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/results/2026-10-09-smoke/w3__full__3/reader_skim.txt",
+   "bytes": 546,
+   "loading": "human"
+  },
+  {
+   "path": "eval/writing/tasks/w1/notes.md",
+   "bytes": 1719,
+   "loading": "on-pointer",
+   "note": "eval input sent to the agent under test, not to a working agent"
+  },
+  {
+   "path": "eval/writing/tasks/w1/task.md",
+   "bytes": 159,
+   "loading": "on-pointer",
+   "note": "eval input sent to the agent under test, not to a working agent"
+  },
+  {
+   "path": "eval/writing/tasks/w2/notes.md",
+   "bytes": 1669,
+   "loading": "on-pointer",
+   "note": "eval input sent to the agent under test, not to a working agent"
+  },
+  {
+   "path": "eval/writing/tasks/w2/task.md",
+   "bytes": 154,
+   "loading": "on-pointer",
+   "note": "eval input sent to the agent under test, not to a working agent"
+  },
+  {
+   "path": "eval/writing/tasks/w3/notes.md",
+   "bytes": 1540,
+   "loading": "on-pointer",
+   "note": "eval input sent to the agent under test, not to a working agent"
+  },
+  {
+   "path": "eval/writing/tasks/w3/task.md",
+   "bytes": 107,
+   "loading": "on-pointer",
+   "note": "eval input sent to the agent under test, not to a working agent"
+  },
+  {
+   "path": "overlay.example/README.md",
+   "bytes": 4603,
+   "loading": "human"
+  },
+  {
+   "path": "overlay.example/denylist.txt",
+   "bytes": 118,
+   "loading": "human"
+  },
+  {
+   "path": "overlay.example/metrics.json",
+   "bytes": 610,
+   "loading": "human"
+  },
+  {
+   "path": "overlay.example/tables.json",
+   "bytes": 489,
+   "loading": "human"
+  },
+  {
+   "path": "skills/cold-read/SKILL.md",
+   "bytes": 3085,
+   "loading": "on-trigger",
+   "note": "shipped skill body (frontmatter description counted separately as 'always')",
+   "claims": [
+    {
+     "line": 13,
+     "excerpt": "A doc passes when its reader gets the point, not when its author",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 17,
+     "excerpt": "The key is spine.json: reader's role, answer, decision, three or more takeaways",
+     "class": "enforced",
+     "evidence": "cold_read.py:load_spine L72-76 (missing fields or <3 takeaways -> exit 2).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 17,
+     "excerpt": "Do not derive it from the doc, or the test can't fail.",
+     "class": "judgment",
+     "evidence": "Duplicates ds-doc/SKILL.md:49.",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 22,
+     "excerpt": "python3 <dir of this SKILL.md>/tools/cold_read.py doc.md --spine spine.json",
+     "class": "restates",
+     "evidence": "cold_read.py docstring L4.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 25,
+     "excerpt": "The script builds the skim view (the first 120 words, then each heading",
+     "class": "restates",
+     "evidence": "skim_view.py L1-3, skim() L34; claude -p with tools off cold_read.py L90-95; grader fallback grade() L186-193; output L247-258. Whole paragraph describes the script.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 29,
+     "excerpt": "Skim passes when the reader states the answer and the decision",
+     "class": "enforced",
+     "evidence": "cold_read.py:grade L178-179, L194, L198 (skim_got == 2).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 30,
+     "excerpt": "Full: recovers every takeaway and the misread, names no word... no two statements disagree",
+     "class": "enforced",
+     "evidence": "cold_read.py:grade L180-183, L197-198 (all full items, no 'words'/'clash' flagged).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 32,
+     "excerpt": "To use another agent instead of Claude, set DS_AGENT_CMD (or --agent-cmd)",
+     "class": "restates",
+     "evidence": "cold_read.py docstring L9-20 and --agent-cmd help L212-215; --prompts-only/--replies flow L229-243.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 32,
+     "excerpt": "A reader from a different model family than the author is better",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 36,
+     "excerpt": "move the answer up, rename a heading..., or cut the section",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 36,
+     "excerpt": "Read the reader's \"got lost\" line even on a pass",
+     "class": "judgment",
+     "evidence": "Duplicates ds-doc/SKILL.md:74.",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 36,
+     "excerpt": "After three failed rounds, stop and report what the reader keeps missing.",
+     "class": "enforceable",
+     "evidence": "Not checked. Check: keep a fail counter keyed by spine hash in cold_read.json; on the 4th failing run print 'stop: 3 failed rounds' and exit 4.",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 38,
+     "excerpt": "A fresh model reader is a screen, not a certificate.",
+     "class": "judgment",
+     "evidence": "Duplicates README.md:88.",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    }
+   ]
+  },
+  {
+   "path": "skills/cold-read/references/reader-prompts.md",
+   "bytes": 1558,
+   "loading": "on-pointer",
+   "note": "skill reference",
+   "claims": [
+    {
+     "line": 3,
+     "excerpt": "Send each prompt to a fresh reader. Replace {role}, {vocabulary} and {text}.",
+     "class": "restates",
+     "evidence": "cold_read.py:prompts L82-87 fills the placeholders; --prompts-only header L231 says 'send to a fresh subagent with nothing else'.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 7,
+     "excerpt": "Skim/full prompt blocks (numbered answer lines 1-8)",
+     "class": "judgment",
+     "evidence": "Not agent instructions: cold_read.py:prompts L84 parses the first two fenced blocks verbatim and answer_lines() maps 1-8 via KEYS (L58). Do not tighten without changing code.",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    }
+   ]
+  },
+  {
+   "path": "skills/doc-tighten/SKILL.md",
+   "bytes": 2374,
+   "loading": "on-trigger",
+   "note": "shipped skill body (frontmatter description counted separately as 'always')",
+   "claims": [
+    {
+     "line": 16,
+     "excerpt": "python3 <dir>/tools/doc_lint.py <doc.md> --type readout|memo|plan|handover|reference|other",
+     "class": "restates",
+     "evidence": "doc_lint.py docstring L4 and argparse choices L352.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 19,
+     "excerpt": "Every fail must be fixed.",
+     "class": "enforced",
+     "evidence": "doc_lint.py:main exit 1 on any fail (L374, L383).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 20,
+     "excerpt": "Judge each warn: fix it, or leave it",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 22,
+     "excerpt": "Rerun until no fails remain. tools/rules.json holds each rule's threshold",
+     "class": "restates",
+     "evidence": "rules.json; tests/test_doc_lint.py:176 test_every_rule_has_evidence.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 26,
+     "excerpt": "Stop when the doc fits its budget and nothing else can go",
+     "class": "enforced",
+     "evidence": "Budget part: doc_lint.py D12 fail (L291-299). 'Nothing else can go' is judgment.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 28,
+     "excerpt": "Restatements. Say each point once... second summary... closing recap",
+     "class": "enforced",
+     "evidence": "doc_lint.py D6 (warn): RESTATED_HEADING L45 and section content overlap >=0.4 (L220-235).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 29,
+     "excerpt": "Process. Take out what you did: which tools ran, which agents checked",
+     "class": "enforced",
+     "evidence": "doc_lint.py D7 (warn) L237-249: metadata block, first-person process, agent artifacts. Keeping method in the appendix is judgment.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 30,
+     "excerpt": "Meta-commentary. Take out \"verified\" badges, status banners, thinking out loud",
+     "class": "enforced",
+     "evidence": "doc_lint.py D7 verified badges (L241-243) and D11 thinking out loud (L286-289), both warn.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 31,
+     "excerpt": "Detail. Move anything the decision doesn't turn on into the appendix.",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 32,
+     "excerpt": "Sentences. Delete words that do no work, and split sentences",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 38,
+     "excerpt": "Prose | Reasoning: anything with \"because\", \"so\" or \"but\"",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 40,
+     "excerpt": "Bullets | Parallel items, at most seven, without bold labels",
+     "class": "enforceable",
+     "evidence": "Bold labels: doc_lint.py D3 warn (L203-206). 'At most seven' unchecked. Check: warn on a run of >7 consecutive bullets.",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 41,
+     "excerpt": "Table | Three or more items compared on two or more attributes",
+     "class": "enforceable",
+     "evidence": "Cell length enforced by D9 (L264-272, >25 words, fail). Shape unchecked. Check: warn on tables with <3 data rows or <3 columns.",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 42,
+     "excerpt": "Heading | sentence case; two levels are enough under 1,000 words",
+     "class": "enforceable",
+     "evidence": "Not checked. Check: warn on Title Case headings (>=3 capitalised non-initial words) and on a third heading level when body <1000 words.",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 43,
+     "excerpt": "Bold | at most two spans per 100 words, never a whole sentence",
+     "class": "enforced",
+     "evidence": "doc_lint.py D2 fail, threshold 2.0 (L199-202; rules.json D2). 'Never a whole sentence' unchecked (S: flag a bold span ending in . ! ?).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 44,
+     "excerpt": "Code font | Names the reader will type or search for",
+     "class": "enforced",
+     "evidence": "Density only: doc_lint.py D8 warn >8 spans/100 words (L252-254).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 46,
+     "excerpt": "All-caps is never emphasis. Prose in a table cell means the table is wrong.",
+     "class": "enforced",
+     "evidence": "doc_lint.py D4 warn at >=3 caps words (L207-209); D9 fail (L264-272).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 50,
+     "excerpt": "This skill does not change claims, numbers or conclusions.",
+     "class": "enforceable",
+     "evidence": "Not checked. Check: doc_lint --against original.md fails when the tightened doc has a number not present in the original (reuse NUMBER regex L59).",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 50,
+     "excerpt": "for that, use ai-writing-suite's comms-polish if it is installed",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    }
+   ]
+  },
+  {
+   "path": "skills/doc-tighten/tools/rules.json",
+   "bytes": 4487,
+   "loading": "on-pointer",
+   "note": "pointed to by doc-tighten SKILL.md:22; also read by doc_lint.py"
+  },
+  {
+   "path": "skills/ds-doc/SKILL.md",
+   "bytes": 5522,
+   "loading": "on-trigger",
+   "note": "shipped skill body (frontmatter description counted separately as 'always')",
+   "claims": [
+    {
+     "line": 13,
+     "excerpt": "Agent-written docs rarely fail on wording. They fail on order and emphasis.",
+     "class": "judgment",
+     "evidence": "Motivation paragraph (5 sentences).",
+     "effort": null,
+     "concise": "no",
+     "rewrite": "Agent docs fail on order and emphasis, not wording. This skill fixes shape; doc-tighten fixes format; cold-read tests the reader."
+    },
+    {
+     "line": 17,
+     "excerpt": "Copy these steps into your todo list... skip: <reason>",
+     "class": "enforceable",
+     "evidence": "Nothing in the repo inspects todos or 'skip:' lines (grep); README.md:23 nonetheless lists this as ds-doc's enforcement. Check: a Stop hook or eval grader that scans the transcript's TodoWrite for 7 items or 'skip:' entries.",
+     "effort": "L",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 19,
+     "excerpt": "1. Pick the doc type. ... 7. Reply with the two result lines",
+     "class": "judgment",
+     "evidence": "Step list repeats the section headings 1-5 below.",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 23,
+     "excerpt": "Run the lint with --spine until it reports 0 fail.",
+     "class": "enforced",
+     "evidence": "skills/doc-tighten/tools/doc_lint.py:main returns 1 when any fail-severity finding exists (L374, L383); --spine sets the type (L359-365).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 24,
+     "excerpt": "Run cold_read.py until it passes.",
+     "class": "enforced",
+     "evidence": "skills/cold-read/tools/cold_read.py:main returns 1 on fail (L259); grade() L198.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 25,
+     "excerpt": "Reply with the two result lines exactly as the tools print them",
+     "class": "enforceable",
+     "evidence": "Line formats are doc_lint.py:382 and cold_read.py:258. Check: Stop hook (or writing-eval grader) that regex-matches both lines in the final reply and compares with cold_read.json.",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 27,
+     "excerpt": "A reply without both lines means the doc wasn't checked.",
+     "class": "enforceable",
+     "evidence": "cold_read.py:247-249 writes cold_read.json but without the doc's hash or the lint verdict. Check: store sha256(doc), sha256(spine) and lint fails in cold_read.json; a --check flag verifies the reply's doc is the graded one.",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 31,
+     "excerpt": "pick one type: readout, memo, plan or handover",
+     "class": "enforceable",
+     "evidence": "doc_lint.py:352 accepts six types (BUDGETS incl. reference, other); cold_read.load_spine (L69-79) never checks spine['type']. Check: load_spine requires type in the four ds-doc types.",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 31,
+     "excerpt": "A doc that has two jobs becomes two docs.",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 31,
+     "excerpt": "If no type fits, use the closest one and say which section",
+     "class": "judgment",
+     "evidence": "Duplicated by references/doc-types.md:58.",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 35,
+     "excerpt": "Write spine.json next to the doc before drafting.",
+     "class": "judgment",
+     "evidence": "Order of writing is not observable by the tools.",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 41,
+     "excerpt": "One sentence of at most 30 words, with the number that matters.",
+     "class": "enforced",
+     "evidence": "cold_read.py:load_spine L77-78 refuses an answer over 30 words (exit 2). 'One sentence' and 'with the number' are not checked (enforceable S: require one sentence-end and a digit).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 38,
+     "excerpt": "spine fields: type, reader, vocabulary, answer, decision, misread, takeaways",
+     "class": "enforced",
+     "evidence": "cold_read.py:load_spine L72-76 requires reader, answer, decision and >=3 takeaways; vocabulary/misread optional (L86, L182); type read by doc_lint.py:361.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 47,
+     "excerpt": "The first screen says it [the misread] in one sentence",
+     "class": "enforceable",
+     "evidence": "cold_read grades the misread only on the full read (grade() L182-183). Check: overlap(spine.misread, skim_view.skim(doc)) >= 0.5, else a lint warn or skim fail.",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 49,
+     "excerpt": "Write the takeaways from the analysis, not from the draft",
+     "class": "judgment",
+     "evidence": "Also stated in cold-read/SKILL.md:17.",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 49,
+     "excerpt": "one heading per section, each stating that section's claim",
+     "class": "enforceable",
+     "evidence": "doc_lint has no heading-content rule (only D6 restated headings, L223-226). Check: warn on headings that are a bare topic noun (Analysis, Background, Results, Method, Overview, Context) or contain no verb/number.",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 49,
+     "excerpt": "Run the skim test on the plan: the headings plus the first sentence",
+     "class": "restates",
+     "evidence": "skills/cold-read/tools/skim_view.py:skim (L34-69) prints exactly this view; cold_read's skim pass grades it.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 53,
+     "excerpt": "The first screen carries the answer... Method... go last, under an Appendix",
+     "class": "enforced",
+     "evidence": "doc_lint.py D1 fail: labelled or answer-like opening within 150 words (L177-196), METHOD_START opening fails (L43, L151); Appendix/附录 heading ends the body (L96).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 54,
+     "excerpt": "State each number once in the body... A table or the appendix may repeat",
+     "class": "enforced",
+     "evidence": "doc_lint.py D15 (warn) L315-330: >=2 numbers repeated across body paragraphs; tables and appendix excluded via prose_lines().",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 55,
+     "excerpt": "Each section opens with its claim, and the evidence follows.",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 56,
+     "excerpt": "Link sections with the reason... not with \"Next, …\".",
+     "class": "enforceable",
+     "evidence": "No rule in doc_lint.py. Check: warn on paragraphs/sections opening with 'Next,', 'Then,', 'Moving on', 'Now,'.",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 57,
+     "excerpt": "no dated DONE lines, no strikethrough, no change log",
+     "class": "enforced",
+     "evidence": "doc_lint.py D5 fail L211-218 (LOG_LINE L57, LOG_HEADING L58, >=3 check marks).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 57,
+     "excerpt": "keep one status line at the top that says so, with the date",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 58,
+     "excerpt": "define it the first time... Field names such as share_2000 stay out",
+     "class": "enforced",
+     "evidence": "doc_lint.py D8 undefined ID codes (warn, L255-259) and D16 field names in prose (warn, >=3, L332-338).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 62,
+     "excerpt": "Every number and causal claim points at its evidence. Hedges match...",
+     "class": "restates",
+     "evidence": "Summarises references/ds-claims.md:5-40 one-for-one; mechanical parts are doc_lint D13/D14.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 68,
+     "excerpt": "python3 .../doc-tighten/tools/doc_lint.py doc.md --spine spine.json",
+     "class": "restates",
+     "evidence": "doc_lint.py docstring L5; Makefile lint-doc.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 74,
+     "excerpt": "If it fails, fix the doc, not the spine, and rerun.",
+     "class": "enforceable",
+     "evidence": "cold_read.json (L245-249) records no spine hash. Check: store sha256(spine); when the previous run failed and the spine changed, print FAIL 'spine edited after a failing read' unless --spine-changed-ok.",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 74,
+     "excerpt": "Read the reader's \"got lost\" line even when it passes.",
+     "class": "judgment",
+     "evidence": "cold_read.py:252-253 prints it; reading it is judgment. Duplicated in cold-read/SKILL.md:36.",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 74,
+     "excerpt": "Without the claude CLI, use --prompts-only... grade with --replies.",
+     "class": "restates",
+     "evidence": "cold_read.py:240-243 prints this exact remedy when no agent is on PATH; docstring L6-7.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 75,
+     "excerpt": "Optional word-level polish: ... comms-polish skill.",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 79,
+     "excerpt": "Skip it for chat replies, one-line commit messages and code comments.",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    }
+   ]
+  },
+  {
+   "path": "skills/ds-doc/references/doc-types.md",
+   "bytes": 3146,
+   "loading": "on-pointer",
+   "note": "skill reference",
+   "claims": [
+    {
+     "line": 3,
+     "excerpt": "The budget counts the body only; an appendix is outside it.",
+     "class": "enforced",
+     "evidence": "CONFLICT: doc_lint.py D12 (L291-299) counts appendix words at half weight; rules.json D12 note says so. The text is wrong, the check exists.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 7,
+     "excerpt": "Readout ... Budget: 600 words.",
+     "class": "enforced",
+     "evidence": "rules.json D12.budgets.readout=600; doc_lint.py L293-299 (fail).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 9,
+     "excerpt": "Readout skeleton: Answer, decision, why we believe it, caveats, appendix",
+     "class": "enforceable",
+     "evidence": "Only the answer position is checked (D1). Check: per-type skeleton rule (readout needs a Caveats/risk heading after the answer; memo 'ask' first; plan 'Out of scope'; handover 'Next step').",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 15,
+     "excerpt": "76 of 119 docs open with method or status",
+     "class": "judgment",
+     "evidence": "Corpus evidence already lives in rules.json D1; agent does not need it.",
+     "effort": null,
+     "concise": "no",
+     "rewrite": "(cut; keep evidence in rules.json)"
+    },
+    {
+     "line": 17,
+     "excerpt": "Opening that works: Keep ranker v2. The 2.1 pp CTR drop...",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 24,
+     "excerpt": "Memo ... Budget: 900 words.",
+     "class": "enforced",
+     "evidence": "rules.json D12.budgets.memo=900.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 28,
+     "excerpt": "Use a table only if cells stay short facts.",
+     "class": "enforced",
+     "evidence": "doc_lint.py D9 fail, cells >25 words (L264-272).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 31,
+     "excerpt": "How memos go wrong: decision in the last third... 11 of 19",
+     "class": "judgment",
+     "evidence": "Corpus stat.",
+     "effort": null,
+     "concise": "no",
+     "rewrite": "(cut; D1 already fails a buried decision)"
+    },
+    {
+     "line": 35,
+     "excerpt": "Plan ... Budget: 900 words.",
+     "class": "enforced",
+     "evidence": "rules.json D12.budgets.plan=900.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 39,
+     "excerpt": "Steps: Numbered, each ending in a checkable result.",
+     "class": "enforceable",
+     "evidence": "Not checked. Check: in type plan, require a numbered list under a Steps heading.",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 42,
+     "excerpt": "Only 2 of 11 plans in the corpus had a summary.",
+     "class": "judgment",
+     "evidence": "Corpus stat.",
+     "effort": null,
+     "concise": "no",
+     "rewrite": "(cut)"
+    },
+    {
+     "line": 46,
+     "excerpt": "Handover ... Budget: 500 words.",
+     "class": "enforced",
+     "evidence": "rules.json D12.budgets.handover=500.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 51,
+     "excerpt": "Tried and dropped ... Write \"None\" if nothing was dropped.",
+     "class": "enforceable",
+     "evidence": "Not checked. Check: in type handover, require a 'Tried and dropped' heading with a non-empty body.",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 54,
+     "excerpt": "they turn into logs, with dated DONE lines, struck-through items",
+     "class": "enforced",
+     "evidence": "doc_lint.py D5 fail (L211-218); the corpus count (6 of 30) is human evidence.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 58,
+     "excerpt": "A doc that teaches ... follows Diátaxis instead.",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    }
+   ]
+  },
+  {
+   "path": "skills/ds-doc/references/ds-claims.md",
+   "bytes": 1922,
+   "loading": "on-pointer",
+   "note": "skill reference",
+   "claims": [
+    {
+     "line": 3,
+     "excerpt": "These rules come from the DS editing guide in ai-writing-suite",
+     "class": "judgment",
+     "evidence": "Provenance for people; rules.json carries it too.",
+     "effort": null,
+     "concise": "no",
+     "rewrite": "(cut)"
+    },
+    {
+     "line": 7,
+     "excerpt": "A number or causal claim names where it comes from",
+     "class": "judgment",
+     "evidence": "No traceability check for ds-doc docs (verify_readout covers ds-mode readouts only).",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 11,
+     "excerpt": "Judge each claim as under-claimed, well calibrated or over-claimed.",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 13,
+     "excerpt": "The answer carries no hedge.",
+     "class": "enforced",
+     "evidence": "doc_lint.py D14 (warn) L308-313, but only when >1 hedge in the 6 lines from the answer; tightening to >0 is S.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 14,
+     "excerpt": "Elsewhere, use about one hedge per claim",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 15,
+     "excerpt": "\"Proves\", \"definitively\" and \"clearly\" are over-claims unless a designed test",
+     "class": "enforceable",
+     "evidence": "doc_lint.py STAT_WORDS (L37) covers 'prove(s/d) that' and 'definitively' but not 'clearly'. Check: add clearly/obviously to STAT_WORDS.",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 19,
+     "excerpt": "\"Statistically significant\", \"causal\"... need the test or design named",
+     "class": "enforced",
+     "evidence": "doc_lint.py D13 (warn) L301-306: STAT_WORDS without STAT_SUPPORT (L38) in the same paragraph().",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 19,
+     "excerpt": "A before-and-after comparison supports \"coincided with\", not \"caused\".",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 23,
+     "excerpt": "its label says how far it goes: measured, inferred, guess",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 29,
+     "excerpt": "Never write a recommendation the evidence section doesn't support.",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 33,
+     "excerpt": "Give a rate change in percentage points (pp) and a relative change",
+     "class": "enforceable",
+     "evidence": "Not checked. Check: warn when a change verb (rose/fell/dropped/up/down) is followed by an N% figure with no 'pp' or 'relative' in the sentence.",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 34,
+     "excerpt": "Give the period, the denominator and the sample size once",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 35,
+     "excerpt": "Use the same precision for numbers the reader compares.",
+     "class": "enforceable",
+     "evidence": "Not checked. Check: warn when numbers with the same unit in one sentence or table column differ in decimal places.",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 36,
+     "excerpt": "Report the number, then its uncertainty",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 40,
+     "excerpt": "No first person in findings",
+     "class": "enforced",
+     "evidence": "doc_lint.py D7 (warn) FIRST_PERSON_PROCESS L50, fires at >=2 'I ran/found/checked...' lines (L244-246).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    }
+   ]
+  },
+  {
+   "path": "skills/ds-interrogate/SKILL.md",
+   "bytes": 6229,
+   "loading": "on-trigger",
+   "note": "shipped skill body (frontmatter description counted separately as 'always')"
+  },
+  {
+   "path": "skills/ds-interrogate/references/brief.md",
+   "bytes": 1986,
+   "loading": "on-pointer",
+   "note": "skill reference"
+  },
+  {
+   "path": "skills/ds-mode/SKILL.md",
+   "bytes": 9113,
+   "loading": "on-trigger",
+   "note": "shipped skill body (frontmatter description counted separately as 'always')"
+  },
+  {
+   "path": "skills/ds-mode/checks/registry.json",
+   "bytes": 1215,
+   "loading": "on-pointer",
+   "note": "check registry; read by tooling/tests"
+  },
+  {
+   "path": "skills/ds-mode/references/mistake-classes.md",
+   "bytes": 3484,
+   "loading": "on-pointer",
+   "note": "skill reference"
+  },
+  {
+   "path": "skills/ds-mode/references/review-checklist.md",
+   "bytes": 4599,
+   "loading": "on-pointer",
+   "note": "skill reference"
+  },
+  {
+   "path": "skills/ds-plan/SKILL.md",
+   "bytes": 8463,
+   "loading": "on-trigger",
+   "note": "shipped skill body (frontmatter description counted separately as 'always')"
+  },
+  {
+   "path": "skills/ds-ready/SKILL.md",
+   "bytes": 4019,
+   "loading": "on-trigger",
+   "note": "shipped skill body (frontmatter description counted separately as 'always')",
+   "claims": [
+    {
+     "line": 15,
+     "excerpt": "It lists what is missing... this skill never drafts a definition.",
+     "class": "restates",
+     "evidence": "skills/ds-ready/tools/audit.py docstring L12-15 and write_questions header L366-367.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 22,
+     "excerpt": "python3 <skills>/ds-ready/tools/audit.py --db <warehouse.db>",
+     "class": "restates",
+     "evidence": "audit.py docstring L4.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 25,
+     "excerpt": "--db (else $DS_WAREHOUSE)... the audit refuses a folder that holds anything else",
+     "class": "restates",
+     "evidence": "audit.py docstring L6-15; prepare_out L341-353 (the refusal is enforced: exit 3, L398-402); argparse L421-426.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 26,
+     "excerpt": "Read the first line: ready or not ready, with the count",
+     "class": "restates",
+     "evidence": "audit.py:render L380-382.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 27,
+     "excerpt": "Fix the blocking gaps first: missing overlay; metric without numerator...",
+     "class": "restates",
+     "evidence": "Repeats the table at L38-46 of the same file and audit.py (audit_overlay L54-90, audit_metric L105-115, audit_sources L171-179, audit_agents L233-238, audit_project L330). Exit 1 while any blocking gap (L416).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 33,
+     "excerpt": "A person on the team writes the answers... Don't let an agent draft them",
+     "class": "enforceable",
+     "evidence": "audit.py never writes the overlay (docstring L6), but nothing stops an agent. Check: PreToolUse hook (hooks/) denying Write/Edit to $DS_OVERLAY_DIR/metrics.json and tables.json.",
+     "effort": "M",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 34,
+     "excerpt": "Run the audit again until it says ready",
+     "class": "enforced",
+     "evidence": "audit.py:run exit 1 while any blocking gap (L416).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 34,
+     "excerpt": "then run test 1 of docs/porting.md",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 36,
+     "excerpt": "What it checks table (Overlay, Metrics, Data, Playbook, Tables, Past readouts, Scan)",
+     "class": "restates",
+     "evidence": "audit.py: audit_overlay L54-90, audit_metric L93-129, audit_sources L160-185, audit_agents L227-239, audit_project L285-336, --max-files L425.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 48,
+     "excerpt": "Paths in AGENTS.md may use ~, $HOME... inside an HTML comment doesn't count",
+     "class": "restates",
+     "evidence": "audit.py:skill_paths L214-224; grouping by columns: definition_key L257-262.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 50,
+     "excerpt": "a folder the audit creates gets a .gitignore. Exit code: 0 ready, 1, 3",
+     "class": "restates",
+     "evidence": "audit.py:prepare_out L351-353; docstring L17; main L430-432.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    }
+   ]
+  },
+  {
+   "path": "skills/ds-retro/SKILL.md",
+   "bytes": 3235,
+   "loading": "on-trigger",
+   "note": "shipped skill body (frontmatter description counted separately as 'always')",
+   "claims": [
+    {
+     "line": 15,
+     "excerpt": "A mistake that happens once is noise. One that repeats is a missing rule",
+     "class": "judgment",
+     "evidence": "",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 15,
+     "excerpt": "It changes nothing. A person approves each proposal... eval gate",
+     "class": "restates",
+     "evidence": "skills/ds-retro/tools/retro.py docstring L2, L20; render() L224-226 prints the same.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 22,
+     "excerpt": "python3 <skills>/ds-retro/tools/retro.py --analyses <folder> ...",
+     "class": "restates",
+     "evidence": "retro.py docstring L4.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 25,
+     "excerpt": "For eval runs, use --results...; reads the full arm unless --arms",
+     "class": "restates",
+     "evidence": "retro.py docstring L5, L10; --arms default 'full' L252.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 25,
+     "excerpt": "Don't include runs made with a deliberately broken skill, such as the teeth tests.",
+     "class": "enforceable",
+     "evidence": "retro.py:eval_runs (L157-178) reads any results dir; tests/test_ds_retro.py:61 feeds it a teeth run. Check: skip results dirs named *teeth* (or meta.json 'broken_skill': true) unless --include-broken.",
+     "effort": "S",
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 26,
+     "excerpt": "Each proposal gives: pattern and run count (2 or more by default)...",
+     "class": "restates",
+     "evidence": "retro.py:render L228-240; --min-runs default 2 L253.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 32,
+     "excerpt": "Plain prompting must miss it, ds-mode with the rule must get it right",
+     "class": "judgment",
+     "evidence": "Eval-gate protocol; retro.py only prints it (render L224-226).",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 32,
+     "excerpt": "When ds-mode already has the rule, prefer a gate over more text.",
+     "class": "restates",
+     "evidence": "retro.py:covered L130-133 and render L232-234 print this per proposal.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 33,
+     "excerpt": "Overlay: the metric's owner writes the entry, as ds-ready asks.",
+     "class": "judgment",
+     "evidence": "Duplicates ds-ready/SKILL.md:33.",
+     "effort": null,
+     "concise": "yes",
+     "rewrite": null
+    },
+    {
+     "line": 35,
+     "excerpt": "a real mistake with no check behind it becomes a candidate in mistake-classes.md",
+     "class": "restates",
+     "evidence": "retro.py LESSONS last entry L99-102.",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 37,
+     "excerpt": "Where fixes belong table",
+     "class": "restates",
+     "evidence": "retro.py LESSONS L43-103 (layer + proposal per pattern).",
+     "effort": null,
+     "concise": null,
+     "rewrite": null
+    },
+    {
+     "line": 50,
+     "excerpt": "This version reads ds-verify findings and grader misses. It doesn't yet read",
+     "class": "judgment",
+     "evidence": "Roadmap for people; no agent action.",
+     "effort": null,
+     "concise": "no",
+     "rewrite": "(move to CHANGELOG or README; cut from the skill)"
+    }
+   ]
+  },
+  {
+   "path": "skills/ds-verify/SKILL.md",
+   "bytes": 1906,
+   "loading": "on-trigger",
+   "note": "shipped skill body (frontmatter description counted separately as 'always')"
+  }
+ ],
+ "vendored": {
+  "skills": {
+   "excalidraw-skill": {
+    "dir_bytes": 35654,
+    "skill_md_bytes": 19144,
+    "description_bytes": 620
+   },
+   "fireworks-tech-graph": {
+    "dir_bytes": 1357361,
+    "skill_md_bytes": 7540,
+    "description_bytes": 334
+   }
+  },
+  "total_dir_bytes_all_files": 1393015,
+  "text_files_listed": 70,
+  "text_bytes_listed": 421683,
+  "description_bytes_total": 954,
+  "shipped_in_plugin": false,
+  "loaded_when": "Claude Code auto-discovers .claude/skills/ in this repo, so both descriptions are in context for every Claude Code session opened here (repo maintainers), never for plugin users (manifests ship ./skills/ only). Eval runs copy only ds-mode/ds-verify into a temp .claude/skills (eval/run_arms.py), so evals do not see them.",
+  "referenced_by": [
+   ".claude/skills/THIRD_PARTY.md (provenance only)",
+   "docs/proposals/2026-11-23-mcp-search-adoption-research/diagrams/*.svg carry data-generator=\"fireworks-tech-graph\"; the sibling *.json files are its input specs (human proposal artifacts)"
+  ],
+  "referenced_by_agent_text": "none: no SKILL.md, README, runbook, prompt, Makefile, test or script in the repo names either skill (grep for excalidraw|fireworks|.claude/skills outside .claude/skills; the only .claude/skills hits are eval temp-dir paths for ds-mode/ds-plan).",
+  "risk_note": "excalidraw-skill runs 'npx -y mcp-excalidraw-server' and its share command uploads to excalidraw.com (THIRD_PARTY.md)."
+ },
+ "totals_by_loading": {
+  "always": {
+   "bytes": 3706,
+   "files": 9
+  },
+  "always (vendored)": {
+   "bytes": 954,
+   "files": 2
+  },
+  "human": {
+   "bytes": 491069,
+   "files": 141
+  },
+  "human (vendored)": {
+   "bytes": 239692,
+   "files": 46
+  },
+  "on-pointer": {
+   "bytes": 70971,
+   "files": 34
+  },
+  "on-pointer (vendored)": {
+   "bytes": 155307,
+   "files": 22
+  },
+  "on-trigger": {
+   "bytes": 43946,
+   "files": 9
+  },
+  "on-trigger (vendored)": {
+   "bytes": 26684,
+   "files": 2
+  }
+ },
+ "excluded_json_without_prose": [
+  ".agents/plugins/marketplace.json",
+  ".claude/skills/fireworks-tech-graph/schemas/architecture-v1.schema.json",
+  ".claude/skills/fireworks-tech-graph/schemas/sequence-v1.schema.json",
+  ".claude/skills/fireworks-tech-graph/schemas/workflow-v1.schema.json",
+  "eval/plan/results/2026-11-11-calibration/p2__baseline__1/meta.json",
+  "eval/plan/results/2026-11-11-calibration/p2__baseline__2/meta.json",
+  "eval/plan/results/2026-11-11-calibration/p2__baseline__3/meta.json",
+  "eval/plan/results/2026-11-11-calibration/p2__full__1/meta.json",
+  "eval/plan/results/2026-11-11-calibration/p2__full__2/meta.json",
+  "eval/plan/results/2026-11-11-calibration/p2__full__3/meta.json",
+  "eval/writing/results/2026-10-09-smoke/summary.json",
+  "eval/writing/results/2026-10-09-smoke/w1__baseline__1/meta.json",
+  "eval/writing/results/2026-10-09-smoke/w1__baseline__2/meta.json",
+  "eval/writing/results/2026-10-09-smoke/w1__baseline__3/meta.json",
+  "eval/writing/results/2026-10-09-smoke/w1__full__1/meta.json",
+  "eval/writing/results/2026-10-09-smoke/w1__full__2/meta.json",
+  "eval/writing/results/2026-10-09-smoke/w1__full__3/meta.json",
+  "eval/writing/results/2026-10-09-smoke/w2__baseline__1/meta.json",
+  "eval/writing/results/2026-10-09-smoke/w2__baseline__2/meta.json",
+  "eval/writing/results/2026-10-09-smoke/w2__baseline__3/meta.json",
+  "eval/writing/results/2026-10-09-smoke/w2__full__1/meta.json",
+  "eval/writing/results/2026-10-09-smoke/w2__full__2/meta.json",
+  "eval/writing/results/2026-10-09-smoke/w2__full__3/meta.json",
+  "eval/writing/results/2026-10-09-smoke/w3__baseline__1/meta.json",
+  "eval/writing/results/2026-10-09-smoke/w3__baseline__2/meta.json",
+  "eval/writing/results/2026-10-09-smoke/w3__baseline__3/meta.json",
+  "eval/writing/results/2026-10-09-smoke/w3__full__1/meta.json",
+  "eval/writing/results/2026-10-09-smoke/w3__full__2/meta.json",
+  "eval/writing/results/2026-10-09-smoke/w3__full__3/meta.json",
+  "overlay.example/reviewers.json",
+  "overlay.example/runner.json"
+ ],
+ "notes": "No CLAUDE.md, AGENTS.md, .cursor/rules or .mdc files exist in the repo, and no SessionStart hook injects text; the only 'always' text is skill frontmatter descriptions (9 shipped = 3706 bytes; 2 vendored = 954 bytes, Claude Code in this repo only). SKILL.md 'on-trigger' bytes are whole files incl. frontmatter. Excluded: .git, eval/results/, tests/data/, .pytest_cache/README.md (gitignored), __pycache__, and 31 JSON files with no prose (no string of >=8 words): .agents/plugins/marketplace.json, .claude/skills/fireworks-tech-graph/schemas/architecture-v1.schema.json, .claude/skills/fireworks-tech-graph/schemas/sequence-v1.schema.json, .claude/skills/fireworks-tech-graph/schemas/workflow-v1.schema.json, eval/plan/results/2026-11-11-calibration/p2__baseline__1/meta.json, eval/plan/results/2026-11-11-calibration/p2__baseline__2/meta.json, eval/plan/results/2026-11-11-calibration/p2__baseline__3/meta.json, eval/plan/results/2026-11-11-calibration/p2__full__1/meta.json, eval/plan/results/2026-11-11-calibration/p2__full__2/meta.json, eval/plan/results/2026-11-11-calibration/p2__full__3/meta.json, eval/writing/results/2026-10-09-smoke/summary.json, eval/writing/results/2026-10-09-smoke/w1__baseline__1/meta.json .... eval/plan/results and eval/writing/results are outside the eval/results/ exclusion and are listed as 'human'. Eval task/notes/cases files are classed on-pointer but are read only by the agent under test, not by a working agent. Findings beyond classification: (1) ds-doc/references/doc-types.md:3 says the appendix is outside the budget; doc_lint D12 counts it at half weight. (2) README.md:63 says 'all four skills' (there are 9) and README.md:9 says v0.3-seed (manifests 0.8.0). (3) agent-runbook.md:41 says ds-ready uses ds-mode's tools; audit.py is stdlib-only. (4) agent-runbook.md:12 forbids reading eval/gold, yet L45/L67/L82 state the gold answers. (5) README.md:23 lists 'a step checklist' as ds-doc's enforcement; nothing checks it. (6) Internal duplicates: ds-ready SKILL.md:27-32 vs its table L38-46; ds-doc L49/L74 vs cold-read L17/L36; cold-read L38 vs README L88; ds-retro table vs retro.py LESSONS. (7) reader-prompts.md fenced blocks are parsed by cold_read.py and must not be edited as prose. (8) .session-state.md is untracked and not ignored. Classification for 'enforced' cites only code read in this audit (doc_lint.py, rules.json, cold_read.py, skim_view.py, audit.py, retro.py, smoke_check.py, selftest.py output loop, denylist-check.sh, test_packaging.py); several are warn-severity, noted in evidence."
+}

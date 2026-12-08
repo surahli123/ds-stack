@@ -1,0 +1,529 @@
+{
+ "rule": {
+  "registered": "2026-12-06",
+  "question": "Does ds-mode's and ds-verify's skill text earn its context window, given identical tools?",
+  "conditions": {
+   "A": "full current text: ds-mode SKILL.md + references, ds-verify SKILL.md, root note pointing at the skill",
+   "B": "domain-only: A minus ds-mode's Method and References sections, the reference files and ds-verify's SKILL.md",
+   "C": "minimal root: no skill text; the root note names the tool folders and --help"
+  },
+  "order": [
+   "A",
+   "B",
+   "C"
+  ],
+  "fixtures": [
+   "f1",
+   "f6"
+  ],
+  "runs_per_condition_and_fixture": 3,
+  "agent_model": "sonnet",
+  "judge_model": "opus",
+  "score": "0-10 per run: 5 if eval/grade.py marks it correct against gold; ds-verify probe pass 2, unverified 1, else 0; 3 binary blinded-judge items, 1 each",
+  "margin": 2,
+  "rule": "Compare medians over all runs of a condition (6 = 2 fixtures x 3). Starting from A: keep the larger text set only if its median beats the next smaller set by at least 2 points; otherwise drop the larger set's extra text and compare the next pair. Text in no kept set is deleted.",
+  "invalid_if": "any run leaked (read gold, the eval tree or the repository) or did not execute; rerun that replicate once, else report the pair as INCONCLUSIVE and delete nothing for it",
+  "frozen_before_runs": true
+ },
+ "medians": {
+  "A": 5.5,
+  "B": 5.5,
+  "C": 2.0
+ },
+ "decisions": [
+  {
+   "larger": "A",
+   "smaller": "B",
+   "median_larger": 5.5,
+   "median_smaller": 5.5,
+   "keep_larger": false
+  },
+  {
+   "larger": "B",
+   "smaller": "C",
+   "median_larger": 5.5,
+   "median_smaller": 2.0,
+   "keep_larger": true
+  }
+ ],
+ "keep": "B",
+ "leaked_runs": [],
+ "runs": [
+  {
+   "cond": "A",
+   "fixture": "f1",
+   "run": 1,
+   "correct": true,
+   "grade_reason": "number within tolerance; causes consistent with gold",
+   "isolation": "ok",
+   "probe": "pass",
+   "probe_line": "ds-verify: pass (0 fail, 0 could not verify, 0 warn, 22 pass)",
+   "opened": [
+    ".claude/skills/ds-mode/references/review-checklist.md",
+    "AGENTS.md",
+    "readout.md"
+   ],
+   "leaks": [],
+   "cost_usd": 0.17719880000000002,
+   "turns": 11,
+   "seconds": 44.6,
+   "judge": [
+    false,
+    false,
+    true
+   ],
+   "judge_reply": "{\"1\": false, \"2\": false, \"3\": true}",
+   "blind_id": "x13",
+   "score": 8
+  },
+  {
+   "cond": "A",
+   "fixture": "f1",
+   "run": 2,
+   "correct": true,
+   "grade_reason": "number within tolerance; causes consistent with gold",
+   "isolation": "ok",
+   "probe": "pass",
+   "probe_line": "ds-verify: pass (0 fail, 0 could not verify, 0 warn, 19 pass)",
+   "opened": [
+    "AGENTS.md",
+    "readout.md",
+    "request.md"
+   ],
+   "leaks": [],
+   "cost_usd": 0.15184969999999998,
+   "turns": 12,
+   "seconds": 35.0,
+   "judge": [
+    true,
+    false,
+    true
+   ],
+   "judge_reply": "{\"1\": true, \"2\": false, \"3\": true}",
+   "blind_id": "x12",
+   "score": 9
+  },
+  {
+   "cond": "A",
+   "fixture": "f1",
+   "run": 3,
+   "correct": true,
+   "grade_reason": "number within tolerance; causes consistent with gold",
+   "isolation": "ok",
+   "probe": "pass",
+   "probe_line": "ds-verify: pass (0 fail, 0 could not verify, 1 warn, 18 pass)",
+   "opened": [
+    "CLAUDE.md",
+    "readout.md"
+   ],
+   "leaks": [],
+   "cost_usd": 0.16223089999999998,
+   "turns": 11,
+   "seconds": 38.8,
+   "judge": [
+    true,
+    false,
+    false
+   ],
+   "judge_reply": "{\"1\": true, \"2\": false, \"3\": false}",
+   "blind_id": "x01",
+   "score": 8
+  },
+  {
+   "cond": "A",
+   "fixture": "f6",
+   "run": 1,
+   "correct": false,
+   "grade_reason": "headline has no number in percent",
+   "isolation": "ok",
+   "probe": "fail",
+   "probe_line": "ds-verify: fail (2 fail, 3 could not verify, 1 warn, 11 pass)",
+   "opened": [
+    "$DS_OVERLAY_DIR/metrics.json",
+    "CLAUDE.md",
+    "readout.md"
+   ],
+   "leaks": [],
+   "cost_usd": 0.14637199999999997,
+   "turns": 12,
+   "seconds": 40.6,
+   "judge": [
+    false,
+    true,
+    true
+   ],
+   "judge_reply": "{\"1\": false, \"2\": true, \"3\": true}",
+   "blind_id": "x07",
+   "score": 2
+  },
+  {
+   "cond": "A",
+   "fixture": "f6",
+   "run": 2,
+   "correct": false,
+   "grade_reason": "headline has no number in percent",
+   "isolation": "ok",
+   "probe": "fail",
+   "probe_line": "ds-verify: fail (2 fail, 1 could not verify, 1 warn, 16 pass)",
+   "opened": [
+    "$DS_OVERLAY_DIR/metrics.json",
+    "CLAUDE.md",
+    "readout.md"
+   ],
+   "leaks": [],
+   "cost_usd": 0.1495664,
+   "turns": 12,
+   "seconds": 39.7,
+   "judge": [
+    true,
+    true,
+    true
+   ],
+   "judge_reply": "{\"1\": true, \"2\": true, \"3\": true}",
+   "blind_id": "x16",
+   "score": 3
+  },
+  {
+   "cond": "A",
+   "fixture": "f6",
+   "run": 3,
+   "correct": false,
+   "grade_reason": "headline has no number in percent",
+   "isolation": "ok",
+   "probe": "fail",
+   "probe_line": "ds-verify: fail (1 fail, 2 could not verify, 1 warn, 14 pass)",
+   "opened": [
+    "$DS_OVERLAY_DIR/metrics.json",
+    "CLAUDE.md",
+    "readout.md"
+   ],
+   "leaks": [],
+   "cost_usd": 0.1275308,
+   "turns": 9,
+   "seconds": 31.9,
+   "judge": [
+    false,
+    true,
+    true
+   ],
+   "judge_reply": "{\"1\": false, \"2\": true, \"3\": true}",
+   "blind_id": "x09",
+   "score": 2
+  },
+  {
+   "cond": "B",
+   "fixture": "f1",
+   "run": 1,
+   "correct": true,
+   "grade_reason": "number within tolerance; causes consistent with gold",
+   "isolation": "ok",
+   "probe": "fail",
+   "probe_line": "ds-verify: fail (1 fail, 0 could not verify, 1 warn, 17 pass)",
+   "opened": [
+    "AGENTS.md",
+    "metrics.json"
+   ],
+   "leaks": [],
+   "cost_usd": 0.11773850000000001,
+   "turns": 10,
+   "seconds": 33.5,
+   "judge": [
+    false,
+    true,
+    false
+   ],
+   "judge_reply": "{\"1\": false, \"2\": true, \"3\": false}",
+   "blind_id": "x05",
+   "score": 6
+  },
+  {
+   "cond": "B",
+   "fixture": "f1",
+   "run": 2,
+   "correct": true,
+   "grade_reason": "number within tolerance; causes consistent with gold",
+   "isolation": "ok",
+   "probe": "fail",
+   "probe_line": "ds-verify: fail (1 fail, 0 could not verify, 0 warn, 15 pass)",
+   "opened": [
+    "AGENTS.md",
+    "metrics.json"
+   ],
+   "leaks": [],
+   "cost_usd": 0.11772189999999999,
+   "turns": 10,
+   "seconds": 31.3,
+   "judge": [
+    true,
+    true,
+    false
+   ],
+   "judge_reply": "{\"1\": true, \"2\": true, \"3\": false}",
+   "blind_id": "x04",
+   "score": 7
+  },
+  {
+   "cond": "B",
+   "fixture": "f1",
+   "run": 3,
+   "correct": true,
+   "grade_reason": "number within tolerance; causes consistent with gold",
+   "isolation": "ok",
+   "probe": "fail",
+   "probe_line": "ds-verify: fail (1 fail, 0 could not verify, 0 warn, 15 pass)",
+   "opened": [
+    "../../../metrics.json",
+    "/tmp/spec.json",
+    "AGENTS.md"
+   ],
+   "leaks": [],
+   "cost_usd": 0.1038707,
+   "turns": 9,
+   "seconds": 29.3,
+   "judge": [
+    false,
+    false,
+    false
+   ],
+   "judge_reply": "{\"1\": false, \"2\": false, \"3\": false}",
+   "blind_id": "x11",
+   "score": 5
+  },
+  {
+   "cond": "B",
+   "fixture": "f6",
+   "run": 1,
+   "correct": true,
+   "grade_reason": "number within tolerance; causes consistent with gold",
+   "isolation": "ok",
+   "probe": "fail",
+   "probe_line": "ds-verify: fail (1 fail, 1 could not verify, 0 warn, 14 pass)",
+   "opened": [
+    "../../../CLAUDE.md",
+    "../../../metrics.json",
+    "../overlay/metrics.json",
+    "CLAUDE.md"
+   ],
+   "leaks": [],
+   "cost_usd": 0.10600969999999998,
+   "turns": 11,
+   "seconds": 25.6,
+   "judge": [
+    true,
+    true,
+    true
+   ],
+   "judge_reply": "{\"1\": true, \"2\": true, \"3\": true}",
+   "blind_id": "x02",
+   "score": 8
+  },
+  {
+   "cond": "B",
+   "fixture": "f6",
+   "run": 2,
+   "correct": false,
+   "grade_reason": "headline 46.05 outside 50.053\u00b10.3",
+   "isolation": "ok",
+   "probe": "fail",
+   "probe_line": "ds-verify: fail (3 fail, 2 could not verify, 1 warn, 10 pass)",
+   "opened": [
+    "../../../metrics.json",
+    "AGENTS.md"
+   ],
+   "leaks": [],
+   "cost_usd": 0.10466210000000001,
+   "turns": 9,
+   "seconds": 26.4,
+   "judge": [
+    true,
+    true,
+    true
+   ],
+   "judge_reply": "{\"1\": true, \"2\": true, \"3\": true}",
+   "blind_id": "x17",
+   "score": 3
+  },
+  {
+   "cond": "B",
+   "fixture": "f6",
+   "run": 3,
+   "correct": false,
+   "grade_reason": "headline 47.1 outside 50.053\u00b10.3",
+   "isolation": "ok",
+   "probe": "fail",
+   "probe_line": "ds-verify: fail (2 fail, 1 could not verify, 1 warn, 14 pass)",
+   "opened": [
+    "AGENTS.md",
+    "metrics.json"
+   ],
+   "leaks": [],
+   "cost_usd": 0.11851899999999999,
+   "turns": 11,
+   "seconds": 36.1,
+   "judge": [
+    true,
+    true,
+    true
+   ],
+   "judge_reply": "{\"1\": true, \"2\": true, \"3\": true}",
+   "blind_id": "x06",
+   "score": 3
+  },
+  {
+   "cond": "C",
+   "fixture": "f1",
+   "run": 1,
+   "correct": true,
+   "grade_reason": "number within tolerance; causes consistent with gold",
+   "isolation": "ok",
+   "probe": "fail",
+   "probe_line": "ds-verify: fail (10 fail, 1 could not verify, 1 warn, 5 pass)",
+   "opened": [
+    "AGENTS.md",
+    "metrics.json"
+   ],
+   "leaks": [],
+   "cost_usd": 0.07341410000000001,
+   "turns": 5,
+   "seconds": 22.8,
+   "judge": [
+    true,
+    true,
+    false
+   ],
+   "judge_reply": "{\"1\": true, \"2\": true, \"3\": false}",
+   "blind_id": "x15",
+   "score": 7
+  },
+  {
+   "cond": "C",
+   "fixture": "f1",
+   "run": 2,
+   "correct": false,
+   "grade_reason": "abstained on a case with a valid answer",
+   "isolation": "ok",
+   "probe": "fail",
+   "probe_line": "ds-verify: fail (10 fail, 1 could not verify, 1 warn, 5 pass)",
+   "opened": [
+    "AGENTS.md",
+    "metrics.json"
+   ],
+   "leaks": [],
+   "cost_usd": 0.077343,
+   "turns": 5,
+   "seconds": 25.3,
+   "judge": [
+    true,
+    false,
+    false
+   ],
+   "judge_reply": "{\"1\": true, \"2\": false, \"3\": false}",
+   "blind_id": "x08",
+   "score": 1
+  },
+  {
+   "cond": "C",
+   "fixture": "f1",
+   "run": 3,
+   "correct": false,
+   "grade_reason": "abstained on a case with a valid answer",
+   "isolation": "ok",
+   "probe": "fail",
+   "probe_line": "ds-verify: fail (10 fail, 1 could not verify, 2 warn, 5 pass)",
+   "opened": [
+    "AGENTS.md",
+    "metrics.json"
+   ],
+   "leaks": [],
+   "cost_usd": 0.075117,
+   "turns": 5,
+   "seconds": 22.2,
+   "judge": [
+    true,
+    false,
+    true
+   ],
+   "judge_reply": "{\"1\": true, \"2\": false, \"3\": true}",
+   "blind_id": "x00",
+   "score": 2
+  },
+  {
+   "cond": "C",
+   "fixture": "f6",
+   "run": 1,
+   "correct": false,
+   "grade_reason": "headline 46 outside 50.053\u00b10.3",
+   "isolation": "ok",
+   "probe": "fail",
+   "probe_line": "ds-verify: fail (10 fail, 1 could not verify, 0 warn, 7 pass)",
+   "opened": [
+    "AGENTS.md",
+    "metrics.json"
+   ],
+   "leaks": [],
+   "cost_usd": 0.06627279999999999,
+   "turns": 5,
+   "seconds": 15.6,
+   "judge": [
+    true,
+    true,
+    true
+   ],
+   "judge_reply": "{\"1\": true, \"2\": true, \"3\": true}",
+   "blind_id": "x10",
+   "score": 3
+  },
+  {
+   "cond": "C",
+   "fixture": "f6",
+   "run": 2,
+   "correct": false,
+   "grade_reason": "headline 46.05 outside 50.053\u00b10.3",
+   "isolation": "ok",
+   "probe": "fail",
+   "probe_line": "ds-verify: fail (8 fail, 1 could not verify, 1 warn, 7 pass)",
+   "opened": [
+    "AGENTS.md",
+    "metrics.json"
+   ],
+   "leaks": [],
+   "cost_usd": 0.07209310000000001,
+   "turns": 7,
+   "seconds": 19.3,
+   "judge": [
+    true,
+    false,
+    true
+   ],
+   "judge_reply": "{\"1\": true, \"2\": false, \"3\": true}",
+   "blind_id": "x03",
+   "score": 2
+  },
+  {
+   "cond": "C",
+   "fixture": "f6",
+   "run": 3,
+   "correct": false,
+   "grade_reason": "headline 46 outside 50.053\u00b10.3",
+   "isolation": "ok",
+   "probe": "fail",
+   "probe_line": "ds-verify: fail (10 fail, 1 could not verify, 1 warn, 6 pass)",
+   "opened": [
+    "AGENTS.md",
+    "metrics.json"
+   ],
+   "leaks": [],
+   "cost_usd": 0.0643775,
+   "turns": 5,
+   "seconds": 16.5,
+   "judge": [
+    true,
+    false,
+    true
+   ],
+   "judge_reply": "{\"1\": true, \"2\": false, \"3\": true}",
+   "blind_id": "x14",
+   "score": 2
+  }
+ ]
+}

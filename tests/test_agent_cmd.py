@@ -195,8 +195,9 @@ def test_the_prompt_never_mentions_tag_syntax_even_if_the_skill_does(tmp_path, m
     skill.mkdir()
     (skill / "SKILL.md").write_text("# s\n\n## Readout\n\n```\n" + TAGGED + "```\n\nMore prose with [q1].\n")
     monkeypatch.setattr(run_arms, "SKILL_DIR", str(skill))
+    assert run_arms.skill_readout_format() == UNTAGGED
     prompt = run_arms.build_prompt("f5")
-    assert UNTAGGED in prompt and "check:<name>" not in prompt and "[given]" not in prompt
+    assert "check:<name>" not in prompt and "[given]" not in prompt and "[q<n>" not in prompt
 
 
 # --- run_arms.py: a full job with a fake agent ----------------------------------------------------------------
@@ -379,3 +380,7 @@ def test_run_arms_refuses_to_overwrite_an_existing_run(tmp_path, monkeypatch, ca
     with pytest.raises(SystemExit) as stop:
         run_arms.main()
     assert stop.value.code == 2 and "never overwritten" in capsys.readouterr().err
+
+
+def test_the_prompt_format_file_matches_the_skill_readout_block():
+    assert run_arms.readout_format() == run_arms.skill_readout_format()

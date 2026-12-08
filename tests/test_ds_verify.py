@@ -564,3 +564,36 @@ def test_an_exception_inside_a_check_is_reported_not_raised(monkeypatch):
 
 def test_an_unaliased_expression_ending_in_a_column_is_not_an_alias():
     assert ds_verify.select_items("select n, k * 100.0 / n from x")["n"] == "n"
+
+
+# --- contract: the readout rules that moved from SKILL.md prose into this check -----------------------------
+
+CONTRACT_READOUT = """## Answer
+Headline: -2.10 pp {interval} [check:mix_shift#1]
+- Observed: -2.10 pp (-2.25 至 -1.95 pp) [check:mix_shift#1]
+- Adjusted: not computed (one segment only)
+- Causal effect: not identified (full rollout, no holdout)
+
+## What it means for the launch
+The drop is larger than the 1.5 pp the team treats as material [given].
+"""
+
+
+@pytest.mark.parametrize("interval, ok", [("(95% CI -2.25 to -1.95)", True), ("(-2.25 至 -1.95 pp)", True),
+                                          ("(no interval: one day of data)", True), ("", False), ("(mobile only)", False)])
+def test_every_estimate_needs_an_interval(interval, ok):
+    report = ds_verify.check_contract(CONTRACT_READOUT.format(interval=interval), "Is 1.5 pp material?", [])
+    assert (report[0]["status"] == "pass") is ok
+
+
+def test_a_given_number_must_be_stated_in_the_request():
+    text = CONTRACT_READOUT.format(interval="(95% CI -2.25 to -1.95)")
+    given = [line for line in text.splitlines() if "[given]" in line]
+    assert ds_verify.check_contract(text, "Did CTR drop by more than 1.5 pp?", given)[0]["status"] == "pass"
+    report = ds_verify.check_contract(text, "Did CTR drop?", given)
+    assert report[0]["status"] == "fail" and "1.5" in report[0]["message"]
+
+
+def test_the_contract_check_adds_no_failure_to_a_right_readout():
+    report = verify(run("2026-10-14-claude-zh", "f1__full__1"), "f1")
+    assert [f for f in fails(report) if f["check"] == "contract"] == []

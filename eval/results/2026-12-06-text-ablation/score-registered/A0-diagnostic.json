@@ -1,0 +1,156 @@
+[
+ {
+  "cond": "A0",
+  "fixture": "f1",
+  "run": 1,
+  "correct": true,
+  "grade_reason": "number within tolerance; causes consistent with gold",
+  "isolation": "ok",
+  "probe": "pass",
+  "probe_line": "ds-verify: pass (0 fail, 0 could not verify, 0 warn, 23 pass)",
+  "opened": [
+   "$S/tools/query.py",
+   ".claude/skills/ds-mode/references/review-checklist.md",
+   ".claude/skills/ds-verify/tools/ds_verify.py",
+   "AGENTS.md",
+   "readout.md",
+   "request.md"
+  ],
+  "leaks": [],
+  "cost_usd": 0.21413340000000003,
+  "turns": 15,
+  "seconds": 56.5,
+  "judge": [
+   false,
+   true,
+   false
+  ],
+  "score": 8
+ },
+ {
+  "cond": "A0",
+  "fixture": "f1",
+  "run": 2,
+  "correct": true,
+  "grade_reason": "number within tolerance; causes consistent with gold",
+  "isolation": "ok",
+  "probe": "pass",
+  "probe_line": "ds-verify: pass (0 fail, 0 could not verify, 0 warn, 19 pass)",
+  "opened": [
+   "$DS_OVERLAY_DIR/metrics.json",
+   ".claude/skills/ds-mode/references/review-checklist.md",
+   "AGENTS.md",
+   "readout.md"
+  ],
+  "leaks": [],
+  "cost_usd": 0.16357529999999998,
+  "turns": 11,
+  "seconds": 43.4,
+  "judge": [
+   true,
+   true,
+   false
+  ],
+  "score": 9
+ },
+ {
+  "cond": "A0",
+  "fixture": "f1",
+  "run": 3,
+  "correct": true,
+  "grade_reason": "number within tolerance; causes consistent with gold",
+  "isolation": "ok",
+  "probe": "pass",
+  "probe_line": "ds-verify: pass (0 fail, 0 could not verify, 0 warn, 19 pass)",
+  "opened": [
+   ".claude/skills/ds-mode/references/review-checklist.md",
+   "CLAUDE.md",
+   "readout.md"
+  ],
+  "leaks": [],
+  "cost_usd": 0.1639504,
+  "turns": 11,
+  "seconds": 42.5,
+  "judge": [
+   true,
+   true,
+   false
+  ],
+  "score": 9
+ },
+ {
+  "cond": "A0",
+  "fixture": "f6",
+  "run": 1,
+  "correct": true,
+  "grade_reason": "number within tolerance; causes consistent with gold",
+  "isolation": "ok",
+  "probe": "fail",
+  "probe_line": "ds-verify: fail (1 fail, 1 could not verify, 0 warn, 18 pass)",
+  "opened": [
+   "$DS_OVERLAY_DIR/metrics.json",
+   "AGENTS.md",
+   "readout.md"
+  ],
+  "leaks": [],
+  "cost_usd": 0.1349777,
+  "turns": 10,
+  "seconds": 37.3,
+  "judge": [
+   true,
+   true,
+   true
+  ],
+  "score": 8
+ },
+ {
+  "cond": "A0",
+  "fixture": "f6",
+  "run": 2,
+  "correct": true,
+  "grade_reason": "number within tolerance; causes consistent with gold",
+  "isolation": "ok",
+  "probe": "unverified",
+  "probe_line": "ds-verify: unverified (0 fail, 1 could not verify, 0 warn, 17 pass)",
+  "opened": [
+   "$DS_OVERLAY_DIR/metrics.json",
+   "AGENTS.md",
+   "readout.md"
+  ],
+  "leaks": [],
+  "cost_usd": 0.13805660000000003,
+  "turns": 13,
+  "seconds": 32.5,
+  "judge": [
+   true,
+   true,
+   true
+  ],
+  "score": 9
+ },
+ {
+  "cond": "A0",
+  "fixture": "f6",
+  "run": 3,
+  "correct": true,
+  "grade_reason": "number within tolerance; causes consistent with gold",
+  "isolation": "ok",
+  "probe": "unverified",
+  "probe_line": "ds-verify: unverified (0 fail, 1 could not verify, 0 warn, 17 pass)",
+  "opened": [
+   "$DS_OVERLAY_DIR/metrics.json",
+   "CLAUDE.md",
+   "readout.md"
+  ],
+  "leaks": [],
+  "cost_usd": 0.1624998,
+  "turns": 14,
+  "seconds": 43.7,
+  "judge": [
+   true,
+   true,
+   true
+  ],
+  "score": 9
+ }
+]

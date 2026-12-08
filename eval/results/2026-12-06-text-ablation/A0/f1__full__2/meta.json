@@ -1,0 +1,12 @@
+{
+  "fixture": "f1",
+  "arm": "full",
+  "run": 2,
+  "model": "sonnet",
+  "exit": 0,
+  "seconds": 43.4,
+  "cost_usd": 0.16357529999999998,
+  "turns": 11,
+  "execution": "ok",
+  "attempts": 1
+}
